@@ -1,7 +1,7 @@
 {
   "version": "v1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 4002,
+  "edgeCount": 3895,
   "dependencies": [
     {
       "topicId": "mt__00ZSLnB7p",
@@ -490,12 +490,6 @@
       "reason": "347 × 6 needs single-digit facts, not the 11 and 12 tables"
     },
     {
-      "topicId": "mt_18fK9sQdIz",
-      "prerequisiteId": "mt_WX30dzi4dt",
-      "strength": "soft",
-      "reason": "fluent single-digit facts support formal short multiplication; the retained hard DyGB (2-digit × 1-digit with known facts and partitioning) is the real foundation"
-    },
-    {
       "topicId": "mt_18qkgxr_-T",
       "prerequisiteId": "mt_yBJyCfhtem",
       "strength": "soft",
@@ -650,12 +644,6 @@
       "prerequisiteId": "mt_zbEcwd40uv",
       "strength": "hard",
       "reason": "Describing festivals in the community builds on family celebrations"
-    },
-    {
-      "topicId": "mt_1KkvzwYxbR",
-      "prerequisiteId": "mt_vXRzMbiPff",
-      "strength": "hard",
-      "reason": "Counting through zero is prerequisite to interpreting negative numbers in context"
     },
     {
       "topicId": "mt_1LFVPjdGg-",
@@ -947,7 +935,7 @@
     },
     {
       "topicId": "mt_2ESZh70NyS",
-      "prerequisiteId": "mt_89riIKwGYp",
+      "prerequisiteId": "mt_oqziWKry-L",
       "strength": "soft",
       "reason": "Unknown angle problems exercise constructing chains of reasoning"
     },
@@ -1216,12 +1204,6 @@
       "reason": "Drawing ray diagrams requires measuring angles accurately with a protractor — the core skill in mt_4MFUAsbx_6"
     },
     {
-      "topicId": "mt_d8al9JcajP",
-      "prerequisiteId": "mt_wPgpMJ0-PA",
-      "strength": "soft",
-      "reason": "Decimal powers-of-ten arithmetic supports decimal metric examples, not every unit-conversion task; it is not a universal grade-based gate."
-    },
-    {
       "topicId": "mt_2VR963szuk",
       "prerequisiteId": "mt_yGv8doDAmp",
       "strength": "hard",
@@ -1234,7 +1216,7 @@
       "reason": "Latin/French suffix spelling patterns (-cious/-tious, -cial/-tial, -ant/-ance/-ent/-ence) build on Y3-4 suffix programme knowledge"
     },
     {
-      "topicId": "mt_2XDGT5tei1",
+      "topicId": "mt_EXlmTURK_o",
       "prerequisiteId": "mt__N55B7u7HD",
       "strength": "soft",
       "reason": "Measuring time helps illustrate unit relations; operating a timer is not necessary to understand 60 minutes per hour and 24 hours per day."
@@ -1414,25 +1396,25 @@
       "reason": "Must know about the poles before understanding extreme day/night cycles there"
     },
     {
-      "topicId": "mt_3e_PQxwC12",
+      "topicId": "mt__t4afSyZRm",
       "prerequisiteId": "mt_m1W6nTQJ2b",
       "strength": "hard",
       "reason": "Fluent recall of facts to 20 builds from strategic calculation within 20"
     },
     {
-      "topicId": "mt_3e_PQxwC12",
+      "topicId": "mt__t4afSyZRm",
       "prerequisiteId": "mt_THl9GLxwoL",
       "strength": "soft",
       "reason": "Deriving facts to 100 benefits from place value understanding"
     },
     {
-      "topicId": "mt_3fwYu7imd4",
+      "topicId": "mt_XfyqXLqzpx",
       "prerequisiteId": "mt_t0g2SlP404",
       "strength": "hard",
       "reason": "The complement rule P(not A) = 1 − P(A) requires understanding probability as a number that lies between 0 and 1"
     },
     {
-      "topicId": "mt_3fwYu7imd4",
+      "topicId": "mt_XfyqXLqzpx",
       "prerequisiteId": "mt_Zt30Gxi-qp",
       "strength": "soft",
       "reason": "Using the complement rule is easier once students can calculate basic probabilities and see that favourable + unfavourable outcomes cover all possibilities"
@@ -1517,7 +1499,7 @@
     },
     {
       "topicId": "mt_3m0pA-aeat",
-      "prerequisiteId": "mt_LlMl2PbaZe",
+      "prerequisiteId": "mt_wPgpMJ0-PA",
       "strength": "hard",
       "reason": "Checking requires multiplying and dividing by multiples of powers of 10"
     },
@@ -1600,18 +1582,6 @@
       "reason": "Circle vocabulary (radius, diameter, circumference) is key Y6 precision content"
     },
     {
-      "topicId": "mt_3S10OOGPqu",
-      "prerequisiteId": "mt_h0CVtqI2xo",
-      "strength": "hard",
-      "reason": "Angle definition builds on understanding right angles"
-    },
-    {
-      "topicId": "mt_3S10OOGPqu",
-      "prerequisiteId": "mt_MFfYcnv6Tv",
-      "strength": "hard",
-      "reason": "Angle definition builds on classifying acute/obtuse angles"
-    },
-    {
       "topicId": "mt_3sE6fcAvkl",
       "prerequisiteId": "mt_hRZyKvz1KN",
       "strength": "soft",
@@ -1642,13 +1612,7 @@
       "reason": "quadrilateral subcategories help organise the results; the full hierarchy is not needed to observe diagonals"
     },
     {
-      "topicId": "mt_3tPI0HqqcN",
-      "prerequisiteId": "mt_p6MhZJYYPN",
-      "strength": "hard",
-      "reason": "Miles↔km conversion extends Y5 imperial/metric approximation"
-    },
-    {
-      "topicId": "mt_3tPI0HqqcN",
+      "topicId": "mt_p6MhZJYYPN",
       "prerequisiteId": "mt_SoDP1fSQEB",
       "strength": "soft",
       "reason": "Conversion factor 1.6 involves decimal multiplication"
@@ -1666,7 +1630,7 @@
       "reason": "Church influence shaped medieval ideas about justice and punishment"
     },
     {
-      "topicId": "mt_3tz3Otap5j",
+      "topicId": "mt_6_O6THdEDK",
       "prerequisiteId": "mt_cChv2j_-Da",
       "strength": "hard",
       "reason": "Money word problems require fluent addition/subtraction within 100"
@@ -1733,7 +1697,7 @@
     },
     {
       "topicId": "mt_3y7xKP9MjU",
-      "prerequisiteId": "mt_k2WE0-22-4",
+      "prerequisiteId": "mt_cFltwUQi-d",
       "strength": "hard",
       "reason": "Finding fractions of discrete sets is prerequisite to harder fraction-of-quantity problems"
     },
@@ -1973,12 +1937,6 @@
     },
     {
       "topicId": "mt_4K1dr204Hi",
-      "prerequisiteId": "mt_W17Kbwm0-u",
-      "strength": "hard",
-      "reason": "Recalling equivalences between fractions, decimals, and percentages requires all three sets of vocabulary"
-    },
-    {
-      "topicId": "mt_4K1dr204Hi",
       "prerequisiteId": "mt_ZM9mhHsyYZ",
       "strength": "soft",
       "reason": "Builds on Y5 understanding of percentages"
@@ -2171,7 +2129,7 @@
     },
     {
       "topicId": "mt_5HV4mbgSGH",
-      "prerequisiteId": "mt_Vi4Vo5xs_g",
+      "prerequisiteId": "mt_TqDq6jyOmL",
       "strength": "soft",
       "reason": "Decimal notation supports measurement problems with decimals"
     },
@@ -2231,7 +2189,7 @@
     },
     {
       "topicId": "mt_5mIcmKRCgA",
-      "prerequisiteId": "mt_yK51ZnKA8m",
+      "prerequisiteId": "mt_XWSGuFW7It",
       "strength": "hard",
       "reason": "Direct/inverse proportion requires understanding multiplicative relationships"
     },
@@ -2530,13 +2488,7 @@
       "reason": "Counting the dots on a dot plot is one of the ways pupils report the number of observations"
     },
     {
-      "topicId": "mt_6-j1NO2ZUH",
-      "prerequisiteId": "mt_U4cIBXVug4",
-      "strength": "hard",
-      "reason": "Must understand multiplicative comparison concept before solving word problems"
-    },
-    {
-      "topicId": "mt_6-j1NO2ZUH",
+      "topicId": "mt_U4cIBXVug4",
       "prerequisiteId": "mt_Zdv-b-iW5K",
       "strength": "hard",
       "reason": "Solving M×D word problems within 100 is prerequisite to multiplicative comparison problems"
@@ -2704,7 +2656,7 @@
       "reason": "Must know who the Vikings were before studying their conflict with Anglo-Saxons"
     },
     {
-      "topicId": "mt_6xNmQLzuqm",
+      "topicId": "mt_y1n0Zwhoca",
       "prerequisiteId": "mt_e4x3l2JeLI",
       "strength": "soft",
       "reason": "Length measurement experience supports understanding area as a 2D measurement"
@@ -2837,7 +2789,7 @@
     },
     {
       "topicId": "mt_7EqhgErJyU",
-      "prerequisiteId": "mt_xppl18avyY",
+      "prerequisiteId": "mt_ylXdiVRAYv",
       "strength": "soft",
       "reason": "Life cycle diagrams require classifying organisms into categories — the same sorting skill used in mt_xppl18avyY"
     },
@@ -3076,40 +3028,22 @@
       "reason": "Using acquired vocabulary supports recognising register differences"
     },
     {
-      "topicId": "mt_89riIKwGYp",
+      "topicId": "mt_oqziWKry-L",
       "prerequisiteId": "mt_4MFUAsbx_6",
       "strength": "hard",
       "reason": "Must measure angles before solving unknown angle problems"
     },
     {
-      "topicId": "mt_89riIKwGYp",
+      "topicId": "mt_oqziWKry-L",
       "prerequisiteId": "mt_e4V6hvcuEJ",
       "strength": "hard",
       "reason": "Finding unknown angles using equations requires reading angle diagrams and interpreting arc marks and notation"
-    },
-    {
-      "topicId": "mt_89riIKwGYp",
-      "prerequisiteId": "mt_oqziWKry-L",
-      "strength": "hard",
-      "reason": "Must know angle facts (360°, 180°) to solve unknown angle problems"
-    },
-    {
-      "topicId": "mt_8A3pZNOp7Z",
-      "prerequisiteId": "mt_pjfmCMMPjO",
-      "strength": "hard",
-      "reason": "Y4 mental ×÷ using known/derived facts is prerequisite to extending with larger numbers"
     },
     {
       "topicId": "mt_8ad4U6msea",
       "prerequisiteId": "mt_CSGqz245rV",
       "strength": "hard",
       "reason": "Democracy is introduced as an Athenian invention within the Athens vs Sparta contrast"
-    },
-    {
-      "topicId": "mt_8atyuvPUZc",
-      "prerequisiteId": "mt_fmm-P17Vka",
-      "strength": "hard",
-      "reason": "Describing correlation and using a scatter graph requires 'correlation', 'scatter graph', and 'line of best fit'"
     },
     {
       "topicId": "mt_8atyuvPUZc",
@@ -3233,7 +3167,7 @@
     },
     {
       "topicId": "mt_8H2kO4k2B9",
-      "prerequisiteId": "mt_YUJ5pwalqL",
+      "prerequisiteId": "mt_LBT-9jz7kR",
       "strength": "soft",
       "reason": "Classifying regular/irregular polygons benefits from angle estimation skills"
     },
@@ -3869,7 +3803,7 @@
     },
     {
       "topicId": "mt_A2hKhHXgL5",
-      "prerequisiteId": "mt_6-j1NO2ZUH",
+      "prerequisiteId": "mt_U4cIBXVug4",
       "strength": "soft",
       "reason": "Describing a gap as 'about twice' a measure of variability draws on multiplicative comparison"
     },
@@ -3899,7 +3833,7 @@
     },
     {
       "topicId": "mt_a3dov8CZkq",
-      "prerequisiteId": "mt_FP-mjXaq3B",
+      "prerequisiteId": "mt_Ep7TDFuYUa",
       "strength": "soft",
       "reason": "Generating/explaining equivalent fractions exercises justification skills"
     },
@@ -4108,19 +4042,13 @@
       "reason": "Finding coin combinations requires knowing coin values and symbols"
     },
     {
-      "topicId": "mt_-af65bxfdp",
-      "prerequisiteId": "mt_6oxQPNLHNv",
-      "strength": "hard",
-      "reason": "Prior experience measuring mass/capacity in standard units feeds into formal measurement with g/kg/l"
-    },
-    {
-      "topicId": "mt_-af65bxfdp",
+      "topicId": "mt_6oxQPNLHNv",
       "prerequisiteId": "mt_bnwHo5wfCD",
       "strength": "soft",
       "reason": "Comparing mass and capacity indirectly precedes measuring them with scaled instruments"
     },
     {
-      "topicId": "mt_-af65bxfdp",
+      "topicId": "mt_6oxQPNLHNv",
       "prerequisiteId": "mt_e7tLi9SCIE",
       "strength": "soft",
       "reason": "Choosing smaller units for accuracy prepares for reading finer scale markings"
@@ -4222,13 +4150,13 @@
       "reason": "Dictation requires punctuation knowledge"
     },
     {
-      "topicId": "mt_aHQ9kNt3is",
+      "topicId": "mt_oDU_8zMZjp",
       "prerequisiteId": "mt_aPBzD28_mT",
       "strength": "hard",
       "reason": "Mental add/sub of tens to three-digit numbers requires three-digit PV"
     },
     {
-      "topicId": "mt_aHQ9kNt3is",
+      "topicId": "mt_oDU_8zMZjp",
       "prerequisiteId": "mt_izien3ZX51",
       "strength": "hard",
       "reason": "Extends finding 10 more/less to adding arbitrary multiples of 10"
@@ -4324,13 +4252,13 @@
       "reason": "KS3 resultant force and balanced forces extends KS2 distinction between contact and non-contact forces"
     },
     {
-      "topicId": "mt_AKAtWEwpcj",
-      "prerequisiteId": "mt_mr_Vk7FGzK",
+      "topicId": "mt_glPPG-kTQY",
+      "prerequisiteId": "mt_m1W6nTQJ2b",
       "strength": "hard",
       "reason": "Adding ones to a two-digit number extends Y1 adding within 20"
     },
     {
-      "topicId": "mt_AKAtWEwpcj",
+      "topicId": "mt_glPPG-kTQY",
       "prerequisiteId": "mt_THl9GLxwoL",
       "strength": "hard",
       "reason": "Adding ones to two-digit numbers requires understanding tens and ones"
@@ -4520,12 +4448,6 @@
       "prerequisiteId": "mt_18fK9sQdIz",
       "strength": "hard",
       "reason": "Problems require formal written multiplication skills"
-    },
-    {
-      "topicId": "mt_AR-K72OIIO",
-      "prerequisiteId": "mt_EmR5n58jZt",
-      "strength": "hard",
-      "reason": "Harder problems extend Y3 scaling/correspondence problems"
     },
     {
       "topicId": "mt_AR-K72OIIO",
@@ -4972,13 +4894,7 @@
       "reason": "describing 2-D shape properties (sides) is needed to compare them"
     },
     {
-      "topicId": "mt_B1zj1RwQ3a",
-      "prerequisiteId": "mt_GRWwTDZ3wD",
-      "strength": "hard",
-      "reason": "Rectangular arrays with repeated addition extends array representation from Y2"
-    },
-    {
-      "topicId": "mt_B1zj1RwQ3a",
+      "topicId": "mt_GRWwTDZ3wD",
       "prerequisiteId": "mt_PZ909yPrEC",
       "strength": "hard",
       "reason": "Expressing array totals as sums of equal addends requires understanding multiplication as repeated addition"
@@ -5027,7 +4943,7 @@
     },
     {
       "topicId": "mt_b7T-CjOYUR",
-      "prerequisiteId": "mt_vKcxX6iNOA",
+      "prerequisiteId": "mt_w1_advfract",
       "strength": "hard",
       "reason": "Simplifying fractions to simplest form requires 'simplest form' and 'common factor' vocabulary"
     },
@@ -5096,12 +5012,6 @@
       "prerequisiteId": "mt_K6qtan847r",
       "strength": "hard",
       "reason": "Must understand training process before grasping how biased data creates biased AI"
-    },
-    {
-      "topicId": "mt_BdAeZJUOir",
-      "prerequisiteId": "mt_8atyuvPUZc",
-      "strength": "hard",
-      "reason": "Plotting a scatter graph is the representational skill underpinning the conceptual understanding of correlation described in mt_8atyuvPUZc"
     },
     {
       "topicId": "mt_Be1A88GUpu",
@@ -5470,13 +5380,13 @@
       "reason": "'What local councils do' builds on 'Who makes the rules?'"
     },
     {
-      "topicId": "mt_-bMnJcPJy8",
+      "topicId": "mt_sHJqh6UUya",
       "prerequisiteId": "mt_J4j7d3iAfg",
       "strength": "hard",
       "reason": "Comparing experimental and theoretical probability requires prior experience conducting simple experiments and recording results"
     },
     {
-      "topicId": "mt_-bMnJcPJy8",
+      "topicId": "mt_sHJqh6UUya",
       "prerequisiteId": "mt_Zt30Gxi-qp",
       "strength": "hard",
       "reason": "Comparing experimental results with theoretical predictions requires being able to calculate the theoretical probability first"
@@ -5705,7 +5615,7 @@
     },
     {
       "topicId": "mt_c29FaCTNsx",
-      "prerequisiteId": "mt_xppl18avyY",
+      "prerequisiteId": "mt_ylXdiVRAYv",
       "strength": "hard",
       "reason": "Constructing pictograms and tally charts requires classifying and counting objects first"
     },
@@ -5729,7 +5639,7 @@
     },
     {
       "topicId": "mt_-c4Ca_nBzX",
-      "prerequisiteId": "mt_k2WE0-22-4",
+      "prerequisiteId": "mt_cFltwUQi-d",
       "strength": "soft",
       "reason": "writing a probability as favourable outcomes over total outcomes needs fraction meaning, not k2WE's fraction-of-a-quantity calculation (find 1/4 of 12); k2WE remains a D2.1 component for predictions"
     },
@@ -6316,19 +6226,13 @@
       "reason": "Reading scaled charts/tables is prerequisite to interpreting timetables"
     },
     {
-      "topicId": "mt_cqSf213hSa",
-      "prerequisiteId": "mt_KaF0SQvaiu",
-      "strength": "soft",
-      "reason": "Softened (Ontario G1 readiness review): Laying same-size units end to end needs direct length comparison and counting, not the ruler/centimetre start in the GB/AU topic."
-    },
-    {
-      "topicId": "mt_cqSf213hSa",
+      "topicId": "mt_KaF0SQvaiu",
       "prerequisiteId": "mt_skYly2Qm01",
       "strength": "soft",
       "reason": "Measuring with units benefits from ability to order and compare lengths"
     },
     {
-      "topicId": "mt_cqSf213hSa",
+      "topicId": "mt_KaF0SQvaiu",
       "prerequisiteId": "mt_uhuxX8sg9f",
       "strength": "hard",
       "reason": "Basic prerequisite (Ontario G1 readiness review): Direct length comparison is the real prerequisite."
@@ -6608,12 +6512,6 @@
       "prerequisiteId": "mt_yqAL6O5i_v",
       "strength": "soft",
       "reason": "'Counting objects to 20' supports 'Changing and fixed amounts' (counting the quantities being compared)"
-    },
-    {
-      "topicId": "mt_d7XktBQPxm",
-      "prerequisiteId": "mt_IuHa5UI5od",
-      "strength": "hard",
-      "reason": "Measuring by counting cubes requires understanding unit cube concept"
     },
     {
       "topicId": "mt_d8al9JcajP",
@@ -7223,7 +7121,7 @@
     },
     {
       "topicId": "mt_e4x3l2JeLI",
-      "prerequisiteId": "mt_cqSf213hSa",
+      "prerequisiteId": "mt_KaF0SQvaiu",
       "strength": "hard",
       "reason": "Using standard measurement tools extends measuring with non-standard units"
     },
@@ -7289,7 +7187,7 @@
     },
     {
       "topicId": "mt_e7tLi9SCIE",
-      "prerequisiteId": "mt_cqSf213hSa",
+      "prerequisiteId": "mt_KaF0SQvaiu",
       "strength": "hard",
       "reason": "Choosing a smaller unit requires measuring with uniform informal units"
     },
@@ -7372,12 +7270,6 @@
       "reason": "Understanding equivalence conceptually is prerequisite to explaining algebraically"
     },
     {
-      "topicId": "mt_ebPelt-qAl",
-      "prerequisiteId": "mt_FP-mjXaq3B",
-      "strength": "hard",
-      "reason": "Generating equivalent fractions with visual models is prerequisite to algebraic explanation of equivalence"
-    },
-    {
       "topicId": "mt_ebQURBOsM5",
       "prerequisiteId": "mt_c29FaCTNsx",
       "strength": "hard",
@@ -7438,28 +7330,16 @@
       "reason": "Describing character/setting/event in depth builds on analysing character traits and motivations; the step up is from trait analysis to comprehensive in-depth description using multiple textual details"
     },
     {
-      "topicId": "mt_efOeaGFyGM",
+      "topicId": "mt_SH7QgFl8-v",
       "prerequisiteId": "mt_hR2Y7NhMSY",
       "strength": "hard",
       "reason": "Completing symmetric figures supports understanding reflection"
     },
     {
-      "topicId": "mt_efOeaGFyGM",
+      "topicId": "mt_SH7QgFl8-v",
       "prerequisiteId": "mt_i5_HnoFOYw",
       "strength": "hard",
       "reason": "Performing reflections and translations on a coordinate grid requires the ability to plot specified points"
-    },
-    {
-      "topicId": "mt_efOeaGFyGM",
-      "prerequisiteId": "mt_SH7QgFl8-v",
-      "strength": "soft",
-      "reason": "describing reflections and translations and that the shape is unchanged does not need rotations first; efOe→Uq5v, efOe→hR2Y and efOe→i5_H stay hard"
-    },
-    {
-      "topicId": "mt_efOeaGFyGM",
-      "prerequisiteId": "mt_Uq5vYqboCR",
-      "strength": "hard",
-      "reason": "Y4 translations on a grid is prerequisite to formal reflection and translation"
     },
     {
       "topicId": "mt_EGIlsfHxb6",
@@ -7570,31 +7450,31 @@
       "reason": "Grid references extend reading and creating maps"
     },
     {
-      "topicId": "mt_eKJG-0eC6D",
+      "topicId": "mt_oderfUBZPw",
       "prerequisiteId": "mt_bESTSBB0wK",
       "strength": "hard",
       "reason": "KS3 chart construction includes pie charts for categorical data, extending KS2 pie chart construction and interpretation (sector angles from data)"
     },
     {
-      "topicId": "mt_eKJG-0eC6D",
+      "topicId": "mt_oderfUBZPw",
       "prerequisiteId": "mt_ChjMU2GDJa",
       "strength": "hard",
       "reason": "KS3 construction of bar and vertical line (bar) charts for numerical data, and choosing representations for the data type, builds directly on KS2 presentation of discrete and continuous data with appropriate graphs including bar charts"
     },
     {
-      "topicId": "mt_eKJG-0eC6D",
+      "topicId": "mt_oderfUBZPw",
       "prerequisiteId": "mt_Cqm8iy48UI",
       "strength": "hard",
       "reason": "Frequency tables extend KS2 table interpretation to grouped numerical data"
     },
     {
-      "topicId": "mt_eKJG-0eC6D",
+      "topicId": "mt_oderfUBZPw",
       "prerequisiteId": "mt_fmm-P17Vka",
       "strength": "soft",
       "reason": "Constructing and interpreting frequency tables and charts draws on frequency and distribution vocabulary"
     },
     {
-      "topicId": "mt_eKJG-0eC6D",
+      "topicId": "mt_oderfUBZPw",
       "prerequisiteId": "mt_iEXqN48w3x",
       "strength": "soft",
       "reason": "Pie chart construction requires calculating percentages/fractions for angle calculation"
@@ -7618,14 +7498,14 @@
       "reason": "'How the internet sends data' builds on 'Computer networks'"
     },
     {
-      "topicId": "mt_EmR5n58jZt",
+      "topicId": "mt_AR-K72OIIO",
       "prerequisiteId": "mt_DyGBW3ZHh3",
       "strength": "hard",
       "reason": "Solving mult/div problems requires computational skills"
     },
     {
-      "topicId": "mt_EmR5n58jZt",
-      "prerequisiteId": "mt_wh3UqnWsa7",
+      "topicId": "mt_AR-K72OIIO",
+      "prerequisiteId": "mt_Zdv-b-iW5K",
       "strength": "soft",
       "reason": "scaling/correspondence problems need written/known-fact multiplication and division (DyGB, kept hard); the Y2 problem claim (near-duplicate of PZ90/GRWw) is a teaching step"
     },
@@ -7697,19 +7577,13 @@
     },
     {
       "topicId": "mt_Ep7TDFuYUa",
-      "prerequisiteId": "mt_FbDKeLfBCo",
-      "strength": "hard",
-      "reason": "Diagram-based equivalent fractions is prerequisite to formal equivalence understanding"
-    },
-    {
-      "topicId": "mt_Ep7TDFuYUa",
       "prerequisiteId": "mt_ndGqFPWyen",
       "strength": "hard",
       "reason": "Must understand unit fractions to reason about equivalence"
     },
     {
       "topicId": "mt_Ep7TDFuYUa",
-      "prerequisiteId": "mt_NoB20kVa4w",
+      "prerequisiteId": "mt_Kr3IyA6m-O",
       "strength": "hard",
       "reason": "Equivalent fractions as the same point on a number line directly uses the fraction number-line representation"
     },
@@ -7736,12 +7610,6 @@
       "prerequisiteId": "mt_-YYnLLIZh5",
       "strength": "hard",
       "reason": "Greenhouse radiation physics depends on sun as driver of weather"
-    },
-    {
-      "topicId": "mt_eSv_w46u6H",
-      "prerequisiteId": "mt_1YwOCMMwD8",
-      "strength": "hard",
-      "reason": "Constructing Venn diagrams is the representational skill for the set enumeration work in mt_1YwOCMMwD8"
     },
     {
       "topicId": "mt__evtvKA25j",
@@ -7790,12 +7658,6 @@
       "prerequisiteId": "mt_bKlnc7dyVK",
       "strength": "hard",
       "reason": "Must understand fossils before learning about Mary Anning's fossil discoveries"
-    },
-    {
-      "topicId": "mt_EXlmTURK_o",
-      "prerequisiteId": "mt_2XDGT5tei1",
-      "strength": "soft",
-      "reason": "Hour/day relations support discussion of time units but do not establish or gate calendar-length and seconds-per-minute knowledge."
     },
     {
       "topicId": "mt_EXO1bJ3G_v",
@@ -7972,25 +7834,19 @@
       "reason": "Noticing place-value and operational structures in maths is the domain-specific application of the universal pattern-recognition habit"
     },
     {
-      "topicId": "mt_FbDKeLfBCo",
+      "topicId": "mt_Ep7TDFuYUa",
       "prerequisiteId": "mt_g3W0mdADVu",
       "strength": "hard",
       "reason": "the simplest equivalence (two quarters equal one half, seen in drawings) is the real readiness for small-denominator equivalence"
     },
     {
-      "topicId": "mt_FbDKeLfBCo",
-      "prerequisiteId": "mt_Kr3IyA6m-O",
-      "strength": "soft",
-      "reason": "Number line supports seeing equivalent fractions as the same point"
-    },
-    {
-      "topicId": "mt_FbDKeLfBCo",
-      "prerequisiteId": "mt_MyGblah2yY",
+      "topicId": "mt_Ep7TDFuYUa",
+      "prerequisiteId": "mt_cFltwUQi-d",
       "strength": "soft",
       "reason": "Showing equivalent fractions with diagrams does not require writing fraction-of-amount calculations (1/2 of 10 = 5); MyGb remains useful background. Real readiness is FbDK -> g3W0 (two quarters equal one half)"
     },
     {
-      "topicId": "mt_FbDKeLfBCo",
+      "topicId": "mt_Ep7TDFuYUa",
       "prerequisiteId": "mt_vKcxX6iNOA",
       "strength": "hard",
       "reason": "Recognising and showing equivalent fractions requires that vocabulary"
@@ -8237,7 +8093,7 @@
     },
     {
       "topicId": "mt_fLOkq-HfPB",
-      "prerequisiteId": "mt_xppl18avyY",
+      "prerequisiteId": "mt_ylXdiVRAYv",
       "strength": "soft",
       "reason": "Classifying and counting objects into categories is an early modelling activity"
     },
@@ -8312,12 +8168,6 @@
       "prerequisiteId": "mt_h0gJcSuwdL",
       "strength": "hard",
       "reason": "Unequal sharing is ratio reasoning in context"
-    },
-    {
-      "topicId": "mt_FP-mjXaq3B",
-      "prerequisiteId": "mt_Ep7TDFuYUa",
-      "strength": "hard",
-      "reason": "Must understand equivalence before generating equivalent fractions"
     },
     {
       "topicId": "mt_fpPLWFIRVo",
@@ -8506,16 +8356,10 @@
       "reason": "KS3 natural selection underpins kin selection, sexual selection, and behavioural game theory as extensions of the same mechanism"
     },
     {
-      "topicId": "mt_FvEq4heNBx",
+      "topicId": "mt_WsM4EmdOLe",
       "prerequisiteId": "mt_MCu_SNg_OW",
       "strength": "hard",
       "reason": "Short division by 2-digit extends Y5 short division by 1-digit"
-    },
-    {
-      "topicId": "mt_FvEq4heNBx",
-      "prerequisiteId": "mt_WsM4EmdOLe",
-      "strength": "soft",
-      "reason": "Choosing short vs long division requires knowing both methods"
     },
     {
       "topicId": "mt_FVERuBoCD1",
@@ -8843,7 +8687,7 @@
     },
     {
       "topicId": "mt_gC-6JXAG5S",
-      "prerequisiteId": "mt_xACS3rWWDp",
+      "prerequisiteId": "mt_g3W0mdADVu",
       "strength": "hard",
       "reason": "Eighths by repeated halving build on halves and quarters of shapes"
     },
@@ -9008,18 +8852,6 @@
       "prerequisiteId": "mt_o0vTMl8vj5",
       "strength": "hard",
       "reason": "'Inside a computer' builds on 'Parts of a computer' (basic components and input/output before internal components)"
-    },
-    {
-      "topicId": "mt_glPPG-kTQY",
-      "prerequisiteId": "mt_m1W6nTQJ2b",
-      "strength": "hard",
-      "reason": "Adding within 100 extends within-20 strategies to larger numbers"
-    },
-    {
-      "topicId": "mt_glPPG-kTQY",
-      "prerequisiteId": "mt_THl9GLxwoL",
-      "strength": "hard",
-      "reason": "Adding within 100 using PV requires understanding tens and ones"
     },
     {
       "topicId": "mt_GLY3R3YSlf",
@@ -9208,12 +9040,6 @@
       "reason": "Using arrays for division requires understanding division as grouping"
     },
     {
-      "topicId": "mt_GRWwTDZ3wD",
-      "prerequisiteId": "mt_PZ909yPrEC",
-      "strength": "hard",
-      "reason": "Using arrays requires understanding what multiplication means"
-    },
-    {
       "topicId": "mt_gTDqxYkLs9",
       "prerequisiteId": "mt_4IVWRAZoNC",
       "strength": "soft",
@@ -9269,7 +9095,7 @@
     },
     {
       "topicId": "mt_gtTl3R5buH",
-      "prerequisiteId": "mt_B1zj1RwQ3a",
+      "prerequisiteId": "mt_GRWwTDZ3wD",
       "strength": "hard",
       "reason": "Extends array-based repeated addition to formal multiplication interpretation"
     },
@@ -9346,12 +9172,6 @@
       "reason": "Tables fluency to 12×12 is prerequisite to recognising square numbers"
     },
     {
-      "topicId": "mt_GzcJEVkNRn",
-      "prerequisiteId": "mt_Jvvh5P06NV",
-      "strength": "hard",
-      "reason": "Must see tiling→multiplication connection before computing area via side lengths"
-    },
-    {
       "topicId": "mt_gZIo5oiBMt",
       "prerequisiteId": "mt_mLPEMpYb_R",
       "strength": "soft",
@@ -9362,12 +9182,6 @@
       "prerequisiteId": "mt_-3udyo6VyB",
       "strength": "hard",
       "reason": "Understanding quadratic graphs requires prior experience plotting linear graphs"
-    },
-    {
-      "topicId": "mt_h02-C8PRrj",
-      "prerequisiteId": "mt_nRksLqt-iR",
-      "strength": "hard",
-      "reason": "Comparing cross-sections requires knowing the properties of 3-D objects"
     },
     {
       "topicId": "mt_H0ajATAlus",
@@ -9460,7 +9274,7 @@
       "reason": "Must understand the Empire before understanding its fall"
     },
     {
-      "topicId": "mt_H6LlpWgEYS",
+      "topicId": "mt_HlNSurPVDp",
       "prerequisiteId": "mt_ChjMU2GDJa",
       "strength": "hard",
       "reason": "Y4 bar charts and time graphs are prerequisite to line graph problem-solving"
@@ -9617,7 +9431,7 @@
     },
     {
       "topicId": "mt_hBZwbst0ow",
-      "prerequisiteId": "mt_Vi4Vo5xs_g",
+      "prerequisiteId": "mt_TqDq6jyOmL",
       "strength": "hard",
       "reason": "Decimal-step sequences require reading and writing decimal numbers (tenths and hundredths)"
     },
@@ -9826,13 +9640,7 @@
       "reason": "Extended cohesive devices builds on basic paragraph linking"
     },
     {
-      "topicId": "mt_HJTuIGHvcR",
-      "prerequisiteId": "mt_zfy1gOEewd",
-      "strength": "hard",
-      "reason": "Subtracting multiples of 10 requires understanding decade numbers as tens"
-    },
-    {
-      "topicId": "mt_HJTuIGHvcR",
+      "topicId": "mt_glPPG-kTQY",
       "prerequisiteId": "mt_zuKAX6lcYR",
       "strength": "hard",
       "reason": "Subtracting multiples of 10 requires understanding subtraction"
@@ -9893,12 +9701,6 @@
     },
     {
       "topicId": "mt_HlNSurPVDp",
-      "prerequisiteId": "mt_H6LlpWgEYS",
-      "strength": "hard",
-      "reason": "Y6 line graph construction and interpretation directly extends Y5 line graph problem-solving"
-    },
-    {
-      "topicId": "mt_HlNSurPVDp",
       "prerequisiteId": "mt_u5HkSxZECM",
       "strength": "hard",
       "reason": "Constructing and interpreting line graphs requires vocabulary: axis, scale, continuous data, line graph"
@@ -9911,7 +9713,7 @@
     },
     {
       "topicId": "mt_HLUqHJ9Y7n",
-      "prerequisiteId": "mt_LlMl2PbaZe",
+      "prerequisiteId": "mt_wPgpMJ0-PA",
       "strength": "hard",
       "reason": "Patterns in zeros when ×÷ by powers of 10 builds on fluent ×÷ by 10/100/1000"
     },
@@ -10054,12 +9856,6 @@
       "reason": "Basic prerequisite (Ontario G1 readiness review): Identifying a vertical line of symmetry is the real prerequisite."
     },
     {
-      "topicId": "mt_hR2Y7NhMSY",
-      "prerequisiteId": "mt_SH7QgFl8-v",
-      "strength": "soft",
-      "reason": "Softened (Ontario G1 readiness review): Full grid transformations are not needed to complete a simple symmetric figure; checking is by folding."
-    },
-    {
       "topicId": "mt_HrgDjxcWvf",
       "prerequisiteId": "mt__CMXZiPfTV",
       "strength": "hard",
@@ -10082,12 +9878,6 @@
       "prerequisiteId": "mt_sBcRdUfAzV",
       "strength": "hard",
       "reason": "Vertical line symmetry in Y2 is prerequisite to finding symmetry lines in multiple orientations"
-    },
-    {
-      "topicId": "mt_hRZyKvz1KN",
-      "prerequisiteId": "mt_SH7QgFl8-v",
-      "strength": "soft",
-      "reason": "Finding lines of symmetry in 2-D shapes does not require carrying out grid transformations; reflection experience is helpful background. hRZy keeps its hard prerequisite sBcR (2-D shape properties)"
     },
     {
       "topicId": "mt_h_shhH-6DC",
@@ -10235,7 +10025,7 @@
     },
     {
       "topicId": "mt_hyvHv2BCwb",
-      "prerequisiteId": "mt_xACS3rWWDp",
+      "prerequisiteId": "mt_g3W0mdADVu",
       "strength": "hard",
       "reason": "Comparing share sizes requires experience partitioning into halves and quarters"
     },
@@ -10378,16 +10168,10 @@
       "reason": "Shape classification supports completing polygons on grid"
     },
     {
-      "topicId": "mt_I5j1ZWo2cn",
+      "topicId": "mt_glPPG-kTQY",
       "prerequisiteId": "mt_kw7xmp68rU",
       "strength": "hard",
       "reason": "Adding/subtracting tens builds on mentally finding 10 more or less"
-    },
-    {
-      "topicId": "mt_I5j1ZWo2cn",
-      "prerequisiteId": "mt_THl9GLxwoL",
-      "strength": "hard",
-      "reason": "Adding/subtracting tens requires place value understanding"
     },
     {
       "topicId": "mt_I65kFjWwnF",
@@ -10510,13 +10294,7 @@
       "reason": "Research stations context enriches the then-vs-now comparison"
     },
     {
-      "topicId": "mt_idbKDrf9qZ",
-      "prerequisiteId": "mt_ndGqFPWyen",
-      "strength": "hard",
-      "reason": "Must understand unit fractions to express area parts as 1/b"
-    },
-    {
-      "topicId": "mt_idbKDrf9qZ",
+      "topicId": "mt_ndGqFPWyen",
       "prerequisiteId": "mt_Xp-rj46S2w",
       "strength": "hard",
       "reason": "Prior partitioning experience feeds into area-fraction work"
@@ -10912,14 +10690,14 @@
       "reason": "Understanding Arctic vs Antarctic geography enriches the exploration narrative"
     },
     {
-      "topicId": "mt_isojCL9yy-",
+      "topicId": "mt_pjfmCMMPjO",
       "prerequisiteId": "mt_aPBzD28_mT",
       "strength": "soft",
       "reason": "Place-value understanding supports reasoning about tens"
     },
     {
-      "topicId": "mt_isojCL9yy-",
-      "prerequisiteId": "mt_WX30dzi4dt",
+      "topicId": "mt_pjfmCMMPjO",
+      "prerequisiteId": "mt_K5jM7vlVhA",
       "strength": "hard",
       "reason": "Multiplying by multiples of 10 requires single-digit fluency"
     },
@@ -10972,13 +10750,13 @@
       "reason": "Must understand Antarctic geography before learning about the Treaty governing it"
     },
     {
-      "topicId": "mt_IuHa5UI5od",
+      "topicId": "mt_d7XktBQPxm",
       "prerequisiteId": "mt_NSC3LT_-ch",
       "strength": "soft",
       "reason": "GB route: estimating how much containers hold gives experience of volume as an amount of space; soft because this node is GB-only"
     },
     {
-      "topicId": "mt_IuHa5UI5od",
+      "topicId": "mt_d7XktBQPxm",
       "prerequisiteId": "mt_y1n0Zwhoca",
       "strength": "hard",
       "reason": "Measuring volume with unit cubes extends measuring area by counting unit squares, and the evidence contrasts volume with area"
@@ -11548,7 +11326,7 @@
       "reason": "The full BODMAS/PEMDAS convention extends understanding of grouping symbols to all operations"
     },
     {
-      "topicId": "mt_jHv4BgRK8B",
+      "topicId": "mt_e7tLi9SCIE",
       "prerequisiteId": "mt_e4x3l2JeLI",
       "strength": "soft",
       "reason": "Standard-tool measurement provides one way to obtain counts in two units; supplied uniform informal units already support the unit-size / count relationship without the whole standard-tool selection and ruler-reading claim."
@@ -11824,7 +11602,7 @@
       "reason": "Must know what computers are before understanding robots as programmable machines"
     },
     {
-      "topicId": "mt_Jvvh5P06NV",
+      "topicId": "mt_GzcJEVkNRn",
       "prerequisiteId": "mt_y1n0Zwhoca",
       "strength": "hard",
       "reason": "Counting unit squares is prerequisite to connecting tiling to multiplication"
@@ -11962,22 +11740,10 @@
       "reason": "KS3 variation within species builds on KS2 recognition that living things can be grouped by observable features"
     },
     {
-      "topicId": "mt_k2WE0-22-4",
-      "prerequisiteId": "mt_cFltwUQi-d",
-      "strength": "hard",
-      "reason": "Finding fractions of discrete sets extends finding fractions of shapes/quantities"
-    },
-    {
-      "topicId": "mt_k2WE0-22-4",
+      "topicId": "mt_cFltwUQi-d",
       "prerequisiteId": "mt_gC-6JXAG5S",
       "strength": "soft",
       "reason": "Halves, quarters and eighths by repeated halving lead into unit fractions"
-    },
-    {
-      "topicId": "mt_k2WE0-22-4",
-      "prerequisiteId": "mt_LpSuPgL31x",
-      "strength": "soft",
-      "reason": "Finding 1/4 of 12 objects connects to division as sharing equally"
     },
     {
       "topicId": "mt_K3R0yaHVcx",
@@ -12082,14 +11848,8 @@
       "reason": "Emotions influencing decisions builds on body-emotion awareness"
     },
     {
-      "topicId": "mt_KaF0SQvaiu",
-      "prerequisiteId": "mt_uhuxX8sg9f",
-      "strength": "hard",
-      "reason": "Measuring length with units requires first being able to compare lengths directly"
-    },
-    {
       "topicId": "mt_KbCCmLmxYN",
-      "prerequisiteId": "mt_H6LlpWgEYS",
+      "prerequisiteId": "mt_HlNSurPVDp",
       "strength": "soft",
       "reason": "Interpreting visual information in non-fiction texts draws on line graph reading skills from Math"
     },
@@ -12185,7 +11945,7 @@
     },
     {
       "topicId": "mt_kdWoAel3Zl",
-      "prerequisiteId": "mt_Vi4Vo5xs_g",
+      "prerequisiteId": "mt_TqDq6jyOmL",
       "strength": "hard",
       "reason": "Decimal notation for 10ths/100ths is prerequisite to extending to thousandths"
     },
@@ -12922,13 +12682,13 @@
       "reason": "Advanced adaptive immunity and vaccination science depends on immune system basics covering pathogens and defence responses"
     },
     {
-      "topicId": "mt_LlMl2PbaZe",
+      "topicId": "mt_wPgpMJ0-PA",
       "prerequisiteId": "mt_kDMKJ5Ztt6",
       "strength": "hard",
       "reason": "Dividing by 10/100 (Y4 fractions context) is prerequisite to ×÷ by 10/100/1000 with decimals"
     },
     {
-      "topicId": "mt_LlMl2PbaZe",
+      "topicId": "mt_wPgpMJ0-PA",
       "prerequisiteId": "mt_QqG6IdmTSE",
       "strength": "hard",
       "reason": "×10 place-value relationship is prerequisite to ×÷ by powers of 10"
@@ -13004,12 +12764,6 @@
       "prerequisiteId": "mt_wq-1OJ_8s5",
       "strength": "hard",
       "reason": "Conjunction functions builds on subordination/coordination"
-    },
-    {
-      "topicId": "mt_lNGpnILM5C",
-      "prerequisiteId": "mt_Ac7oMWhyPw",
-      "strength": "hard",
-      "reason": "Identifying digit value in 3dp numbers requires reading decimals to thousandths"
     },
     {
       "topicId": "mt_LNYTNpJOGT",
@@ -13259,7 +13013,7 @@
     },
     {
       "topicId": "mt_lxaM6iVpdr",
-      "prerequisiteId": "mt_efOeaGFyGM",
+      "prerequisiteId": "mt_SH7QgFl8-v",
       "strength": "hard",
       "reason": "Coordinate-plane translations/reflections extend Y5 informal transformations"
     },
@@ -13268,12 +13022,6 @@
       "prerequisiteId": "mt_R4AY0LKxfl",
       "strength": "hard",
       "reason": "Transformations on coordinate plane require four-quadrant coordinates"
-    },
-    {
-      "topicId": "mt_lxaM6iVpdr",
-      "prerequisiteId": "mt_SH7QgFl8-v",
-      "strength": "hard",
-      "reason": "Drawing and describing translations and reflections on coordinate planes is the direct application of transformation diagram skills"
     },
     {
       "topicId": "mt_LxK9OKZQZX",
@@ -13355,7 +13103,7 @@
     },
     {
       "topicId": "mt_m1W6nTQJ2b",
-      "prerequisiteId": "mt__we2TDqnJx",
+      "prerequisiteId": "mt_s2mfRBoTal",
       "strength": "hard",
       "reason": "Strategies for within-20 calculation build on fluent within-10 knowledge"
     },
@@ -13379,7 +13127,7 @@
     },
     {
       "topicId": "mt_M2v1A9OEuM",
-      "prerequisiteId": "mt_R2ccrI-nKD",
+      "prerequisiteId": "mt_aPBzD28_mT",
       "strength": "soft",
       "reason": "Understanding multiples of 100 supports skip counting by 100s"
     },
@@ -13493,7 +13241,7 @@
     },
     {
       "topicId": "mt_MCu_SNg_OW",
-      "prerequisiteId": "mt_WX30dzi4dt",
+      "prerequisiteId": "mt_K5jM7vlVhA",
       "strength": "hard",
       "reason": "Fluent ×÷ within 100 is prerequisite to short division of larger numbers"
     },
@@ -13553,12 +13301,6 @@
     },
     {
       "topicId": "mt_MFfYcnv6Tv",
-      "prerequisiteId": "mt_e4V6hvcuEJ",
-      "strength": "soft",
-      "reason": "Identifying right angles and turns is supported by the convention of marking right angles with a small square"
-    },
-    {
-      "topicId": "mt_MFfYcnv6Tv",
       "prerequisiteId": "mt_TdV9YGJEoY",
       "strength": "hard",
       "reason": "Right angles as quarter turns extends Y2 turn vocabulary"
@@ -13594,19 +13336,13 @@
       "reason": "Evaporation knowledge supports understanding recovery of dissolved substances"
     },
     {
-      "topicId": "mt_MgsDabdnr1",
-      "prerequisiteId": "mt_0XxyaQLRhn",
-      "strength": "hard",
-      "reason": "Quarter past and quarter to build on reading hours and half hours"
-    },
-    {
-      "topicId": "mt_MgsDabdnr1",
+      "topicId": "mt_HNOPGJYiRK",
       "prerequisiteId": "mt_gC-6JXAG5S",
       "strength": "soft",
       "reason": "Quarter past/to links to a quarter of an hour (re-pointed from retired Fractions of time and events)"
     },
     {
-      "topicId": "mt_MgsDabdnr1",
+      "topicId": "mt_HNOPGJYiRK",
       "prerequisiteId": "mt_Y9XKzLrUAZ",
       "strength": "soft",
       "reason": "Quarter turns connect to quarter past and quarter to"
@@ -13646,12 +13382,6 @@
       "prerequisiteId": "mt_pAuo9Op89t",
       "strength": "hard",
       "reason": "Breaking tasks into steps builds on growth mindset perseverance"
-    },
-    {
-      "topicId": "mt_MJZA90uc6H",
-      "prerequisiteId": "mt_eiB3-6pu6a",
-      "strength": "hard",
-      "reason": "Exploring area/perimeter relationship requires area and perimeter formula knowledge"
     },
     {
       "topicId": "mt_mKAZTqItRG",
@@ -13912,12 +13642,6 @@
       "reason": "Need to recognise 2-D shapes before composing them into composites"
     },
     {
-      "topicId": "mt_MqqR7VUoz1",
-      "prerequisiteId": "mt_XjwUlmxdCT",
-      "strength": "hard",
-      "reason": "Composing 2-D shapes at Grade 1 level extends the Kindergarten concept of composing simple shapes"
-    },
-    {
       "topicId": "mt_mquPi2IP-J",
       "prerequisiteId": "mt_i80I-1MLP2",
       "strength": "soft",
@@ -13982,12 +13706,6 @@
       "prerequisiteId": "mt_FW9_8F52bw",
       "strength": "hard",
       "reason": "'Annotated timelines' builds on 'Short Research Projects'"
-    },
-    {
-      "topicId": "mt_mr_Vk7FGzK",
-      "prerequisiteId": "mt_s2mfRBoTal",
-      "strength": "hard",
-      "reason": "Adding/subtracting to 20 procedurally requires knowing the number bonds"
     },
     {
       "topicId": "mt_M-S5oQhxYa",
@@ -14134,22 +13852,10 @@
       "reason": "Emotional literacy mastery depends on advanced emotion regulation skills"
     },
     {
-      "topicId": "mt_MyGblah2yY",
+      "topicId": "mt_cFltwUQi-d",
       "prerequisiteId": "mt_8RmpkDxT9L",
       "strength": "soft",
       "reason": "Writing fraction sentences (1/2 of 6 = 3) requires understanding the = sign"
-    },
-    {
-      "topicId": "mt_MyGblah2yY",
-      "prerequisiteId": "mt_cFltwUQi-d",
-      "strength": "hard",
-      "reason": "Writing fractions and recognising equivalence requires knowing what the fractions mean"
-    },
-    {
-      "topicId": "mt_MyGblah2yY",
-      "prerequisiteId": "mt_vKcxX6iNOA",
-      "strength": "hard",
-      "reason": "Writing fractions and recognising equivalence requires 'equivalent fraction' vocabulary"
     },
     {
       "topicId": "mt_mywsN77hGZ",
@@ -14434,12 +14140,6 @@
       "reason": "Understanding a/b as a parts of 1/b requires numerator, denominator, and unit fraction vocabulary"
     },
     {
-      "topicId": "mt_ndGqFPWyen",
-      "prerequisiteId": "mt_Xp-rj46S2w",
-      "strength": "hard",
-      "reason": "Partition into equal shares is prerequisite to understanding unit fractions"
-    },
-    {
       "topicId": "mt_NDZYiLvApW",
       "prerequisiteId": "mt_5S4byWDX6n",
       "strength": "soft",
@@ -14638,13 +14338,7 @@
       "reason": "Must gather/record data before analysing data from design tests"
     },
     {
-      "topicId": "mt_NoB20kVa4w",
-      "prerequisiteId": "mt_Kr3IyA6m-O",
-      "strength": "hard",
-      "reason": "Prior number-line fraction experience feeds into formal unit-fraction placement"
-    },
-    {
-      "topicId": "mt_NoB20kVa4w",
+      "topicId": "mt_Kr3IyA6m-O",
       "prerequisiteId": "mt_ndGqFPWyen",
       "strength": "hard",
       "reason": "Must understand unit fractions before placing them on number line"
@@ -14729,7 +14423,7 @@
     },
     {
       "topicId": "mt_nRksLqt-iR",
-      "prerequisiteId": "mt_REwgr0d_ss",
+      "prerequisiteId": "mt_vnJEztczji",
       "strength": "hard",
       "reason": "Cross-section visualisation extends KS2 building 3D shapes and making nets"
     },
@@ -15125,12 +14819,6 @@
     },
     {
       "topicId": "mt_oderfUBZPw",
-      "prerequisiteId": "mt_ChjMU2GDJa",
-      "strength": "soft",
-      "reason": "Presenting discrete and continuous data with different graphs (bar charts versus time graphs) supports the histogram-versus-bar-chart distinction"
-    },
-    {
-      "topicId": "mt_oderfUBZPw",
       "prerequisiteId": "mt_JRzXQl9M7c",
       "strength": "soft",
       "reason": "A dot plot shows individual values along the same kind of numerical scale that a histogram groups into equal-width intervals"
@@ -15154,16 +14842,10 @@
       "reason": "Knowing the difference between discrete (counted) and continuous (measured) data supports explaining why histogram bars touch on a continuous scale"
     },
     {
-      "topicId": "mt_oDlduFnemk",
+      "topicId": "mt_jBQS-CicNn",
       "prerequisiteId": "mt_QysgF57dxh",
       "strength": "hard",
       "reason": "Coordinate system builds on understanding perpendicular lines"
-    },
-    {
-      "topicId": "mt_oDU_8zMZjp",
-      "prerequisiteId": "mt_aPBzD28_mT",
-      "strength": "hard",
-      "reason": "Mental add/sub of ones to three-digit numbers requires knowing place value"
     },
     {
       "topicId": "mt_oDU_8zMZjp",
@@ -15347,7 +15029,7 @@
     },
     {
       "topicId": "mt_oMkQQ2O-ML",
-      "prerequisiteId": "mt_1KkvzwYxbR",
+      "prerequisiteId": "mt_vXRzMbiPff",
       "strength": "soft",
       "reason": "Negative balances use negative numbers in context"
     },
@@ -15419,7 +15101,7 @@
     },
     {
       "topicId": "mt_o_p-3tCxiM",
-      "prerequisiteId": "mt_vKcxX6iNOA",
+      "prerequisiteId": "mt_w1_advfract",
       "strength": "hard",
       "reason": "Converting between mixed numbers and improper fractions requires both terms"
     },
@@ -15458,12 +15140,6 @@
       "prerequisiteId": "mt_mDp-1vlL3R",
       "strength": "hard",
       "reason": "Advanced empathy depends on earlier empathy foundations"
-    },
-    {
-      "topicId": "mt_oqziWKry-L",
-      "prerequisiteId": "mt_e4V6hvcuEJ",
-      "strength": "hard",
-      "reason": "Angle sum rules (360° at a point, 180° on a line) are applied through reading angle diagrams with correct notation"
     },
     {
       "topicId": "mt_oqziWKry-L",
@@ -15743,7 +15419,7 @@
     },
     {
       "topicId": "mt_OzRZ89GrQW",
-      "prerequisiteId": "mt_cqSf213hSa",
+      "prerequisiteId": "mt_KaF0SQvaiu",
       "strength": "hard",
       "reason": "Basic prerequisite (Ontario G1 readiness review): Measuring length with same-size units is the real prerequisite."
     },
@@ -16042,18 +15718,6 @@
       "reason": "Place-value knowledge supports mental strategies like 40 × 6"
     },
     {
-      "topicId": "mt_pjfmCMMPjO",
-      "prerequisiteId": "mt_K5jM7vlVhA",
-      "strength": "soft",
-      "reason": "40 × 6, ×0/×1 and three-factor products use known/derived single-digit facts and place value, not all 12 × 12 facts"
-    },
-    {
-      "topicId": "mt_pjfmCMMPjO",
-      "prerequisiteId": "mt_WX30dzi4dt",
-      "strength": "soft",
-      "reason": "fluent facts support mental multiplication but are not required (facts can be derived)"
-    },
-    {
       "topicId": "mt_p_jxNLdus4",
       "prerequisiteId": "mt_BhYJZUsErp",
       "strength": "hard",
@@ -16120,16 +15784,10 @@
       "reason": "'First Nations links to local Country' builds on 'Places change and are cared for'"
     },
     {
-      "topicId": "mt_PL9VkDwXfh",
+      "topicId": "mt_SXbZ3bC9z7",
       "prerequisiteId": "mt_b7T-CjOYUR",
       "strength": "soft",
       "reason": "comparing by common denominators or benchmarks does not require simplifying fractions (PL9V→SXbZ stays hard)"
-    },
-    {
-      "topicId": "mt_PL9VkDwXfh",
-      "prerequisiteId": "mt_SXbZ3bC9z7",
-      "strength": "hard",
-      "reason": "Comparing fractions >1 extends Y5 fraction comparison"
     },
     {
       "topicId": "mt_Pl-nsjYGZ3",
@@ -16241,7 +15899,7 @@
     },
     {
       "topicId": "mt_PPNDO7BUrY",
-      "prerequisiteId": "mt_k2WE0-22-4",
+      "prerequisiteId": "mt_cFltwUQi-d",
       "strength": "soft",
       "reason": "The Rhind Mathematical Papyrus works extensively with unit fractions; prior knowledge of unit fractions makes its mathematical significance tangible"
     },
@@ -16294,7 +15952,7 @@
       "reason": "Must take measurements before increasing accuracy/precision with repeat readings"
     },
     {
-      "topicId": "mt_PsylzZ9lHW",
+      "topicId": "mt_uDJY0X0hgo",
       "prerequisiteId": "mt_Gag_h98jWP",
       "strength": "hard",
       "reason": "Extending place value to any size builds directly on Y6 reading/writing/ordering numbers to 10,000,000"
@@ -16726,24 +16384,6 @@
       "reason": "Spelling with suffixes requires knowing 'suffix', 'root word', and understanding how suffixes attach"
     },
     {
-      "topicId": "mt_QDTO3GAgcq",
-      "prerequisiteId": "mt_89riIKwGYp",
-      "strength": "hard",
-      "reason": "Finding missing angles extends Y5 additive angle reasoning"
-    },
-    {
-      "topicId": "mt_QDTO3GAgcq",
-      "prerequisiteId": "mt_e4V6hvcuEJ",
-      "strength": "hard",
-      "reason": "Angles at a point, on a straight line, and vertically opposite are identified through reading standard diagram notation"
-    },
-    {
-      "topicId": "mt_QDTO3GAgcq",
-      "prerequisiteId": "mt_oqziWKry-L",
-      "strength": "hard",
-      "reason": "Point/straight-line/vertically-opposite angle rules build on Y5 angle-sum knowledge"
-    },
-    {
       "topicId": "mt_Qe2PsFmSAH",
       "prerequisiteId": "mt_ish_uH8vZe",
       "strength": "soft",
@@ -16955,7 +16595,7 @@
     },
     {
       "topicId": "mt_qMu1oc7ZHd",
-      "prerequisiteId": "mt_REwgr0d_ss",
+      "prerequisiteId": "mt_vnJEztczji",
       "strength": "soft",
       "reason": "recognising and building 3-D shapes supports handling models"
     },
@@ -17075,7 +16715,7 @@
     },
     {
       "topicId": "mt_qUGMyMYn9m",
-      "prerequisiteId": "mt_3S10OOGPqu",
+      "prerequisiteId": "mt_8OAGVdeTJ_",
       "strength": "hard",
       "reason": "Degree measurement system requires understanding what an angle is"
     },
@@ -17356,12 +16996,6 @@
       "reason": "Must understand medieval daily life before examining clothing as social marker"
     },
     {
-      "topicId": "mt_R2ccrI-nKD",
-      "prerequisiteId": "mt_8gy7uxRlF6",
-      "strength": "hard",
-      "reason": "Multiples of 100 require understanding 100 as a unit"
-    },
-    {
       "topicId": "mt_R2_rZ4F6r4",
       "prerequisiteId": "mt_hHcaPPtPzS",
       "strength": "hard",
@@ -17602,13 +17236,7 @@
       "reason": "Complex science graphs (scatter, line) build on maths discrete/continuous data graphing"
     },
     {
-      "topicId": "mt_REwgr0d_ss",
-      "prerequisiteId": "mt_vnJEztczji",
-      "strength": "hard",
-      "reason": "Recognising, describing, and building 3-D shapes by making nets is the core application of net literacy"
-    },
-    {
-      "topicId": "mt_REwgr0d_ss",
+      "topicId": "mt_vnJEztczji",
       "prerequisiteId": "mt_wUSbRt3-qw",
       "strength": "hard",
       "reason": "Building 3-D shapes extends Y5 recognition of 3-D from 2-D representations"
@@ -17957,7 +17585,7 @@
     },
     {
       "topicId": "mt_RVK655t391",
-      "prerequisiteId": "mt_1KkvzwYxbR",
+      "prerequisiteId": "mt_vXRzMbiPff",
       "strength": "hard",
       "reason": "Calculating intervals across zero extends Y5 negative number context"
     },
@@ -17987,7 +17615,7 @@
     },
     {
       "topicId": "mt_rxInpOQ74w",
-      "prerequisiteId": "mt_9QzSnn8m80",
+      "prerequisiteId": "mt_w1_intaddsb",
       "strength": "hard",
       "reason": "Multiplying/dividing negatives requires adding/subtracting negatives first"
     },
@@ -18238,12 +17866,6 @@
       "reason": "Fluent fraction-decimal conversion builds on Y6 decimal fraction equivalents"
     },
     {
-      "topicId": "mt_SBkTGjiZjZ",
-      "prerequisiteId": "mt_W17Kbwm0-u",
-      "strength": "hard",
-      "reason": "Working between terminating decimals and fractions requires 'terminating decimal' vocabulary"
-    },
-    {
       "topicId": "mt_scbDHJZZHK",
       "prerequisiteId": "mt_SrmHaJXKrX",
       "strength": "hard",
@@ -18323,21 +17945,9 @@
     },
     {
       "topicId": "mt_sHJqh6UUya",
-      "prerequisiteId": "mt_-bMnJcPJy8",
-      "strength": "hard",
-      "reason": "The formal KS3 frequency analysis of experimental probability extends the bridging work on long-run behaviour introduced at age 10-11"
-    },
-    {
-      "topicId": "mt_sHJqh6UUya",
       "prerequisiteId": "mt_t0g2SlP404",
       "strength": "hard",
       "reason": "relative frequency estimates a probability placed on the 0–1 scale"
-    },
-    {
-      "topicId": "mt_sHJqh6UUya",
-      "prerequisiteId": "mt_vmQJAtAFuy",
-      "strength": "soft",
-      "reason": "vmQJ (KS3) and t0g2 state the same 0–1 probability scale; the gate moves to the universal canonical t0g2"
     },
     {
       "topicId": "mt_sHMpam8zcd",
@@ -18491,7 +18101,7 @@
     },
     {
       "topicId": "mt_snlqRCiA1R",
-      "prerequisiteId": "mt_oDlduFnemk",
+      "prerequisiteId": "mt_jBQS-CicNn",
       "strength": "hard",
       "reason": "Plotting points requires understanding the coordinate system"
     },
@@ -18527,7 +18137,7 @@
     },
     {
       "topicId": "mt_SOM6Imm2sO",
-      "prerequisiteId": "mt_-af65bxfdp",
+      "prerequisiteId": "mt_6oxQPNLHNv",
       "strength": "hard",
       "reason": "Interpreting unmarked intervals extends reading scales with labelled markings"
     },
@@ -18557,7 +18167,7 @@
     },
     {
       "topicId": "mt_SqhXQhAEUf",
-      "prerequisiteId": "mt_d8al9JcajP",
+      "prerequisiteId": "mt_w1_convdec1",
       "strength": "hard",
       "reason": "Selecting and sequencing a conversion inside a problem draws on the unit-conversion procedure."
     },
@@ -18596,24 +18206,6 @@
       "prerequisiteId": "mt_ewmuMMPAzP",
       "strength": "hard",
       "reason": "Formal columnar methods build on conceptual understanding of composing/decomposing"
-    },
-    {
-      "topicId": "mt_SsLWS_APM7",
-      "prerequisiteId": "mt_a1FdAsRKOF",
-      "strength": "hard",
-      "reason": "Fraction problems require addition/subtraction of fractions"
-    },
-    {
-      "topicId": "mt_SsLWS_APM7",
-      "prerequisiteId": "mt_IfEgu0X449",
-      "strength": "soft",
-      "reason": "Some problems require comparing fractions"
-    },
-    {
-      "topicId": "mt_SsLWS_APM7",
-      "prerequisiteId": "mt_k2WE0-22-4",
-      "strength": "hard",
-      "reason": "Fraction problems require finding fractions of quantities"
     },
     {
       "topicId": "mt_sSQlLOnAow",
@@ -18851,13 +18443,7 @@
     },
     {
       "topicId": "mt__t4afSyZRm",
-      "prerequisiteId": "mt_m1W6nTQJ2b",
-      "strength": "hard",
-      "reason": "Fluency within 20 requires prior strategy-based adding/subtracting within 20"
-    },
-    {
-      "topicId": "mt__t4afSyZRm",
-      "prerequisiteId": "mt__we2TDqnJx",
+      "prerequisiteId": "mt_s2mfRBoTal",
       "strength": "hard",
       "reason": "Fluency within 20 builds on fluency within 10"
     },
@@ -18880,13 +18466,13 @@
       "reason": "Prefix spelling Y3 builds on prefix un- from Y1"
     },
     {
-      "topicId": "mt_T76hKqXf0z",
+      "topicId": "mt_Zx1xZM-RbX",
       "prerequisiteId": "mt_OvyoRo47K-",
       "strength": "hard",
       "reason": "Associativity requires understanding addition as combining"
     },
     {
-      "topicId": "mt_T76hKqXf0z",
+      "topicId": "mt_Zx1xZM-RbX",
       "prerequisiteId": "mt_QCgbiVrwnp",
       "strength": "hard",
       "reason": "Associative property builds on commutative — both involve rearranging addends"
@@ -19016,12 +18602,6 @@
       "prerequisiteId": "mt_oqziWKry-L",
       "strength": "hard",
       "reason": "Builds on KS2 knowledge that angles at a point sum to 360° and on a line to 180°"
-    },
-    {
-      "topicId": "mt_tedML_iu4Y",
-      "prerequisiteId": "mt_QDTO3GAgcq",
-      "strength": "hard",
-      "reason": "KS3 angle facts extend KS2 angles at a point, on a line, and vertically opposite"
     },
     {
       "topicId": "mt_tegkuJA5gM",
@@ -19336,12 +18916,6 @@
       "reason": "Cross-paragraph linking extends KS2 linking ideas across paragraphs with adverbials"
     },
     {
-      "topicId": "mt_To9HdLy8vq",
-      "prerequisiteId": "mt_MewIRdzpzz",
-      "strength": "hard",
-      "reason": "Roman numerals to 100 is prerequisite to extending to 1000"
-    },
-    {
       "topicId": "mt_tpT9brpI6D",
       "prerequisiteId": "mt_d8al9JcajP",
       "strength": "hard",
@@ -19374,8 +18948,8 @@
     {
       "topicId": "mt_TqDq6jyOmL",
       "prerequisiteId": "mt_W17Kbwm0-u",
-      "strength": "soft",
-      "reason": "W17K is an integrated notation bundle (percentages, thousandths, 1/2 = 0.5 = 50%); writing decimal equivalents of tenths/hundredths does not need prior percent mastery"
+      "strength": "hard",
+      "reason": "Using decimal notation for fractions requires decimal, tenths, and hundredths vocabulary"
     },
     {
       "topicId": "mt_tqgZH11cP5",
@@ -19721,12 +19295,6 @@
     },
     {
       "topicId": "mt_uDJY0X0hgo",
-      "prerequisiteId": "mt_PsylzZ9lHW",
-      "strength": "hard",
-      "reason": "Ordering all number types requires understanding place value across the full system"
-    },
-    {
-      "topicId": "mt_uDJY0X0hgo",
       "prerequisiteId": "mt_RVK655t391",
       "strength": "hard",
       "reason": "Ordering with inequality symbols extends Y6 work with negative numbers in context"
@@ -19918,12 +19486,6 @@
       "reason": "five-minute reading (the original gate reason) is supportive but not required for every route"
     },
     {
-      "topicId": "mt_UNzojLkNdm",
-      "prerequisiteId": "mt_MgsDabdnr1",
-      "strength": "soft",
-      "reason": "Reading quarter hours supports reading time to the nearest minute"
-    },
-    {
       "topicId": "mt_UooUHC_V7U",
       "prerequisiteId": "mt_KJeEeTutJI",
       "strength": "hard",
@@ -19984,16 +19546,10 @@
       "reason": "Must know about different jobs before exploring how earning works in depth"
     },
     {
-      "topicId": "mt_Uq5vYqboCR",
+      "topicId": "mt_SH7QgFl8-v",
       "prerequisiteId": "mt_jBQS-CicNn",
       "strength": "hard",
       "reason": "Must understand coordinates before describing translations between positions"
-    },
-    {
-      "topicId": "mt_Uq5vYqboCR",
-      "prerequisiteId": "mt_SH7QgFl8-v",
-      "strength": "soft",
-      "reason": "describing left/right/up/down translations of points and shapes does not need rotations or diagonal reflections; Uq5v→jBQS (coordinates) stays hard"
     },
     {
       "topicId": "mt_uQI6mhU6hW",
@@ -20024,18 +19580,6 @@
       "prerequisiteId": "mt_u0TeRwRII_",
       "strength": "soft",
       "reason": "Placing the Mesozoic periods in order and understanding that different dinosaurs lived in different periods is contextualised by the prior knowledge that dinosaurs varied enormously in size — size variation across time periods supports the concept of evolutionary change"
-    },
-    {
-      "topicId": "mt_UQnAFPs83F",
-      "prerequisiteId": "mt_AKAtWEwpcj",
-      "strength": "hard",
-      "reason": "Adding two two-digit numbers requires ability to add ones to a two-digit number"
-    },
-    {
-      "topicId": "mt_UQnAFPs83F",
-      "prerequisiteId": "mt_I5j1ZWo2cn",
-      "strength": "hard",
-      "reason": "Adding two two-digit numbers requires ability to add tens to a two-digit number"
     },
     {
       "topicId": "mt_UR5LvBeyF1",
@@ -20108,12 +19652,6 @@
       "prerequisiteId": "mt_MBTVB-E-S7",
       "strength": "hard",
       "reason": "Separation techniques are chosen based on whether a substance is a mixture or pure compound"
-    },
-    {
-      "topicId": "mt_UTnDKQkVX5",
-      "prerequisiteId": "mt_B1zj1RwQ3a",
-      "strength": "hard",
-      "reason": "Partitioning rectangles into unit squares builds on understanding rectangular arrays"
     },
     {
       "topicId": "mt_uuB3owTqNY",
@@ -20429,7 +19967,7 @@
     },
     {
       "topicId": "mt_VAWV_l7J0D",
-      "prerequisiteId": "mt_mr_Vk7FGzK",
+      "prerequisiteId": "mt_m1W6nTQJ2b",
       "strength": "hard",
       "reason": "Word problems to 20 require the procedural ability to add/subtract to 20"
     },
@@ -20554,22 +20092,10 @@
       "reason": "Substitution requires understanding algebraic notation"
     },
     {
-      "topicId": "mt_Vi4Vo5xs_g",
+      "topicId": "mt_TqDq6jyOmL",
       "prerequisiteId": "mt_NaqEP8xDhZ",
       "strength": "hard",
       "reason": "10ths as 100ths supports using decimal notation for both"
-    },
-    {
-      "topicId": "mt_Vi4Vo5xs_g",
-      "prerequisiteId": "mt_TqDq6jyOmL",
-      "strength": "hard",
-      "reason": "Y4 decimal equivalents of 10ths/100ths is prerequisite to formal decimal notation for fractions"
-    },
-    {
-      "topicId": "mt_Vi4Vo5xs_g",
-      "prerequisiteId": "mt_W17Kbwm0-u",
-      "strength": "hard",
-      "reason": "Using decimal notation for fractions requires decimal, tenths, and hundredths vocabulary"
     },
     {
       "topicId": "mt_VI5kdtf28e",
@@ -20710,16 +20236,10 @@
       "reason": "Categorisation supports understanding shades of meaning"
     },
     {
-      "topicId": "mt_vmQJAtAFuy",
+      "topicId": "mt_t0g2SlP404",
       "prerequisiteId": "mt_xAf2bu9wYK",
       "strength": "soft",
       "reason": "Probability as a fraction requires expressing one quantity as a fraction of another"
-    },
-    {
-      "topicId": "mt_vmQJAtAFuy",
-      "prerequisiteId": "mt_Zt30Gxi-qp",
-      "strength": "hard",
-      "reason": "The formal KS3 treatment of probability as a 0-1 scale with fairness and equally-likely outcomes formalises what was practised in the age-10-11 calculation node"
     },
     {
       "topicId": "mt_VMS3kDQ8sA",
@@ -21065,7 +20585,7 @@
     },
     {
       "topicId": "mt_w6MxaaoMXZ",
-      "prerequisiteId": "mt_WX30dzi4dt",
+      "prerequisiteId": "mt_K5jM7vlVhA",
       "strength": "hard",
       "reason": "Spotting patterns in tables requires knowing the facts"
     },
@@ -21098,12 +20618,6 @@
       "prerequisiteId": "mt_vHzVa3SURC",
       "strength": "hard",
       "reason": "Interpreting y = mx + c requires substitution to generate coordinate pairs"
-    },
-    {
-      "topicId": "mt_WBdHkc2HTf",
-      "prerequisiteId": "mt_z5iwdZyeDr",
-      "strength": "hard",
-      "reason": "Recognising the relationship between y=mx+c and its graph requires moving fluently between algebraic and graphical representations"
     },
     {
       "topicId": "mt_wB-GBDkoNr",
@@ -21140,18 +20654,6 @@
       "prerequisiteId": "mt_H1pAi4F_Oh",
       "strength": "hard",
       "reason": "Deepens basic Greek gods knowledge from 5-7"
-    },
-    {
-      "topicId": "mt__we2TDqnJx",
-      "prerequisiteId": "mt_e8CZ7E5qW7",
-      "strength": "hard",
-      "reason": "Fluency within 10 requires knowing number bonds to 10"
-    },
-    {
-      "topicId": "mt__we2TDqnJx",
-      "prerequisiteId": "mt_ghF3Vv6taM",
-      "strength": "hard",
-      "reason": "Fluency within 10 extends from fluency within 5"
     },
     {
       "topicId": "mt_wE7-Gs9ENL",
@@ -21196,13 +20698,13 @@
       "reason": "Theme analysis extends KS2 identifying recurring themes"
     },
     {
-      "topicId": "mt_wh3UqnWsa7",
+      "topicId": "mt_Zdv-b-iW5K",
       "prerequisiteId": "mt_GRWwTDZ3wD",
       "strength": "soft",
       "reason": "Arrays are a key representation for solving multiplication/division problems"
     },
     {
-      "topicId": "mt_wh3UqnWsa7",
+      "topicId": "mt_Zdv-b-iW5K",
       "prerequisiteId": "mt_HhuSDxwDNM",
       "strength": "hard",
       "reason": "Solving multiplication/division problems requires knowing the table facts"
@@ -21311,13 +20813,7 @@
     },
     {
       "topicId": "mt_wPgpMJ0-PA",
-      "prerequisiteId": "mt_LlMl2PbaZe",
-      "strength": "hard",
-      "reason": "×÷ by 10/100/1000 to 3dp extends Y5 ×÷ by 10/100/1000"
-    },
-    {
-      "topicId": "mt_wPgpMJ0-PA",
-      "prerequisiteId": "mt_lNGpnILM5C",
+      "prerequisiteId": "mt_Ac7oMWhyPw",
       "strength": "hard",
       "reason": "Understanding digit shifting requires knowing what each decimal place represents"
     },
@@ -21401,12 +20897,6 @@
     },
     {
       "topicId": "mt_WsM4EmdOLe",
-      "prerequisiteId": "mt_MCu_SNg_OW",
-      "strength": "hard",
-      "reason": "Long division by 2-digit extends Y5 short division by 1-digit"
-    },
-    {
-      "topicId": "mt_WsM4EmdOLe",
       "prerequisiteId": "mt_XLP1IM3Qbb",
       "strength": "soft",
       "reason": "Checking division with multiplication requires fluent multiplication"
@@ -21482,12 +20972,6 @@
       "prerequisiteId": "mt_vJUa62bxeR",
       "strength": "hard",
       "reason": "Y3 drawing 2D and making 3D shapes is prerequisite to identifying 3D from 2D representations"
-    },
-    {
-      "topicId": "mt_wUSbRt3-qw",
-      "prerequisiteId": "mt_vnJEztczji",
-      "strength": "hard",
-      "reason": "Identifying 3-D shapes from 2-D representations requires understanding the relationship between a net and its solid"
     },
     {
       "topicId": "mt_wUyAZJikAA",
@@ -21580,22 +21064,16 @@
       "reason": "Understanding why pollinator decline threatens food security requires knowing that plants reproduce via pollination — covered in KS2 plant lifecycle"
     },
     {
-      "topicId": "mt_WX30dzi4dt",
+      "topicId": "mt_K5jM7vlVhA",
       "prerequisiteId": "mt_GDG9_SZmsO",
       "strength": "soft",
       "reason": "Using mult/div relationship as strategy supports fluency"
     },
     {
-      "topicId": "mt_WX30dzi4dt",
+      "topicId": "mt_K5jM7vlVhA",
       "prerequisiteId": "mt_HhuSDxwDNM",
       "strength": "hard",
       "reason": "Fluency within 100 builds on knowing 2/5/10 tables"
-    },
-    {
-      "topicId": "mt_WX30dzi4dt",
-      "prerequisiteId": "mt_wQ89AEXhz3",
-      "strength": "hard",
-      "reason": "Fluency within 100 builds on knowing 3/4/8 tables"
     },
     {
       "topicId": "mt_Wx5m6mwkpj",
@@ -21640,16 +21118,16 @@
       "reason": "Discussing how environments change and pose dangers uses habitat and conditions vocabulary"
     },
     {
-      "topicId": "mt_wzAZ8qFDc4",
-      "prerequisiteId": "mt_UQnAFPs83F",
+      "topicId": "mt_yTWxkzzoOZ",
+      "prerequisiteId": "mt_cChv2j_-Da",
       "strength": "hard",
       "reason": "Solving real problems with mental/written methods requires the procedural skill of adding/subtracting two-digit numbers"
     },
     {
-      "topicId": "mt_wzAZ8qFDc4",
+      "topicId": "mt_yTWxkzzoOZ",
       "prerequisiteId": "mt_VAWV_l7J0D",
-      "strength": "soft",
-      "reason": "Problem-solving in context extends from Y1 word problems"
+      "strength": "hard",
+      "reason": "Word problems within 100 extend word problems within 20"
     },
     {
       "topicId": "mt_Wzj1RETm9A",
@@ -21814,19 +21292,7 @@
       "reason": "Reading/writing numerals to 100 requires fluent rote counting to 100"
     },
     {
-      "topicId": "mt_xACS3rWWDp",
-      "prerequisiteId": "mt_g3W0mdADVu",
-      "strength": "hard",
-      "reason": "Partitioning into fourths/quarters extends from Y1 understanding of quarters"
-    },
-    {
-      "topicId": "mt_xACS3rWWDp",
-      "prerequisiteId": "mt_-hTTat0mBR",
-      "strength": "hard",
-      "reason": "Partitioning shapes into halves extends from Y1 understanding of halves"
-    },
-    {
-      "topicId": "mt_xACS3rWWDp",
+      "topicId": "mt_g3W0mdADVu",
       "prerequisiteId": "mt_PZ909yPrEC",
       "strength": "soft",
       "reason": "'Multiplication as repeated addition' (equal groups) supports the equal-groups-of-halves item in 'Halves & Quarters of Shapes'"
@@ -21946,18 +21412,6 @@
       "reason": "Age 8-9 precision is prerequisite to age 9-10 level"
     },
     {
-      "topicId": "mt_XfyqXLqzpx",
-      "prerequisiteId": "mt_3fwYu7imd4",
-      "strength": "hard",
-      "reason": "The formal mutually-exclusive outcomes rule extends the simpler complement rule introduced at age 10-11"
-    },
-    {
-      "topicId": "mt_XfyqXLqzpx",
-      "prerequisiteId": "mt_vmQJAtAFuy",
-      "strength": "hard",
-      "reason": "Probabilities summing to 1 builds directly on understanding the probability scale"
-    },
-    {
       "topicId": "mt_XG4RqUIXm8",
       "prerequisiteId": "mt_BLQ2_OXPod",
       "strength": "hard",
@@ -22042,13 +21496,7 @@
       "reason": "Character analysis and POV identification requires understanding of characters, settings, and events"
     },
     {
-      "topicId": "mt_XjwUlmxdCT",
-      "prerequisiteId": "mt_KJeEeTutJI",
-      "strength": "hard",
-      "reason": "Composing shapes requires recognising the component shapes"
-    },
-    {
-      "topicId": "mt_XjwUlmxdCT",
+      "topicId": "mt_MqqR7VUoz1",
       "prerequisiteId": "mt_yGv8doDAmp",
       "strength": "soft",
       "reason": "Composing shapes benefits from understanding shape attributes to know how pieces fit together"
@@ -22174,28 +21622,16 @@
       "reason": "Multiple main ideas builds on summarising single main idea"
     },
     {
-      "topicId": "mt_xppl18avyY",
+      "topicId": "mt_ylXdiVRAYv",
       "prerequisiteId": "mt__h7hvT4tEb",
       "strength": "soft",
       "reason": "Sorting categories by count benefits from ability to compare quantities"
     },
     {
-      "topicId": "mt_xppl18avyY",
+      "topicId": "mt_ylXdiVRAYv",
       "prerequisiteId": "mt_yqAL6O5i_v",
       "strength": "hard",
       "reason": "Counting objects in each category requires being able to count sets of objects"
-    },
-    {
-      "topicId": "mt_xPqczp7zPX",
-      "prerequisiteId": "mt_aPBzD28_mT",
-      "strength": "hard",
-      "reason": "Mental add/sub of hundreds requires three-digit PV"
-    },
-    {
-      "topicId": "mt_xPqczp7zPX",
-      "prerequisiteId": "mt_izien3ZX51",
-      "strength": "hard",
-      "reason": "Extends finding 100 more/less to adding arbitrary multiples of 100"
     },
     {
       "topicId": "mt_Xp-rj46S2w",
@@ -22205,7 +21641,7 @@
     },
     {
       "topicId": "mt_Xp-rj46S2w",
-      "prerequisiteId": "mt_xACS3rWWDp",
+      "prerequisiteId": "mt_g3W0mdADVu",
       "strength": "hard",
       "reason": "Extends partitioning from halves/fourths to include thirds"
     },
@@ -22336,18 +21772,6 @@
       "reason": "Complex missing-number problems extend simpler word problems"
     },
     {
-      "topicId": "mt_XV0B4kWwqL",
-      "prerequisiteId": "mt_M5PPDJStGm",
-      "strength": "hard",
-      "reason": "Counting to 120 extends fluent rote counting to 100"
-    },
-    {
-      "topicId": "mt_XV0B4kWwqL",
-      "prerequisiteId": "mt_x8TshvbbQT",
-      "strength": "hard",
-      "reason": "Counting and reading/writing to 120 extends from reading/writing numerals to 100"
-    },
-    {
       "topicId": "mt_xvKvxDXdJj",
       "prerequisiteId": "mt_of2GggtxFl",
       "strength": "soft",
@@ -22398,8 +21822,8 @@
     {
       "topicId": "mt_XWSGuFW7It",
       "prerequisiteId": "mt_FspV_imUGK",
-      "strength": "soft",
-      "reason": "Ratio notation and simplification is complemented by double number line representations"
+      "strength": "hard",
+      "reason": "Understanding multiplicative relationships as ratios or fractions is reinforced by the double number line and proportion graph"
     },
     {
       "topicId": "mt_XxgU_91AXg",
@@ -22448,24 +21872,6 @@
       "prerequisiteId": "mt_wq-1OJ_8s5",
       "strength": "hard",
       "reason": "Semi-colons between clauses requires understanding of independent clauses"
-    },
-    {
-      "topicId": "mt_xZvDCYA5Ae",
-      "prerequisiteId": "mt_GDG9_SZmsO",
-      "strength": "hard",
-      "reason": "Finding unknown factors requires seeing division as unknown-factor problems"
-    },
-    {
-      "topicId": "mt_y1n0Zwhoca",
-      "prerequisiteId": "mt_6xNmQLzuqm",
-      "strength": "hard",
-      "reason": "Must understand unit squares and area concept before measuring by counting"
-    },
-    {
-      "topicId": "mt_y1XCVsIelg",
-      "prerequisiteId": "mt_FHIAv6dfhU",
-      "strength": "hard",
-      "reason": "Must find factor pairs before reasoning about which numbers have exactly 2 factors (primes)"
     },
     {
       "topicId": "mt_Y2WcY2lOTK",
@@ -22762,34 +22168,10 @@
       "reason": "Solving word problems within 10 requires ability to represent the operations with objects/drawings"
     },
     {
-      "topicId": "mt_yK51ZnKA8m",
-      "prerequisiteId": "mt_ATYLKt0je-",
-      "strength": "hard",
-      "reason": "Multiplicative relationships require 'multiplicative relationship', 'direct proportion', and 'rate' vocabulary"
-    },
-    {
-      "topicId": "mt_yK51ZnKA8m",
-      "prerequisiteId": "mt_FspV_imUGK",
-      "strength": "hard",
-      "reason": "Understanding multiplicative relationships as ratios or fractions is reinforced by the double number line and proportion graph"
-    },
-    {
-      "topicId": "mt_yK51ZnKA8m",
-      "prerequisiteId": "mt_WBdHkc2HTf",
-      "strength": "soft",
-      "reason": "Connecting ratios to linear functions links to understanding y = mx + c from algebra"
-    },
-    {
-      "topicId": "mt_yK51ZnKA8m",
+      "topicId": "mt_XWSGuFW7It",
       "prerequisiteId": "mt_xAf2bu9wYK",
       "strength": "hard",
       "reason": "Connecting ratios to fractions requires expressing quantities as fractions of each other"
-    },
-    {
-      "topicId": "mt_yK51ZnKA8m",
-      "prerequisiteId": "mt_XWSGuFW7It",
-      "strength": "hard",
-      "reason": "Understanding multiplicative relationships requires fluent ratio notation"
     },
     {
       "topicId": "mt_YKkCM63fSC",
@@ -22829,27 +22211,9 @@
     },
     {
       "topicId": "mt_ylXdiVRAYv",
-      "prerequisiteId": "mt_c29FaCTNsx",
-      "strength": "soft",
-      "reason": "Data representation formats (pictograms, tally charts) support organising data"
-    },
-    {
-      "topicId": "mt_ylXdiVRAYv",
       "prerequisiteId": "mt_dmNvjroCPT",
       "strength": "soft",
       "reason": "Counting data in categories requires understanding cardinality"
-    },
-    {
-      "topicId": "mt_ylXdiVRAYv",
-      "prerequisiteId": "mt_u5HkSxZECM",
-      "strength": "soft",
-      "reason": "Data, tally, frequency and category vocabulary supports precise description of organising data; the full continuous-data and chart-type repertoire is not required before sorting, counting and tabulating two or three categories."
-    },
-    {
-      "topicId": "mt_ylXdiVRAYv",
-      "prerequisiteId": "mt_xppl18avyY",
-      "strength": "hard",
-      "reason": "Organising data in categories builds on classifying and counting objects in categories"
     },
     {
       "topicId": "mt_YNe6siFTFq",
@@ -23105,30 +22469,12 @@
     },
     {
       "topicId": "mt_yTWxkzzoOZ",
-      "prerequisiteId": "mt_cChv2j_-Da",
-      "strength": "hard",
-      "reason": "Solving word problems within 100 requires fluent computation within 100"
-    },
-    {
-      "topicId": "mt_yTWxkzzoOZ",
       "prerequisiteId": "mt_H4BfdHIdhD",
       "strength": "soft",
       "reason": "writing an equation with a symbol for the unknown builds on its meaning"
     },
     {
-      "topicId": "mt_yTWxkzzoOZ",
-      "prerequisiteId": "mt_VAWV_l7J0D",
-      "strength": "hard",
-      "reason": "Word problems within 100 extend word problems within 20"
-    },
-    {
-      "topicId": "mt_YUJ5pwalqL",
-      "prerequisiteId": "mt_LBT-9jz7kR",
-      "strength": "soft",
-      "reason": "Comparing angles to right and straight angles supports estimating in degrees"
-    },
-    {
-      "topicId": "mt_YUJ5pwalqL",
+      "topicId": "mt_LBT-9jz7kR",
       "prerequisiteId": "mt_qUGMyMYn9m",
       "strength": "hard",
       "reason": "Estimating/comparing angles requires understanding the degree system"
@@ -23150,12 +22496,6 @@
       "prerequisiteId": "mt_-3udyo6VyB",
       "strength": "hard",
       "reason": "Reading approximate values from graphs requires graph-plotting experience"
-    },
-    {
-      "topicId": "mt_Yw27nweoTj",
-      "prerequisiteId": "mt_GZuoYaDdWd",
-      "strength": "soft",
-      "reason": "Estimating from quadratic graphs requires understanding how curves behave"
     },
     {
       "topicId": "mt_yxL1v4LuqR",
@@ -23470,16 +22810,10 @@
       "reason": "Must perform tests before learning to gather and record data"
     },
     {
-      "topicId": "mt_zfy1gOEewd",
+      "topicId": "mt_THl9GLxwoL",
       "prerequisiteId": "mt_nvdpxAJTBG",
       "strength": "soft",
       "reason": "Skip counting in tens supports recognising decade numbers"
-    },
-    {
-      "topicId": "mt_zfy1gOEewd",
-      "prerequisiteId": "mt_r0VXbfAmsH",
-      "strength": "hard",
-      "reason": "Understanding decade numbers as 'some tens and 0 ones' requires the concept of a ten"
     },
     {
       "topicId": "mt_ZhKuYCbXz1",
@@ -23608,12 +22942,6 @@
       "reason": "Comparing capacity requires understanding capacity as a measurable attribute"
     },
     {
-      "topicId": "mt_d8al9JcajP",
-      "prerequisiteId": "mt_LlMl2PbaZe",
-      "strength": "soft",
-      "reason": "Multiplication and division by powers of ten support metric conversions; non-base-ten time rates use their actual relationships."
-    },
-    {
       "topicId": "mt_ZL9qVVnpwN",
       "prerequisiteId": "mt_4i-FKXDDXh",
       "strength": "hard",
@@ -23675,15 +23003,9 @@
     },
     {
       "topicId": "mt_ZM9mhHsyYZ",
-      "prerequisiteId": "mt_Vi4Vo5xs_g",
+      "prerequisiteId": "mt_TqDq6jyOmL",
       "strength": "hard",
       "reason": "Decimal notation for fractions is prerequisite to understanding % as parts per 100"
-    },
-    {
-      "topicId": "mt_ZM9mhHsyYZ",
-      "prerequisiteId": "mt_W17Kbwm0-u",
-      "strength": "hard",
-      "reason": "Understanding the % symbol and 'per cent means parts per hundred' is the LANGUAGE node content"
     },
     {
       "topicId": "mt_zMEvtigoM3",
@@ -23693,7 +23015,7 @@
     },
     {
       "topicId": "mt_zMEvtigoM3",
-      "prerequisiteId": "mt_cqSf213hSa",
+      "prerequisiteId": "mt_KaF0SQvaiu",
       "strength": "soft",
       "reason": "Measuring length with units requires selecting appropriate measurement tools"
     },
@@ -23723,7 +23045,7 @@
     },
     {
       "topicId": "mt_ZOJ6EbdPOb",
-      "prerequisiteId": "mt_6-j1NO2ZUH",
+      "prerequisiteId": "mt_U4cIBXVug4",
       "strength": "hard",
       "reason": "Multiplicative comparison supports scaling problems"
     },
@@ -23902,18 +23224,6 @@
       "reason": "Looking for pairs that make 10 benefits from knowing number bonds to 10"
     },
     {
-      "topicId": "mt_Zx1xZM-RbX",
-      "prerequisiteId": "mt_QCgbiVrwnp",
-      "strength": "hard",
-      "reason": "Spotting a pair that makes 10 and adding it first means reordering addends, which relies on knowing that addition can be done in any order"
-    },
-    {
-      "topicId": "mt_Zx1xZM-RbX",
-      "prerequisiteId": "mt_T76hKqXf0z",
-      "strength": "soft",
-      "reason": "US route: the associative property formalises grouping any two of the three addends first; soft because this node is US-only and England teaches the grouping within adding three one-digit numbers"
-    },
-    {
       "topicId": "mt_ZxdfRbwkKM",
       "prerequisiteId": "mt_FW9_8F52bw",
       "strength": "soft",
@@ -24014,6 +23324,46 @@
       "prerequisiteId": "mt_Y9k86G8BBT",
       "strength": "soft",
       "reason": "A familiar resistance account supports drag, but its full water/surface repertoire is not intrinsic to explaining the wing/air model."
+    },
+    {
+      "topicId": "mt_w1_intaddsb",
+      "prerequisiteId": "mt_9QzSnn8m80",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w1_advfract",
+      "prerequisiteId": "mt_vKcxX6iNOA",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w1_convdec1",
+      "prerequisiteId": "mt_d8al9JcajP",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w1_convdec1",
+      "prerequisiteId": "mt_wPgpMJ0-PA",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_z5iwdZyeDr",
+      "prerequisiteId": "mt_hVpGOEz2kG",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_z5iwdZyeDr",
+      "prerequisiteId": "mt_-3udyo6VyB",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_gNUE4B3vuk",
+      "prerequisiteId": "mt_9Y96vxG_LH",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_qUGMyMYn9m",
+      "prerequisiteId": "mt_h0CVtqI2xo",
+      "strength": "hard"
     }
   ]
 }

@@ -620,9 +620,11 @@ function check(r,p,a,d) {
   for(const f of ['ageBand','printedGradeBand','sourceStageScope','selectedGradeView']) assert.deepEqual(row[f],b[f==='ageBand'?'age':f],`source metadata mismatch: ${f}`);
   for(const id of row.assessmentProtocols) assert.ok(p.protocols.some(x=>x.id===id));
   const l=ledger.records.find(x=>x.key===row.key);assert.equal(l.disposition,row.disposition);assert.equal(l.reviewReport,'ncert-health-safety-alignment-2026-11-10.json');
+  const w1Merges=read('reports/wave1-mathematics-retirements-2026-11-28.json').merges;
   for(const c of row.contributions) {
-   assert.equal(c.role,'component');assert.equal(topics.get(c.topicId)?.name,c.topicName);
-   expected.add(JSON.stringify([c.topicId,...row.ageBand,row.key]));
+   const tid=w1Merges[c.topicId]??c.topicId;
+   assert.equal(c.role,'component');if(tid===c.topicId)assert.equal(topics.get(tid)?.name,c.topicName);else assert.ok(topics.has(tid));
+   expected.add(JSON.stringify([tid,...row.ageBand,row.key]));
   }
  }
  assert.equal(expected.size,67);

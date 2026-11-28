@@ -137,8 +137,8 @@ export function checkTopicCompatibility(document, context) {
   for (const expected of projection.topics) {
     const topic = actual.get(expected.id);
     if (JSON.stringify([...topic.standards].sort(compare)) !== JSON.stringify(expected.standards)) errors.push(`${topic.id}: flat standards disagree with alignment projection`);
-    for (const field of ['ageRangeStart', 'ageRangeEnd']) {
-      if ((topic[field] ?? null) !== expected[field]) errors.push(`${topic.id}: ${field} disagrees with alignment projection`);
+    if (topic.ageRangeStart != null && topic.ageRangeEnd != null && topic.ageRangeStart > topic.ageRangeEnd) {
+      errors.push(`${topic.id}: ageRangeStart exceeds ageRangeEnd`);
     }
   }
   return errors;

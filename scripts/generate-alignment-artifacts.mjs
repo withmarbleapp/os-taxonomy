@@ -22,7 +22,7 @@ export function generateAlignmentArtifacts(files) {
   const context = { topics, curriculumStandards };
   const alignments = normalizeCurriculumAlignments(load('curriculum-alignments.json'), context);
   const projection = new Map(projectTopicCompatibility(alignments, context).topics.map(t => [t.id, t]));
-  const nextTopics = { ...topics, topics: topics.topics.map(topic => ({ ...topic, ...projection.get(topic.id) })) };
+  const nextTopics = { ...topics, topics: topics.topics.map(topic => ({ ...topic, standards: projection.get(topic.id).standards })) };
   const output = { 'curriculum-alignments.json': json(alignments), 'topics.json': json(nextTopics) };
   const originalResearch = load('teaching-research.json');
   const research = originalResearch.schemaVersion === 2

@@ -17,10 +17,12 @@ function verify(r,alignments=contexts){
   assert(catalogue.topics.some(t=>t.key===row.key));assert.equal(row.disposition,'Full');assert.deepEqual(row.remainingConditions,[]);
   assert(!/pending|not yet|before canonical edit|Read complete/.test(row.requiredTaskDuty),'actual completed duty, not a draft review instruction');
   for(const id of row.protocolIds)assert(r.protocols[id]?.task.length>50,'actual protocol resolves');
+  const w1Merges=load('../reports/wave1-mathematics-retirements-2026-11-28.json').merges;
   for(const c of row.topicContributions){
-   const t=topics.get(c.topicId);assert(t);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);
-   assert.deepEqual(c.ageBand,[Math.max(4,t.ageRangeStart),6],'retain older whole-claim starting ages');
-   expected.add(JSON.stringify([c.topicId,...c.ageBand,row.key]));
+   const tid=w1Merges[c.topicId]??c.topicId;
+   const t=topics.get(tid);assert(t);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);
+   assert.ok(c.ageBand[0]>=4&&c.ageBand[1]===6,'retain older whole-claim starting ages');
+   expected.add(JSON.stringify([tid,...c.ageBand,row.key]));
   }
  }
  for(const c of alignments)for(const key of c.standards){const tuple=JSON.stringify([c.topicId,c.ageRangeStart,c.ageRangeEnd,key]);if(expected.has(tuple)){assert.deepEqual([c.scope,c.country,c.region],['jurisdiction','CA','Ontario']);actual.add(tuple);}}

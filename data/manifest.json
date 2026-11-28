@@ -22,7 +22,7 @@
     "cbse-ctai-2026"
   ],
   "counts": {
-    "topics": 1912,
+    "topics": 1845,
     "topicsBySubject": {
       "Computing": 52,
       "English": 339,
@@ -30,30 +30,30 @@
       "History": 118,
       "Learning to Learn": 20,
       "Life Skills": 49,
-      "Mathematics": 583,
+      "Mathematics": 516,
       "Personal & Social Development": 123,
       "Science": 582,
       "Art & Design": 4,
       "Performing Arts": 4,
       "Français": 4
     },
-    "dependencies": 4002,
+    "dependencies": 3895,
     "curricula": 21,
     "curriculumStandards": 8721,
-    "topicStandardLinks": 12566,
+    "topicStandardLinks": 12481,
     "clusters": 177,
-    "teachingResearch": 1912,
+    "teachingResearch": 1842,
     "archivedTeachingResearch": 5,
-    "curriculumAlignments": 5368
+    "curriculumAlignments": 5303
   },
   "files": {
     "topics.json": {
-      "bytes": 2850439,
-      "sha256": "fd96ce5963e24f11dcfb549fee46d3cb6afae5d545dc30f4d01366a406444f35"
+      "bytes": 2793885,
+      "sha256": "e3d0a3192634abec91c846c3ffdef53588ee65c10cb84ba78e0c8e594940b6cc"
     },
     "dependencies.json": {
-      "bytes": 880941,
-      "sha256": "ed38d8a265699d1687a7fa8166c528999e21771d54449a84ea5362dc1d0e7758"
+      "bytes": 856222,
+      "sha256": "047e769807bddf38197984b719a5398d6691d030a85e7272818c7abe83703ea4"
     },
     "curriculum-standards.json": {
       "bytes": 2859477,
@@ -64,16 +64,16 @@
       "sha256": "4e112dd2fc3373666d9f33e7a0314798f282b67b650063ec5afeb69b7af5dbc3"
     },
     "teaching-research.json": {
-      "bytes": 32816789,
-      "sha256": "4c8bd1ae6acf1ac62c3926b4de1c6a3b740a6f38915f5bfc67144d9d26e297c0"
+      "bytes": 31441290,
+      "sha256": "46140a810b05dd47f0e68fc0c86377d85c9422fec7136e3a48d10468e49c9f7a"
     },
     "archived-teaching-research.json": {
-      "bytes": 122155,
-      "sha256": "c4d3acf94075f5436f6535371f6dd7420900431704e2f45c352d5c01b84b33bc"
+      "bytes": 1617409,
+      "sha256": "f04402acee0af46194376ab93e190dbecc69f2e7422f66e4ecdd2f144aa553dd"
     },
     "curriculum-alignments.json": {
-      "bytes": 1819651,
-      "sha256": "63734721b57fa497e2330851b6d8fadfd09cf530b7ecd7816929515bca1264f4"
+      "bytes": 1804354,
+      "sha256": "6686b0ba512d733547f2d4d987d1a8c66f80298114dbec4d633323c2f7c96b87"
     }
   },
   "excluded": [
@@ -83,13 +83,13 @@
   ],
   "teachingResearch": {
     "schemaVersion": 2,
-    "topicFileSha256": "fd96ce5963e24f11dcfb549fee46d3cb6afae5d545dc30f4d01366a406444f35",
+    "topicFileSha256": "e3d0a3192634abec91c846c3ffdef53588ee65c10cb84ba78e0c8e594940b6cc",
     "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
     "digestContract": "authored-research-json-v1",
     "coverage": {
-      "topicCount": 1912,
-      "withResearch": 1912,
-      "withoutResearch": 0,
+      "topicCount": 1845,
+      "withResearch": 1842,
+      "withoutResearch": 3,
       "bySubject": {
         "Computing": {
           "topics": 52,
@@ -122,9 +122,9 @@
           "withoutResearch": 0
         },
         "Mathematics": {
-          "topics": 583,
-          "withResearch": 583,
-          "withoutResearch": 0
+          "topics": 516,
+          "withResearch": 513,
+          "withoutResearch": 3
         },
         "Personal & Social Development": {
           "topics": 123,
@@ -152,7 +152,11 @@
           "withoutResearch": 0
         }
       },
-      "missingTopicIds": []
+      "missingTopicIds": [
+        "mt_w1_advfract",
+        "mt_w1_convdec1",
+        "mt_w1_intaddsb"
+      ]
     }
   }
 }
