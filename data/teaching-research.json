@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "version": "v1",
-  "topicFileSha256": "925dc930b4934efed3b6435611cbea8ceff7dcd0e7feb3549469dca7c0061140",
+  "topicFileSha256": "3d8ba384f0de3fc45589daa6469f4fd0b6f6da51f715e29c8b41b76268477578",
   "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
   "digestContract": "authored-research-json-v1",
   "recordCount": 1842,
@@ -38919,28 +38919,28 @@
         "method": "interpret_translate",
         "poeTask": null,
         "probeDeeper": [
-          "What is the difference between the minus in 'negative three' and the minus in 'subtract three'?",
-          "Your arrow for 4 + (-7) went which way, and why that way?",
-          "Does subtracting always send you left? What did 1 - (-3) do - and why?",
-          "On the line, which is bigger, -7 or -3, and how does the line show it?"
+          "Why is −4°C colder than −1°C even though 4 is bigger than 1?",
+          "What does 0 mean in elevation above/below sea level, and what does 0 mean in a bank account?",
+          "Which number is further from zero: −6 or +4? Which number is greater?",
+          "Where would −2.5 sit on a horizontal number line relative to −2 and −3?"
         ],
-        "correctAnswer": "Interpret: the arrow shows -3 + 5 = 2 (it points right/positive, so something is added; its length 5 is the amount, matching the distance from -3 to 2) - equivalently the difference 2 - (-3) = 5. Translate: 4 + (-7) starts at 4 and moves 7 LEFT to -3; 1 - (-3) reverses direction to move 3 RIGHT (subtracting a negative), landing on 4. Distinguishes the negative sign (direction/position) from the subtraction operation (a move).",
+        "correctAnswer": "On the vertical number line, +3°C sits 3 units above 0°C and −4°C sits 4 units below 0°C. 0°C is the reference point (the freezing point of water, neither above nor below freezing). −4°C is colder than −1°C because it lies further below 0°C. Valid real-world contexts include elevation relative to sea level (0 m = sea level, −15 m = 15 m below sea level) or a bank balance (£0 = no money owed or saved, −£20 = £20 overdrawn).",
         "errorPatterns": [
           {
             "kind": "misconception",
-            "pattern": "'Subtracting a negative just makes it more negative' - draws 1 - (-3) moving LEFT, landing on -2",
-            "nextMove": "Model on the line/with debt: subtracting a negative reverses the direction (removing a -3 is the same as adding 3); walk the arrow flip physically.",
+            "pattern": "Compares negative numbers by magnitude alone (e.g. claiming −4°C is warmer/greater than −1°C because 4 > 1).",
+            "nextMove": "Use a vertical thermometer or sea-level diagram to anchor direction: moving further below zero means colder/lower, so −4 is less than −1 even though it is further from 0.",
             "distractor": null,
-            "revealedBy": "The translate step: the 1 - (-3) arrow points the wrong way",
+            "revealedBy": "Orders −4 above/to the right of −1 on a number line or states that −4 is greater than −1.",
             "reteachPrerequisiteId": "mt_RVK655t391",
             "id": "diagnostic_5de8c77b906fee201ed5cfee"
           },
           {
             "kind": "misconception",
-            "pattern": "Conflates the negative sign with the subtraction operation - reads 4 + (-7) as 4 - 7 done arbitrarily, or as 4 + 7, unsure which minus is which",
-            "nextMove": "Explicitly separate 'negative seven' (a directed quantity) from 'subtract' (a move); use brackets, colour, and gesture for the two roles.",
+            "pattern": "Compares negative numbers by magnitude alone (e.g. claiming −4°C is warmer/greater than −1°C because 4 > 1).",
+            "nextMove": "Use a vertical thermometer or sea-level diagram to anchor direction: moving further below zero means colder/lower, so −4 is less than −1 even though it is further from 0.",
             "distractor": null,
-            "revealedBy": "Misreads the calculation the given arrow shows, or draws 4 + (-7) rightward",
+            "revealedBy": "Orders −4 above/to the right of −1 on a number line or states that −4 is greater than −1.",
             "reteachPrerequisiteId": "mt_RVK655t391",
             "id": "diagnostic_25faebe590d04d50e957c95c"
           },
@@ -38955,21 +38955,21 @@
           },
           {
             "kind": "misconception",
-            "pattern": "Believes numbers 'stop' at zero, so an arrow crossing zero confuses or is halted there",
-            "nextMove": "Use a thermometer/lift that continues below zero; count aloud through zero (2, 1, 0, -1, -2).",
+            "pattern": "Compares negative numbers by magnitude alone (e.g. claiming −4°C is warmer/greater than −1°C because 4 > 1).",
+            "nextMove": "Use a vertical thermometer or sea-level diagram to anchor direction: moving further below zero means colder/lower, so −4 is less than −1 even though it is further from 0.",
             "distractor": null,
-            "revealedBy": "Arrow stops at 0, or the child cannot continue a move through zero",
+            "revealedBy": "Orders −4 above/to the right of −1 on a number line or states that −4 is greater than −1.",
             "reteachPrerequisiteId": "mt_RVK655t391",
             "id": "diagnostic_065220d780dda632d0b24d00"
           }
         ],
         "responseLevels": {
-          "gap": "Orders negatives by size, cannot cross zero, or draws arrows in the wrong direction; treats the two minus signs as the same thing.",
-          "full": "Interprets and produces arrows for adding and subtracting both positive and negative numbers, articulates subtracting a negative as reversing direction (equivalent to adding), and transfers to a new case moving through zero.",
-          "partial": "Interprets a given arrow correctly and places integers on the line, but cannot reliably PRODUCE an arrow for adding a negative or subtracting a negative - knows the pieces but cannot translate a new signed calculation onto the line."
+          "full": "Accurately locates positive and negative integers on horizontal and vertical number lines, explains what zero represents in context (freezing point, sea level, break-even), compares negative values correctly (recognising −4 < −1), and gives coherent real-world examples of opposite directions or values.",
+          "partial": "Places positive and negative numbers on a labelled number line and recognises negative temperatures as cold, but occasionally reverses the order of two negative numbers (e.g. placing −4 above −1) or describes zero only as 'nothing' rather than a reference point.",
+          "gap": "Treats negative numbers as ordinary positive magnitudes (claiming −4°C is warmer than −1°C) or cannot position negative integers consistently on the opposite side of zero from positive integers."
         },
         "diagnosticPrompt": "On a vertical number line representing temperature in °C, mark −4°C, 0°C, and +3°C. Explain what 0°C means here, state which temperature is colder between −4°C and −1°C, and give a real-world situation (such as elevation or a bank balance) where a negative number makes sense.",
-        "whatMakesItDiscriminate": "Reading the given arrow forces separating direction (sign) from length (magnitude). Producing an arrow for adding a negative (move left) versus subtracting a negative (move right) reveals whether the child understands subtracting-a-negative as a direction reversal or is guessing - and a child who conflates the operation minus with the negative sign draws 4 + (-7) or 1 - (-3) in the wrong direction. Interpreting then producing catches the child who can read a diagram but cannot build one for a new signed calculation."
+        "whatMakesItDiscriminate": "Separates learners who understand sign as direction from a meaningful zero (so −4°C is colder/lower than −1°C) from learners who compare magnitudes only (thinking −4 is greater than −1 because 4 > 1) or treat zero as 'nothing' rather than a reference point."
       },
       "sources": [
         {
@@ -77290,48 +77290,48 @@
         "method": "interpret_translate",
         "poeTask": null,
         "probeDeeper": [
-          "What would this fruit cost for 0 kg? Where must the line be at x = 0, and why?",
-          "How did you find the cost of 5 kg from the line — which way did you read, and how do you know it isn't, say, £, from the other axis?",
-          "Here is a line that is straight but does NOT go through the origin (a fixed £2 charge plus £2/kg) — is THAT one directly proportional? How can you tell? (counterexample separating 'straight' from 'proportional'.)",
-          "Show me this same relationship as a ratio table — where is the '×2' that the graph's steepness shows?"
+          "Why must 0 kg and £0 line up directly opposite each other on a double number line?",
+          "A classmate says: '5 kg is 2 kg more than 3 kg, so add £2 to £6 to get £8.' What is wrong with that reasoning?",
+          "How can you find the cost of 8 kg from your ratio table without starting back at 1 kg?",
+          "If another fruit costs £3 per kg, how do the matching pairs in your ratio table change?"
         ],
-        "correctAnswer": "(a) 3 kg costs £6 (so this fruit is £2 per kg). (b) 5 kg costs £10 — read up from 5 on the x-axis to the line and across to £10. (c) A straight line through the origin passing through (1, 2), (2, 4), (3, 6)… — in fact the SAME line here, since £2/kg matches; if asked for, say £1/kg would be a shallower line through the origin, e.g. (3, 3).",
+        "correctAnswer": "Unit rate: £6 ÷ 3 kg = £2 per kg. Ratio table / double number line pairs aligned at 0: 0 kg ↔ £0, 1 kg ↔ £2, 3 kg ↔ £6, 5 kg ↔ £10, and 7 kg ↔ £14. Both representations preserve the constant multiplier (×2 from kg to £): 5 kg costs 5 × £2 = £10, and £14 buys £14 ÷ 2 = 7 kg.",
         "errorPatterns": [
           {
             "kind": "misconception",
-            "pattern": "Thinks any straight (or rising) line shows proportion; draws or accepts a line that misses the origin",
-            "nextMove": "Ask 'what does this fruit cost for 0 kg?' — it must be £0, so the line has to start at the origin. Contrast with a fixed-charge line that misses it. Rehearse the origin test.",
+            "pattern": "Uses additive instead of multiplicative scaling in a ratio table or double number line (e.g. 3 kg → 5 kg adds 2, so adds £2 to £6 to get £8).",
+            "nextMove": "Anchor the ratio table at 0 kg ↔ £0 and find the unit rate (1 kg ↔ £2); check that every pair obeys cost = 2 × weight.",
             "distractor": null,
-            "revealedBy": "In (c) draws a line not through (0,0), or when shown a not-through-origin line calls it proportional",
+            "revealedBy": "Adds the same constant to both rows/scales instead of multiplying by a scale factor or using the unit rate.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_afb58ab5b6835b7a01144885"
           },
           {
             "kind": "misconception",
-            "pattern": "Reads the graph as isolated points and cannot interpolate an unknown, or swaps the axes",
-            "nextMove": "Model reading up from the x-value to the line and across to the y-axis; the line gives a value for EVERY weight, not just plotted ones. Label axes before reading.",
+            "pattern": "Uses additive instead of multiplicative scaling in a ratio table or double number line (e.g. 3 kg → 5 kg adds 2, so adds £2 to £6 to get £8).",
+            "nextMove": "Anchor the ratio table at 0 kg ↔ £0 and find the unit rate (1 kg ↔ £2); check that every pair obeys cost = 2 × weight.",
             "distractor": null,
-            "revealedBy": "For 5 kg, only answers if 5 is a plotted point, or reads across-then-up the wrong way giving the wrong coordinate",
+            "revealedBy": "Adds the same constant to both rows/scales instead of multiplying by a scale factor or using the unit rate.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_e3ca9b4fa838641c9ca8d2d2"
           },
           {
             "kind": "misconception",
-            "pattern": "Does not connect the graph to the double number line / ratio table — treats them as unrelated",
-            "nextMove": "Put the three side by side for the same example; show the gradient, the column multiplier, and the number-line gap are the same number. Align the number line at 0.",
+            "pattern": "Uses additive instead of multiplicative scaling in a ratio table or double number line (e.g. 3 kg → 5 kg adds 2, so adds £2 to £6 to get £8).",
+            "nextMove": "Anchor the ratio table at 0 kg ↔ £0 and find the unit rate (1 kg ↔ £2); check that every pair obeys cost = 2 × weight.",
             "distractor": null,
-            "revealedBy": "Can read the graph but cannot say how the same relationship looks as a ratio table, or does not align the double number line at 0",
+            "revealedBy": "Adds the same constant to both rows/scales instead of multiplying by a scale factor or using the unit rate.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_3567de7334cbca799d6fc05f"
           }
         ],
         "responseLevels": {
-          "gap": "Misreads the axes or cannot interpolate; draws a line that misses the origin and treats any straight line as proportional.",
-          "full": "Reads (3,6) as '3 kg for £6', interpolates 5 kg → £10 by reading the line, DRAWS a new proportional line through the origin, explains why it must pass through (0,0), and links the graph to the ratio table/double number line as the same constant multiplier.",
-          "partial": "Interprets the given point and reads off 5 kg → £10 correctly, but draws a new line without anchoring it at the origin, or cannot translate the graph into a ratio table / double number line — recognition without full production or cross-representation."
+          "full": "Constructs an aligned double number line (anchored at 0) or ratio table accurately, identifies and applies the constant multiplicative relationship / unit rate to find both unknown costs (5 kg → £10) and unknown weights (£14 → 7 kg), and explains why additive scaling fails.",
+          "partial": "Completes simple doubled or halved pairs in a ratio table (e.g. 3 kg → £6, 6 kg → £12) but struggles to scale to non-multiple targets (such as 5 kg or £14) via the unit rate or omits/misaligns 0 on the double number line.",
+          "gap": "Applies additive reasoning across columns/scales (e.g. +2 kg → +£2, giving £8 for 5 kg) or cannot keep corresponding quantities aligned on a ratio table or double number line."
         },
         "diagnosticPrompt": "3 kg of apples costs £6. (a) Set up a ratio table or double number line aligned at 0 showing 0 kg, 1 kg, 3 kg, and 5 kg with their matching costs. (b) Use your representation to find the cost of 5 kg and the weight you can buy for £14, explaining how the constant multiplier works.",
-        "whatMakesItDiscriminate": "Interpreting a point, reading off an unknown, and then PRODUCING a proportional line all test whether the child sees the graph as a constant-multiplier relationship, not a picture. A child who has it reads (3,6) as '3 kg for £6', interpolates 5 kg → £10, and draws a new line THROUGH THE ORIGIN. A child who hasn't reads the axes the wrong way, cannot interpolate, or draws a line that misses (0,0). The 'now draw one' step is the discriminator — recognition alone won't produce a correct origin-anchored line."
+        "whatMakesItDiscriminate": "Tests whether the learner preserves multiplicative scaling across aligned pairs (0 ↔ 0, 1 ↔ 2, 3 ↔ 6, 5 ↔ 10) rather than using additive shifts (e.g. adding 2 kg and adding £2 to get £8 for 5 kg) or misaligning the two scales at zero."
       },
       "sources": [
         {
@@ -159415,37 +159415,37 @@
         "method": "interpret_translate",
         "poeTask": null,
         "probeDeeper": [
-          "'How can you be sure this is a rotation and not a reflection?' (listen for sense/handedness as the deciding evidence, not orientation alone).",
-          "'If I only told you the shape was rotated 90°, could you draw exactly where it lands? What else do you need?' (elicits centre and direction as required parameters).",
-          "Counterexample: 'Your friend says the second shape is a reflection. Show me the mirror line that would do it — does one exist?' (a rotated shape has no consistent mirror line; the search exposes the error).",
-          "'Is the image congruent to the original after your reflection? How would you check?' (tracing/matching; congruence is invariant under all three transformations)."
+          "If you translate a shape 3 right and 2 up, how can you check every vertex moved the same way?",
+          "In a reflection across x = 5, why did (4, 1) land at (6, 1) while (2, 1) landed at (8, 1)?",
+          "How do you know the translated and reflected triangles are congruent to the original?",
+          "What happens to the coordinates if you reflect a shape in a horizontal mirror line like y = 5 instead?"
         ],
-        "correctAnswer": "For the shown image: 'a rotation' named with all three descriptors — centre (the marked point), size (90°/quarter turn) and direction (clockwise or anticlockwise, matching the picture) — justified by the shape keeping its sense while changing orientation. For the produced reflection: each vertex placed perpendicular to and equidistant from the mirror, sense reversed, described as a reflection in that mirror line, and the image confirmed congruent to the original.",
+        "correctAnswer": "(a) Translating 3 units right and 2 units up adds 3 to each x-coordinate and 2 to each y-coordinate: (2, 1) → (5, 3), (4, 1) → (7, 3), (2, 4) → (5, 6). (b) Reflecting in the vertical mirror line x = 5 places each vertex the same perpendicular distance on the opposite side of x = 5: (2, 1) → (8, 1), (4, 1) → (6, 1), (2, 4) → (8, 4). Both images are congruent to the original because every side length and angle is unchanged.",
         "errorPatterns": [
           {
             "kind": "misconception",
-            "pattern": "Calls the rotation a reflection (or vice versa) without checking sense",
-            "nextMove": "Ask 'does the shape read the same way round or the mirror way round?' Establish that only reflection reverses sense; re-decide from that check.",
-            "distractor": "A reflection in a line through the marked point",
-            "revealedBy": "Names 'reflection' for an image whose sense is unchanged, or 'rotation' for one whose handedness has flipped; cannot cite sense as the deciding evidence.",
+            "pattern": "Confuses reflection with translation — slides the shape across the mirror line without reversing its orientation.",
+            "nextMove": "Measure each vertex's distance to the mirror line (e.g. (4, 1) is 1 unit from x = 5, so its image is 1 unit past x = 5 at (6, 1); (2, 1) is 3 units away, so its image is at (8, 1)).",
+            "distractor": "Translates the triangle across x = 5 keeping the right angle on the left instead of flipping it to the right.",
+            "revealedBy": "The image across the mirror line faces the same way as the original instead of being a mirror image.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_797ef897ae555014f3aff421"
           },
           {
             "kind": "misconception",
-            "pattern": "Describes the rotation incompletely — gives the angle but omits the centre and/or the direction",
-            "nextMove": "State that a rotation needs three things — centre, size, direction; have the child add each and test by reproducing the image with tracing paper pinned at the centre.",
+            "pattern": "Translates only one vertex accurately or counts grid lines inconsistently, distorting the shape.",
+            "nextMove": "Track the same '3 right, 2 up' move from each vertex separately and verify that side lengths match the original (congruence check).",
             "distractor": null,
-            "revealedBy": "Says 'it's turned 90°' or 'a quarter turn' with no centre named and no clockwise/anticlockwise; treats 'rotation' as fully specified by its angle.",
+            "revealedBy": "Image triangle has different side lengths or shape from the original, or shifts by the wrong number of units.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_e65d41727ab3bdff3a6fa4d8"
           },
           {
             "kind": "misconception",
-            "pattern": "When producing a reflection in a sloping or offset mirror, keeps the image in the same horizontal/vertical plane instead of moving each point perpendicular to the mirror",
-            "nextMove": "Draw the perpendicular from each vertex to the mirror and step the equal distance beyond; avoid 'straight across' language so it generalises to sloping mirrors.",
+            "pattern": "Reflects a vertex to the wrong distance from the mirror line (e.g. counting from the y-axis instead of the mirror line x = 5).",
+            "nextMove": "Draw dashed horizontal segments from each vertex perpendicular to the mirror line x = 5 and step the exact same number of squares on the other side.",
             "distractor": null,
-            "revealedBy": "The produced image sits level with the object rather than square across the mirror line; joining lines are not perpendicular to the mirror.",
+            "revealedBy": "Places image vertices at unequal distances from the mirror line.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_e23235b25d4d1fd23eaa9ad1"
           },
@@ -159460,12 +159460,12 @@
           }
         ],
         "responseLevels": {
-          "gap": "Cannot reliably name the transformation — confuses rotation and reflection, or offers only a bare word with no defining marks — and cannot produce a correct reflection (image not perpendicular/equidistant, sense not reversed).",
-          "full": "Names each transformation from its evidence (using sense to separate rotation from reflection), describes a rotation completely (centre, size, direction), produces a reflection with each vertex perpendicular and equidistant and sense reversed, labels image coordinates as (across, up), and confirms congruence — transferring correctly to non-standard mirror lines and centres.",
-          "partial": "Reads and names each transformation and can produce a reflection in a vertical/horizontal mirror, but treats the descriptors as a checklist rather than a structure — e.g. identifies a rotation yet omits centre or direction, or produces a reflection correctly only in standard positions while failing a sloping mirror. Lists the parts of a transformation but cannot yet explain how they jointly fix the image or transfer to a non-standard case."
+          "full": "Accurately translates every vertex by the stated left/right and up/down displacement, reflects every vertex equidistant across a horizontal or vertical mirror line with orientation flipped, records image coordinates accurately as (across, up), and explains why both images remain congruent to the original.",
+          "partial": "Carries out a translation or simple reflection visually on the grid, but miscounts one vertex, forgets to flip orientation on a reflection, or reverses (x, y) coordinate order when recording image vertices.",
+          "gap": "Confuses reflection with translation (slides the shape across the mirror line without flipping it), moves different vertices by different amounts (distorting shape/size), or cannot read/record first-quadrant coordinates consistently."
         },
         "diagnosticPrompt": "On a first-quadrant grid, a triangle has vertices at (2, 1), (4, 1), and (2, 4). (a) Translate the triangle 3 units right and 2 units up and state its new vertex coordinates. (b) Reflect the original triangle in the vertical mirror line x = 5, state the image coordinates, and explain why both images are congruent to the original triangle.",
-        "whatMakesItDiscriminate": "The reading move forces a choice between rotation and reflection that only checking SENSE resolves — a child who reasons from sense names it correctly, one who guesses from orientation alone may call it a reflection. Requiring a FULL description exposes whether the child knows a rotation needs centre, angle and direction, not just the word. The producing move then shows whether they can generate the perpendicular-equidistant structure themselves, so reading and producing are checked separately."
+        "whatMakesItDiscriminate": "Separates learners who apply a translation uniformly to every vertex and measure equal perpendicular distances across a horizontal/vertical mirror line (preserving congruence and coordinates as (across, up)) from learners who translate only one vertex, slide instead of flipping on a reflection, or reverse (x, y) coordinates."
       },
       "sources": [
         {
@@ -180078,48 +180078,48 @@
         "method": "use_in_context",
         "poeTask": null,
         "probeDeeper": [
-          "Read these aloud for me: 0.7, 0.07, 0.75. Now which fraction is each one?",
-          "If I say a bottle is 0.25 full and you say it's a quarter full, are we disagreeing? Why not?",
-          "Is it ever right to write '50% = 10'? When — and how should it be written properly?",
-          "The coat is '9% off'. Could 9% off ever be MORE money than 50% off? On what would that depend?"
+          "Read these aloud in place-value language: 0.7, 0.07, 0.75. What is the value of the 7 in each?",
+          "Why does 0.05 need the zero right after the decimal point? What number would you get if you left it out?",
+          "A classmate says 0.27 is bigger than 0.3 because 27 is bigger than 3. How would you explain why that is wrong?",
+          "Write four tenths and nine hundredths as a decimal, and explain what each digit stands for."
         ],
-        "correctAnswer": "Half full = 1/2 = 0.5 = 50%, read as 'one half', 'five tenths / nought point five', 'fifty per cent'. 9% means nine out of every hundred of the price; as a decimal0.09. The money off is9% of £420 = £37.80:1% of £420 = £4.20, so9% of £420 =9 × £4.20 = £37.80. The key usage is '9% of £420', never '9% = £37.80'.",
+        "correctAnswer": "0.3 is three tenths (0 ones, 3 tenths); 0.27 is twenty-seven hundredths (0 ones, 2 tenths, 7 hundredths); 0.05 is five hundredths (0 ones, 0 tenths, 5 hundredths). The decimal point separates the whole-number part (ones and larger) from the fractional part (tenths, hundredths). The digit 5 in 0.05 is worth 5 hundredths (5/100), whereas the digit 3 in 0.3 is worth 3 tenths (3/10 = 30/100), so 0.3 is six times as large as 0.05.",
         "errorPatterns": [
           {
             "kind": "misconception",
-            "pattern": "Reads decimals as digit strings — '0.09 is point oh nine', '0.5 is point five' — with no place-value meaning.",
-            "nextMove": "Model place-value reading ('nine hundredths', 'five tenths') and tie each to the hundred square / place-value chart; have the child re-read in those terms. Reteach in place (no prerequisite gap named).",
+            "pattern": "Reads decimals as bare digit strings ('point oh five') with no place-value meaning.",
+            "nextMove": "Model place-value reading ('five hundredths', 'three tenths') alongside a place-value chart and hundred square; have the learner state the value of each digit.",
             "distractor": null,
-            "revealedBy": "Reads decimals digit-by-digit; cannot say which fraction 0.09 or 0.5 is.",
+            "revealedBy": "Reads digits without being able to state how many tenths or hundredths each digit represents.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_52a913122413d9d7f1b2d31f"
           },
           {
             "kind": "misconception",
-            "pattern": "Treats fraction, decimal and percentage as different, unrelated things — does not accept 1/2, 0.5 and 50% as the same value.",
-            "nextMove": "Show all three on one shaded hundred square / number line so they name one point; practise stating a single quantity three ways. Reteach in place.",
+            "pattern": "Treats the digits after the decimal point as a separate whole number (whole-number bias, e.g. 0.27 > 0.3 because 27 > 3).",
+            "nextMove": "Align 0.3 (0.30) and 0.27 on a place-value chart and hundred square so the learner sees 30 hundredths versus 27 hundredths.",
             "distractor": null,
-            "revealedBy": "Gives one form but cannot supply the others for the same amount, or denies they are equal.",
+            "revealedBy": "Compares decimal parts by length or whole-number size instead of comparing tenths first, then hundredths.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_fd14405bccc28a6e581de3df"
           },
           {
             "kind": "misconception",
-            "pattern": "Misuses percentage notation — says '9% = £37.80' or '9% means 9', dropping the base.",
-            "nextMove": "Insist on 'X% OF N' phrasing; per cent is parts per hundred OF a quantity; contrast '9%' with '9% of £420'. Reteach in place.",
+            "pattern": "Drops or misplaces placeholder zeros in hundredths (writing five hundredths as 0.5 instead of 0.05).",
+            "nextMove": "Contrast 0.5 (5 tenths = 50 hundredths) and 0.05 (0 tenths, 5 hundredths) on a place-value chart with columns labelled Ones | . | Tenths | Hundredths.",
             "distractor": null,
-            "revealedBy": "Writes/says the percentage as a bare value without 'of the whole'; treats the % number as an absolute.",
+            "revealedBy": "Writes 0.5 for five hundredths or cannot explain why the zero in 0.05 is necessary.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_62c6c76cab82c5ab7c3dfc0e"
           }
         ],
         "responseLevels": {
-          "gap": "Reads decimals as digit strings, treats the three forms as unrelated, and uses percentage as a bare number ('9% = 9'). Vocabulary is disconnected from meaning.",
-          "full": "Reads decimals in place-value language, uses 'per cent'/'%' correctly as parts per hundred of a base ('9% of £420'), and treats fraction, decimal and percentage as three names for one value, converting between them in real contexts; transfers to unfamiliar quantities.",
-          "partial": "Reads and writes each form and knows some equivalences (1/2 = 0.5 = 50%), but still reads a decimal as 'point five' rather than in place value, or cannot move fluently among all three forms in context."
+          "full": "Reads and writes decimal numbers accurately in place-value language (ones, tenths, hundredths), explains clearly that the decimal point separates whole numbers from fractional parts, and compares/distinguishes values such as 0.05, 0.27, and 0.3 using place value rather than whole-number digit length.",
+          "partial": "Reads and writes simple tenths (such as 0.3) accurately, but slips into bare digit-string reading ('point oh five') without explaining place value, or hesitates when a placeholder zero is present in hundredths (0.05 vs 0.5).",
+          "gap": "Reads decimals as unrelated digit strings or treats the digits after the decimal point as a separate whole number (e.g. claiming 0.27 > 0.3 or omitting placeholder zeros so 5 hundredths is written as 0.5)."
         },
         "diagnosticPrompt": "Write three decimal numbers: 0.3, 0.27, and 0.05. Read each number aloud, explain what the decimal point separates, and state the value of the digit 5 in 0.05 compared with the digit 3 in 0.3.",
-        "whatMakesItDiscriminate": "Listening for USE, not definitions: a child with the language reads 0.5 and 0.09 in place-value terms, treats 1/2, 0.5, 50% as one value, and says '9% OF £420'. A child without it reads 'point oh nine', treats the three forms as separate, or says '9% = 37.80' / '9% means 9'. The half-full context forces the three-forms-one-value link; the sale context forces correct per-cent-of-a-base usage."
+        "whatMakesItDiscriminate": "Listening for place-value meaning, not bare digit strings: a child who understands decimal notation explains that the decimal point separates whole numbers from fractional parts and distinguishes 0.05 (five hundredths) from 0.5 (five tenths) and 0.3 (three tenths). A child without it reads digits without place value or treats digits after the decimal point as a separate whole number (thinking 0.27 > 0.3 because 27 > 3)."
       },
       "sources": [
         {
