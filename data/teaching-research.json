@@ -38937,30 +38937,21 @@
           },
           {
             "kind": "misconception",
-            "pattern": "Compares negative numbers by magnitude alone (e.g. claiming −4°C is warmer/greater than −1°C because 4 > 1).",
-            "nextMove": "Use a vertical thermometer or sea-level diagram to anchor direction: moving further below zero means colder/lower, so −4 is less than −1 even though it is further from 0.",
+            "pattern": "Treats zero as 'nothing' or the lowest possible value rather than a reference point separating opposite directions.",
+            "nextMove": "Compare two concrete contexts (temperature above/below freezing; elevation above/below sea level) and explicitly label 0 as the reference boundary.",
             "distractor": null,
-            "revealedBy": "Orders −4 above/to the right of −1 on a number line or states that −4 is greater than −1.",
+            "revealedBy": "Cannot explain what 0°C, 0 m sea level, or £0 balance means in context, or places negative numbers on the same side as positives.",
             "reteachPrerequisiteId": "mt_RVK655t391",
             "id": "diagnostic_25faebe590d04d50e957c95c"
           },
           {
             "kind": "misconception",
-            "pattern": "Orders negatives by magnitude, so places -7 to the RIGHT of -3 on the line",
-            "nextMove": "Thermometer / left-of-zero-is-less; the further left, the smaller; contrast -7 and -3 directly.",
+            "pattern": "Reverses the negative side of the number line (labelling −1, −2, −3 from left to right instead of expanding outward from 0).",
+            "nextMove": "Fold a paper number line at 0 so each positive integer (+1, +2, +3) lands on its exact mirror opposite (−1, −2, −3) at the same distance from 0.",
             "distractor": null,
-            "revealedBy": "Endpoints placed wrongly; -7 treated as greater than -3",
+            "revealedBy": "Places −1 further from 0 than −4 on a horizontal or vertical number line.",
             "reteachPrerequisiteId": "mt_RVK655t391",
             "id": "diagnostic_5f1c7b1e0c0f3632f2ca226c"
-          },
-          {
-            "kind": "misconception",
-            "pattern": "Compares negative numbers by magnitude alone (e.g. claiming −4°C is warmer/greater than −1°C because 4 > 1).",
-            "nextMove": "Use a vertical thermometer or sea-level diagram to anchor direction: moving further below zero means colder/lower, so −4 is less than −1 even though it is further from 0.",
-            "distractor": null,
-            "revealedBy": "Orders −4 above/to the right of −1 on a number line or states that −4 is greater than −1.",
-            "reteachPrerequisiteId": "mt_RVK655t391",
-            "id": "diagnostic_065220d780dda632d0b24d00"
           }
         ],
         "responseLevels": {
@@ -77308,19 +77299,19 @@
           },
           {
             "kind": "misconception",
-            "pattern": "Uses additive instead of multiplicative scaling in a ratio table or double number line (e.g. 3 kg → 5 kg adds 2, so adds £2 to £6 to get £8).",
-            "nextMove": "Anchor the ratio table at 0 kg ↔ £0 and find the unit rate (1 kg ↔ £2); check that every pair obeys cost = 2 × weight.",
+            "pattern": "Misaligns zero or uses inconsistent tick spacing on a double number line so matching values no longer line up vertically.",
+            "nextMove": "Draw both lines starting at a shared vertical 0 mark and mark equal steps of 1 kg (matched with £2 steps) before reading off 3 kg and 5 kg.",
             "distractor": null,
-            "revealedBy": "Adds the same constant to both rows/scales instead of multiplying by a scale factor or using the unit rate.",
+            "revealedBy": "Places 0 kg and £0 at different horizontal positions or spaces 1 kg, 3 kg, and 5 kg equally despite unequal intervals.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_e3ca9b4fa838641c9ca8d2d2"
           },
           {
             "kind": "misconception",
-            "pattern": "Uses additive instead of multiplicative scaling in a ratio table or double number line (e.g. 3 kg → 5 kg adds 2, so adds £2 to £6 to get £8).",
-            "nextMove": "Anchor the ratio table at 0 kg ↔ £0 and find the unit rate (1 kg ↔ £2); check that every pair obeys cost = 2 × weight.",
+            "pattern": "Applies the multiplier in the wrong direction when solving for the unknown input (e.g. multiplies £14 by 2 instead of dividing by 2 to find weight).",
+            "nextMove": "Label units on every column/line (kg vs £) and check reasonableness against known pairs (since £10 buys 5 kg, £14 must buy a little more than 5 kg, not 28 kg).",
             "distractor": null,
-            "revealedBy": "Adds the same constant to both rows/scales instead of multiplying by a scale factor or using the unit rate.",
+            "revealedBy": "Answers 28 kg for £14 instead of 7 kg, or cannot reverse the unit-rate relationship.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_3567de7334cbca799d6fc05f"
           }
