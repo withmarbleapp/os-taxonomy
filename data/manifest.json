@@ -40,20 +40,20 @@
     "dependencies": 3895,
     "curricula": 21,
     "curriculumStandards": 8721,
-    "topicStandardLinks": 12481,
+    "topicStandardLinks": 12486,
     "clusters": 177,
     "teachingResearch": 1842,
-    "archivedTeachingResearch": 5,
-    "curriculumAlignments": 5303
+    "archivedTeachingResearch": 75,
+    "curriculumAlignments": 5309
   },
   "files": {
     "topics.json": {
-      "bytes": 2793885,
-      "sha256": "e3d0a3192634abec91c846c3ffdef53588ee65c10cb84ba78e0c8e594940b6cc"
+      "bytes": 2794079,
+      "sha256": "925dc930b4934efed3b6435611cbea8ceff7dcd0e7feb3549469dca7c0061140"
     },
     "dependencies.json": {
-      "bytes": 856222,
-      "sha256": "047e769807bddf38197984b719a5398d6691d030a85e7272818c7abe83703ea4"
+      "sha256": "bb7fd85ea10ea10a16af89ea90687f4c21fbd5598e479a52d78a7e595ecd93ff",
+      "bytes": 856281
     },
     "curriculum-standards.json": {
       "bytes": 2859477,
@@ -64,16 +64,16 @@
       "sha256": "4e112dd2fc3373666d9f33e7a0314798f282b67b650063ec5afeb69b7af5dbc3"
     },
     "teaching-research.json": {
-      "bytes": 31441290,
-      "sha256": "46140a810b05dd47f0e68fc0c86377d85c9422fec7136e3a48d10468e49c9f7a"
+      "bytes": 31439759,
+      "sha256": "ea2919918fbe3cd0b15f41b2914f3d1ddae33be9fa00669ba3208da4dfd2b1ed"
     },
     "archived-teaching-research.json": {
       "bytes": 1617409,
       "sha256": "f04402acee0af46194376ab93e190dbecc69f2e7422f66e4ecdd2f144aa553dd"
     },
     "curriculum-alignments.json": {
-      "bytes": 1804354,
-      "sha256": "6686b0ba512d733547f2d4d987d1a8c66f80298114dbec4d633323c2f7c96b87"
+      "bytes": 1805729,
+      "sha256": "0cdecfad356cc367e6fae88946905a93c33d97d11bb015e82bfa236fe3b7475c"
     }
   },
   "excluded": [
@@ -83,7 +83,7 @@
   ],
   "teachingResearch": {
     "schemaVersion": 2,
-    "topicFileSha256": "e3d0a3192634abec91c846c3ffdef53588ee65c10cb84ba78e0c8e594940b6cc",
+    "topicFileSha256": "925dc930b4934efed3b6435611cbea8ceff7dcd0e7feb3549469dca7c0061140",
     "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
     "digestContract": "authored-research-json-v1",
     "coverage": {

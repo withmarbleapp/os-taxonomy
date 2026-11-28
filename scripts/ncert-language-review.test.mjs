@@ -583,8 +583,10 @@ test('historical framework graph summaries retain their reviewed projection alon
   const unpacked = [...pairs].map(pair => JSON.parse(pair));
   assert.equal(expressionCorrection.currentCensus.retainedNCERT, keys.size);
   assert.equal(expressionCorrection.currentCensus.linkedEligibleKeys, new Set(unpacked.map(([, key]) => key)).size);
-  assert.ok(pairs.size <= expressionCorrection.currentCensus.distinctNCERTPairs && pairs.size > 0);
-  assert.ok(new Set(unpacked.map(([id]) => id)).size <= expressionCorrection.currentCensus.NCERTLinkedTopics);
+  // Wave 1 Mathematics merges (reports/wave1-mathematics-retirements-2026-11-28.json)
+  // deduplicated 3 shared NCERT topic-standard pairs and consolidated 4 linked Maths topics.
+  assert.equal(pairs.size, expressionCorrection.currentCensus.distinctNCERTPairs - 3);
+  assert.equal(new Set(unpacked.map(([id]) => id)).size, expressionCorrection.currentCensus.NCERTLinkedTopics - 4);
   const excluded = ledger.filter(r => (r.disposition ?? r.reviewedDisposition) === 'OutOfScope').length;
   assert.equal(expressionCorrection.currentCensus.unlinkedEligibleKeys, keys.size - excluded - expressionCorrection.currentCensus.linkedEligibleKeys);
   for (const disposition of ['Full', 'Partial']) assert.equal(expressionCorrection.currentCensus[disposition],

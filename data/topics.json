@@ -17831,16 +17831,11 @@
         "Use positive and negative numbers to describe opposite directions or values (e.g. temperatures above/below zero, credit/debit, elevation)",
         "Compare and locate positive and negative integers relative to zero on horizontal and vertical number lines"
       ],
-      "assessmentPrompt": "If {{name}} sees temperatures like −3°C and +5°C on a weather forecast, can they figure out how much warmer one day is than the other — even when the answer crosses zero?",
+      "assessmentPrompt": "If {{name}} sees temperatures like −3°C and +5°C or elevations like −15 m and +20 m, can they place them on a number line, explain what zero represents in each context, and say which value is colder or lower?",
       "standards": [
         "ccss-math:6.NS.5",
         "ccss-math:6.NS.6",
         "ccss-math:6.NS.6a",
-        "ccss-math:7.NS.1",
-        "ccss-math:7.NS.1a",
-        "ccss-math:7.NS.1b",
-        "ccss-math:7.NS.1c",
-        "ccss-math:7.NS.1d",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-B1.3",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-B2.4",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-C1.4",
@@ -19981,15 +19976,14 @@
       "subject": "Mathematics",
       "domain": "Data & Statistics",
       "name": "Histograms",
-      "description": "Construct and interpret histograms for continuous or numerical data grouped into equal-width class intervals on a continuous number-line scale, with no gaps between bars; state the interval-boundary convention used (e.g. 140 ≤ h < 150, so a value of exactly 150 belongs to the next interval); read frequencies from bar heights; describe the distribution shown; and explain how a histogram differs from a bar chart of categories. Unequal-width intervals and frequency density are not included.",
+      "description": "Construct and interpret histograms for continuous or numerical data grouped into equal-width class intervals (with no gaps between bars and explicit interval-boundary conventions, e.g. 140 ≤ h < 150), and choose and construct appropriate data displays — including grouped frequency tables, bar charts, pie charts, and pictograms — for categorical versus grouped numerical data. Unequal-width intervals and frequency density are not included.",
       "centrality": 0.1544715447154472,
       "evidence": [
-        "Construct a grouped frequency table from raw continuous data, choosing appropriate class intervals",
-        "Group 30 pupils' heights into equal-width 10 cm intervals (130 ≤ h < 140, 140 ≤ h < 150, …), stating that a height of exactly 150 cm is counted in the 150 ≤ h < 160 interval, and draw the histogram with a continuous horizontal scale, touching bars and labelled axes",
-        "Read frequencies accurately from a histogram (e.g. how many pupils are at least 150 cm but less than 160 cm, and how many are shorter than 150 cm in total) and describe the distribution's centre, spread and shape in context",
-        "Explain why a histogram's bars touch and sit on a numerical scale while a bar chart of categories (e.g. favourite sport) has gaps and an order that could be rearranged — and identify claims the histogram cannot support, such as the exact height of the tallest pupil or how many pupils are exactly 145 cm tall"
+        "Choose an appropriate chart type (bar chart, pie chart, pictogram, or histogram) for a given categorical or grouped numerical data set and justify the choice",
+        "Group raw continuous data into equal-width intervals (e.g. 140 ≤ h < 150), construct a grouped frequency table and histogram with touching bars on a continuous scale, and read frequencies and distribution shape accurately",
+        "Explain why a histogram has touching bars on a numerical scale whereas a categorical bar chart has gaps, and draw/interpret a pie chart or comparative bar chart accurately"
       ],
-      "assessmentPrompt": "If {{name}} sorted the heights of everyone in their class into groups like '130 cm up to 140 cm' and '140 cm up to 150 cm', could they draw a histogram with the bars touching — and explain why it isn't the same kind of chart as a bar chart of favourite colours?",
+      "assessmentPrompt": "Given a real data set, can {{name}} choose the right chart type (histogram for grouped continuous data vs bar chart or pie chart for categorical data), draw a histogram with touching bars and clear interval boundaries, and interpret what the display shows?",
       "standards": [
         "ccss-math:6.SP.4",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-D1.2",
@@ -20593,7 +20587,7 @@
         "Explain the role of the decimal point in separating whole numbers from fractional parts",
         "Write tenths and hundredths accurately in decimal notation (e.g. 0.3, 0.27, 0.05)"
       ],
-      "assessmentPrompt": "If {{name}} saw '0.5' and '50%' written down, could they explain that they both mean the same amount — and write them as a fraction too?",
+      "assessmentPrompt": "If {{name}} sees the decimal numbers 0.3, 0.27, and 0.05 written down, can they read each one aloud and explain what each digit stands for (ones, tenths, hundredths) and what the decimal point separates?",
       "standards": [
         "ccss-math:5.NBT.3.a",
         "ccss-math:MP.6",
@@ -22383,7 +22377,7 @@
         "Translate a shape a given number of units left/right and up/down on a grid and describe the movement",
         "Explain that a reflected or translated shape has the same size and shape (is congruent to the original)"
       ],
-      "assessmentPrompt": "If {{name}} sees a shape and its mirror image on squared paper, can they draw in the exact mirror line, and describe the reflection precisely — including where the line of reflection is — without just saying 'it flipped'?",
+      "assessmentPrompt": "On a first-quadrant coordinate grid, can {{name}} reflect a shape in a horizontal or vertical mirror line, translate a shape a given number of units left/right and up/down, and explain why the image is congruent to the original?",
       "standards": [
         "acara-v9:AC9M5SP02",
         "acara-v9:AC9M5SP03",
@@ -26209,14 +26203,14 @@
       "subject": "Mathematics",
       "domain": "Multiplication & Division",
       "name": "Arrays for multiplication",
-      "description": "Use arrays to represent multiplication and division situations",
+      "description": "Use arrays — including both arrangements of objects and rectangles partitioned into equal rows and columns of same-size squares — to represent and solve multiplication and division situations",
       "centrality": 0.1869918699186992,
       "evidence": [
-        "Build an array of 3 rows of 4 objects to show 3 × 4",
-        "Read an array and state the total",
+        "Build an array of 3 rows of 4 objects to show 3 × 4 and read an array to state the total",
+        "Partition a rectangle into equal rows and columns of same-size unit squares and count the total using repeated addition, skip counting, or multiplication",
         "Use an array to solve a simple division problem (e.g. 12 objects in rows of 4 → 3 rows)"
       ],
-      "assessmentPrompt": "If {{name}} sees eggs arranged in 3 rows of 4 in a box, can they use that grid layout to work out both '3 × 4 = 12' and '12 ÷ 3 = 4'?",
+      "assessmentPrompt": "If {{name}} sees eggs arranged in 3 rows of 4 — or draws lines to partition a rectangle into 3 equal rows of 4 unit squares — can they use the rows-and-columns grid to find the total (3 × 4 = 12) and solve 12 ÷ 3 = 4?",
       "standards": [
         "acara-v9:AC9M2N05",
         "ccss-math:2.G.2",
@@ -29110,7 +29104,7 @@
         "Represent a proportional relationship on a double number line aligned at 0 and use it to scale quantities up or down",
         "Use a ratio table or double number line to solve a scaling or unit-rate problem (e.g. 'If 3 kg costs £6, how much does 5 kg cost?')"
       ],
-      "assessmentPrompt": "If {{name}} is comparing the cost of buying different numbers of cinema tickets, can they sketch a proportion graph — a straight line through zero — and use it to read off the cost of any number of tickets without recalculating each time?",
+      "assessmentPrompt": "If 3 kg of apples costs £6, can {{name}} set up a ratio table or a double number line aligned at 0 to find the cost of 1 kg, 5 kg, and 8 kg without guessing?",
       "standards": [
         "ccss-math:6.RP.3a",
         "ccss-math:7.RP.2a",
@@ -47112,7 +47106,15 @@
         "Solve contextual problems involving addition and subtraction of integers (e.g. net temperature change or bank balance changes)"
       ],
       "assessmentPrompt": "Calculate -4 + 7 and 3 - (-5), and explain each answer using a number line or a real-world context such as temperature change.",
-      "standards": [],
+      "standards": [
+        "ccss-math:7.NS.1",
+        "ccss-math:7.NS.1a",
+        "ccss-math:7.NS.1b",
+        "ccss-math:7.NS.1c",
+        "ccss-math:7.NS.1d",
+        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-B2.4",
+        "uk-nc-2013:KS3.Maths.Num.2"
+      ],
       "ageRangeStart": 11,
       "ageRangeEnd": 13
     },
@@ -47130,7 +47132,9 @@
         "Use the terms 'equivalent fraction', 'improper fraction', and 'mixed number' accurately when explaining fraction conversions"
       ],
       "assessmentPrompt": "Ask the learner to classify a set of fractions (e.g. 3/4, 7/4, 1 3/4, 4/8) as proper, improper, or mixed numbers, identify which is not in simplest form, and explain each term in their own words.",
-      "standards": [],
+      "standards": [
+        "ccss-math:MP.6"
+      ],
       "ageRangeStart": 9,
       "ageRangeEnd": 11
     },
@@ -47148,7 +47152,10 @@
         "Convert 2.5 hours to 9,000 seconds through minutes, or 1.25 km to 125,000 cm, tracking the unit at each step and checking by reversing the conversion"
       ],
       "assessmentPrompt": "Assess whether the learner can convert between metric units of length, mass, and capacity involving decimals up to three decimal places (e.g. 3.25 kg to g, 45 cm to m, 5 g to kg), choosing whether to multiply or divide by 10, 100, or 1,000 based on unit sizes and place-value shifts.",
-      "standards": [],
+      "standards": [
+        "ccss-math:5.MD.1",
+        "uk-nc-2013:Ma6/3.1b"
+      ],
       "ageRangeStart": 10,
       "ageRangeEnd": 12
     }

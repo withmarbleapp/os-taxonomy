@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "version": "v1",
-  "topicFileSha256": "e3d0a3192634abec91c846c3ffdef53588ee65c10cb84ba78e0c8e594940b6cc",
+  "topicFileSha256": "925dc930b4934efed3b6435611cbea8ceff7dcd0e7feb3549469dca7c0061140",
   "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
   "digestContract": "authored-research-json-v1",
   "recordCount": 1842,
@@ -38815,7 +38815,7 @@
         ]
       },
       "learn": {
-        "summary": "Positive and negative numbers are quantities with opposite DIRECTIONS from a meaningful zero (freezing point, ground floor, break-even), where sign is direction and magnitude is distance. On a number line, adding a positive moves right/up, adding a negative moves left/down, and subtracting a negative reverses direction to move right/up — so 'subtracting a negative is the same as adding' is derived from the direction of travel, not memorised as a sign rule. The central difficulty is distinguishing the two meanings of the minus symbol: the sign OF a number versus the operation of subtraction. Learners should both READ arrows/journeys and PRODUCE their own for new signed calculations, including moves straight through zero.",
+        "summary": "Positive and negative numbers describe quantities with opposite directions from a meaningful zero (freezing point, sea level, ground floor, break-even), where sign shows direction and magnitude shows distance from zero. Learners locate and compare positive and negative integers on horizontal and vertical number lines and interpret what zero and opposite values mean in real-world contexts; formal signed addition and subtraction live in Adding and Subtracting Integers.",
         "activities": [
           {
             "title": "Operate a directed number line: fire and flip the arrow",
@@ -38968,7 +38968,7 @@
           "full": "Interprets and produces arrows for adding and subtracting both positive and negative numbers, articulates subtracting a negative as reversing direction (equivalent to adding), and transfers to a new case moving through zero.",
           "partial": "Interprets a given arrow correctly and places integers on the line, but cannot reliably PRODUCE an arrow for adding a negative or subtracting a negative - knows the pieces but cannot translate a new signed calculation onto the line."
         },
-        "diagnosticPrompt": "First, INTERPRET: here is a number line with an arrow that starts at -3 and ends at 2. What calculation does this arrow show, and what do its direction and length tell you? Then, TRANSLATE: on the number line, draw an arrow to show 4 + (-7) and say where you land; then draw one for 1 - (-3) and say where you land.",
+        "diagnosticPrompt": "On a vertical number line representing temperature in °C, mark −4°C, 0°C, and +3°C. Explain what 0°C means here, state which temperature is colder between −4°C and −1°C, and give a real-world situation (such as elevation or a bank balance) where a negative number makes sense.",
         "whatMakesItDiscriminate": "Reading the given arrow forces separating direction (sign) from length (magnitude). Producing an arrow for adding a negative (move left) versus subtracting a negative (move right) reveals whether the child understands subtracting-a-negative as a direction reversal or is guessing - and a child who conflates the operation minus with the negative sign draws 4 + (-7) or 1 - (-3) in the wrong direction. Interpreting then producing catches the child who can read a diagram but cannot build one for a new signed calculation."
       },
       "sources": [
@@ -77204,7 +77204,7 @@
         ]
       },
       "learn": {
-        "summary": "Pupils aged 11–14 learn to represent direct proportion across three linked views — a double number line (two parallel scales aligned at 0), a ratio table in which every kg entry is multiplied by the same constant to give its £ entry, and a coordinate graph whose signature is a STRAIGHT LINE THROUGH THE ORIGIN. The core insight is that the factor linking each pair of matching marks on the double number line (e.g. 1 kg ↔ £2, 3 kg ↔ £6), the kg-to-£ multiplier in each pair in the table, and the gradient of the line (£ per kg) are ONE AND THE SAME constant multiplier. Learners plot proportional pairs and draw the line, explain why it must pass through (0,0) (zero of one quantity means zero of the other), and read off unknowns (if 3 kg costs £6, find 5 kg → £10). The persistent error to confront is treating any straight or rising line as proportional while ignoring the origin.",
+        "summary": "Pupils aged 10–13 learn to represent and solve multiplicative and proportional relationships using double number lines (two parallel scales aligned at 0) and ratio tables. The core insight is that every matching pair shares the same constant multiplier (e.g. 1 kg ↔ £2, 3 kg ↔ £6, 5 kg ↔ £10), allowing learners to scale up, scale down to a unit rate, or combine known pairs accurately.",
         "activities": [
           {
             "title": "Linked board: one rate, three views that move together",
@@ -77330,7 +77330,7 @@
           "full": "Reads (3,6) as '3 kg for £6', interpolates 5 kg → £10 by reading the line, DRAWS a new proportional line through the origin, explains why it must pass through (0,0), and links the graph to the ratio table/double number line as the same constant multiplier.",
           "partial": "Interprets the given point and reads off 5 kg → £10 correctly, but draws a new line without anchoring it at the origin, or cannot translate the graph into a ratio table / double number line — recognition without full production or cross-representation."
         },
-        "diagnosticPrompt": "Here is a graph: a straight line through the origin passing through the point (3, 6), where the x-axis is weight in kg and the y-axis is cost in pounds. (a) What does the point (3, 6) tell you? (b) Use the line to find the cost of 5 kg. (c) Now, on the same axes, DRAW the line for a different fruit that costs £2 per kg.",
+        "diagnosticPrompt": "3 kg of apples costs £6. (a) Set up a ratio table or double number line aligned at 0 showing 0 kg, 1 kg, 3 kg, and 5 kg with their matching costs. (b) Use your representation to find the cost of 5 kg and the weight you can buy for £14, explaining how the constant multiplier works.",
         "whatMakesItDiscriminate": "Interpreting a point, reading off an unknown, and then PRODUCING a proportional line all test whether the child sees the graph as a constant-multiplier relationship, not a picture. A child who has it reads (3,6) as '3 kg for £6', interpolates 5 kg → £10, and draws a new line THROUGH THE ORIGIN. A child who hasn't reads the axes the wrong way, cannot interpolate, or draws a line that misses (0,0). The 'now draw one' step is the discriminator — recognition alone won't produce a correct origin-anchored line."
       },
       "sources": [
@@ -84144,7 +84144,7 @@
         ]
       },
       "learn": {
-        "summary": "For ages 5–6 (roughly UK Year 1 into early Year 2; US Kindergarten–Grade 1, noting that US standards formally introduce arrays in Grade 2, ages 7–8), use rectangular arrays (equal rows and columns) as a central model for multiplication and division. Learners build arrays, read them two ways to see commutativity, read them as repeated addition, and cover part to reveal division — so one picture yields a whole fact family and seeds the later area model.",
+        "summary": "For ages 5–6 (roughly UK Year 1 into early Year 2; US Kindergarten–Grade 1, noting that US standards formally introduce arrays in Grade 2, ages 7–8), use rectangular arrays (equal rows and columns) as a central model for multiplication and division. Learners build arrays, read them two ways to see commutativity, read them as repeated addition, and cover part to reveal division — so one picture yields a whole fact family and seeds the later area model. Includes partitioning rectangles into equal rows and columns of same-size unit squares and relating that grid structure to rectangular object arrays.",
         "activities": [
           {
             "title": "Build and read an array",
@@ -84292,7 +84292,7 @@
           "full": "Reads an array as a multiplication and total, builds an array to match a grouping/division situation, and connects the same array to both operations.",
           "partial": "Reads or builds an array for multiplication but doesn't connect it to the matching division, or needs support to keep the rows equal."
         },
-        "diagnosticPrompt": "Here is an array — 3 rows with 4 counters in each row. Tell me a multiplication this array shows and what the total is. Now here are 12 loose counters — arrange them into an array with rows of 4, and tell me how many rows you made.",
+        "diagnosticPrompt": "Here is an array — 3 rows with 4 counters in each row. Tell me a multiplication this array shows and what the total is. Now here are 12 loose counters — arrange them into an array with rows of 4, and tell me how many rows you made. Also ask the learner to partition a drawn rectangle into 3 equal rows and 4 equal columns of same-size squares and state the total number of squares using the row-and-column structure.",
         "whatMakesItDiscriminate": "A child who reads arrays maps rows-and-columns to the factors and the total, both when reading a given array and when building one from a situation. A child without it counts one-by-one (missing the row structure and often mis-totalling), says only 'lots' rather than 3×4, or builds a ragged arrangement with unequal rows. Requiring both an INTERPRET (read the array) and a TRANSLATE (build from a grouping) exposes exactly where the mapping breaks."
       },
       "sources": [
@@ -159288,7 +159288,7 @@
         ]
       },
       "learn": {
-        "summary": "Learners read a picture of a shape and its image on a squared/coordinate grid and say precisely WHICH transformation maps one onto the other, then work the other way — producing the image from a stated transformation. The defining evidence differs per transformation: reflection reverses 'sense' (handedness) and is built with a mirror line that is the perpendicular bisector of segments joining object and image points; translation keeps orientation and sense and is described by a vector/displacement applied to every vertex; rotation keeps sense but changes orientation and must be described by three things — centre, size (angle) of turn, and direction (clockwise/anticlockwise). Fluency means translating freely between the drawn image and its precise verbal description while checking congruence throughout, including non-standard cases such as sloping mirror lines and ambiguous turn directions.",
+        "summary": "Learners represent and carry out first-quadrant reflections in horizontal or vertical mirror lines and translations described as left/right and up/down moves on squared paper or a coordinate grid. The defining checks are that reflection reverses orientation across a mirror line equidistant from each vertex and its image, translation moves every vertex by the same horizontal and vertical displacement, and both preserve size and shape (congruence).",
         "activities": [
           {
             "title": "Name it: reconstruct the transformation that produced the image",
@@ -159464,7 +159464,7 @@
           "full": "Names each transformation from its evidence (using sense to separate rotation from reflection), describes a rotation completely (centre, size, direction), produces a reflection with each vertex perpendicular and equidistant and sense reversed, labels image coordinates as (across, up), and confirms congruence — transferring correctly to non-standard mirror lines and centres.",
           "partial": "Reads and names each transformation and can produce a reflection in a vertical/horizontal mirror, but treats the descriptors as a checklist rather than a structure — e.g. identifies a rotation yet omits centre or direction, or produces a reflection correctly only in standard positions while failing a sloping mirror. Lists the parts of a transformation but cannot yet explain how they jointly fix the image or transfer to a non-standard case."
         },
-        "diagnosticPrompt": "Show a squared grid with a scalene shape and its image, where the image is the shape turned a quarter-turn about a marked point (sense unchanged). Say: 'What single transformation maps the first shape onto the second? Describe it as fully as you can.' Then give a fresh copy of the original next to a mirror line and say: 'Now YOU produce the reflection of this shape in this mirror line, and describe what you did.' Read what they say about the shown transformation, then watch what they draw.",
+        "diagnosticPrompt": "On a first-quadrant grid, a triangle has vertices at (2, 1), (4, 1), and (2, 4). (a) Translate the triangle 3 units right and 2 units up and state its new vertex coordinates. (b) Reflect the original triangle in the vertical mirror line x = 5, state the image coordinates, and explain why both images are congruent to the original triangle.",
         "whatMakesItDiscriminate": "The reading move forces a choice between rotation and reflection that only checking SENSE resolves — a child who reasons from sense names it correctly, one who guesses from orientation alone may call it a reflection. Requiring a FULL description exposes whether the child knows a rotation needs centre, angle and direction, not just the word. The producing move then shows whether they can generate the perpendicular-equidistant structure themselves, so reading and producing are checked separately."
       },
       "sources": [
@@ -179971,7 +179971,7 @@
         ]
       },
       "learn": {
-        "summary": "Teaches the shared language of fractions, decimals and percentages: that 1/2, 0.5 and 50% are three notations for ONE value, and that the words (tenths/hundredths/thousandths, per cent, % symbol, convert, terminating decimal) must be USED correctly in context, not just recited. The load-bearing habits are place-value reading of decimals (0.09 can be read 'nine hundredths'; the digit reading 'zero point zero nine' is also conventional, but the place-value name shows what it means) and the 'out of 100' meaning of per cent (writing '9% of £420 = £37.80', never '9% = £37.80', while equivalences such as '9% = 0.09' remain correct). The flagship activity ties one shaded quantity to its fraction, decimal, percentage and number-line position so all forms move together; alternatives (matching/diagnostic practice, explaining to a younger child, a labelled reference display) exercise and check the same vocabulary with different affordances.",
+        "summary": "Teaches accurate reading, writing, and place-value interpretation of decimal notation (ones, tenths, hundredths) and the role of the decimal point in separating whole numbers from fractional parts. The load-bearing habit is place-value reading of decimals (reading 0.05 as five hundredths and 0.27 as two tenths and seven hundredths, rather than confusing 0.05 with 0.5 or treating digits after the point as a separate whole number).",
         "activities": [
           {
             "title": "One quantity, three names — fill and watch them move together",
@@ -180118,7 +180118,7 @@
           "full": "Reads decimals in place-value language, uses 'per cent'/'%' correctly as parts per hundred of a base ('9% of £420'), and treats fraction, decimal and percentage as three names for one value, converting between them in real contexts; transfers to unfamiliar quantities.",
           "partial": "Reads and writes each form and knows some equivalences (1/2 = 0.5 = 50%), but still reads a decimal as 'point five' rather than in place value, or cannot move fluently among all three forms in context."
         },
-        "diagnosticPrompt": "A jug is half full. Give me three different ways to say how full it is — as a fraction, as a decimal, and as a percentage — and read each one aloud the proper way. Then: a shop sign says '9% off a £420 coat'. Say what 9% means here, write it as a decimal, and tell me how much money comes off.",
+        "diagnosticPrompt": "Write three decimal numbers: 0.3, 0.27, and 0.05. Read each number aloud, explain what the decimal point separates, and state the value of the digit 5 in 0.05 compared with the digit 3 in 0.3.",
         "whatMakesItDiscriminate": "Listening for USE, not definitions: a child with the language reads 0.5 and 0.09 in place-value terms, treats 1/2, 0.5, 50% as one value, and says '9% OF £420'. A child without it reads 'point oh nine', treats the three forms as separate, or says '9% = 37.80' / '9% means 9'. The half-full context forces the three-forms-one-value link; the sale context forces correct per-cent-of-a-base usage."
       },
       "sources": [
@@ -214833,7 +214833,7 @@
       },
       "learn": {
         "schemaVersion": 2,
-        "summary": "Group observations into equal-width numerical intervals using an explicit boundary convention. Construct touching bars on a continuous scale, then distinguish recoverable interval frequencies from lost individual values.",
+        "summary": "Group observations into equal-width numerical intervals using an explicit boundary convention. Construct touching bars on a continuous scale, then distinguish recoverable interval frequencies from lost individual values. Also covers selecting appropriate representations (grouped frequency tables, bar charts, pie charts, pictograms, or histograms) according to whether data are categorical or grouped numerical.",
         "activities": [
           {
             "id": "activity_f5cc1bdde819449f8bd13fac89fa7005",
