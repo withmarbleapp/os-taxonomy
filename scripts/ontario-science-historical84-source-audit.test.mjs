@@ -16,7 +16,7 @@ test('Science84 is the finite historical cohort with real source/protocol/curren
   assert.ok(fs.existsSync(r.originalReport));assert.ok(fs.existsSync(r.currentReport));
   const md=fs.readFileSync(r.sourceProtocol.resource,'utf8');assert.ok(md.split('\n').includes('## '+r.sourceProtocol.protocolHeading));
   const expectedIds=[...new Set(r.directContributorIds.map(id=>resolveSplit(id,r.sourceKey)))].sort();
-  const ids=[...new Set(offers.filter(a=>a.standards.includes(r.sourceKey)).map(a=>a.topicId))].filter(i=>!i.startsWith('mt_w3_')||expectedIds.includes(i)).sort();
+  const ids=[...new Set(offers.filter(a=>a.standards.includes(r.sourceKey)).map(a=>a.topicId))].sort();
   assert.deepEqual(expectedIds,ids);
   // This report freezes the guide inventory at its historical review date.
   // Later gap filling may cover an absence without rewriting that evidence.
