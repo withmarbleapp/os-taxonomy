@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -10,7 +11,7 @@ function verify(c,k){
  const expected=Array.from({length:6},(_,i)=>['A3','A3.3','C1','C1.7','C3','C3.7'].map(code=>`${c.source.catalogue}:ON-LANG-2023-G${i+1}-${code}`)).flat();
  const actual=c.records.map(r=>r.sourceKey);assert.equal(actual.length,36);assert.deepEqual(new Set(actual),new Set(expected));
  const all=[...actual,...k.sourceKeys];assert.equal(all.length,40);assert.equal(new Set(all).size,40);for(const key of all)assert(catalogue.has(key),'retained source key');
- for(const r of c.records){for(const id of r.protocolIds)assert(c.protocols[id]?.task.length>100);assert(c.gradePanels[r.grade]);assert.equal(r.newLearnerAttainmentInferred,false);for(const h of r.historicalAcceptedContributions)assert(topics.has(h.topicId));}
+ for(const r of c.records){for(const id of r.protocolIds)assert(c.protocols[id]?.task.length>100);assert(c.gradePanels[r.grade]);assert.equal(r.newLearnerAttainmentInferred,false);for(const h of r.historicalAcceptedContributions)assert(topics.has(resolveTopic(h.topicId)) || isRetiredTopic(h.topicId));}
  for(let g=1;g<=6;g++){const panel=c.gradePanels[g];assert.deepEqual(panel.ageBand,[g+5,g+6]);assert.equal(panel.storyworkPanelRequired,g>=4);assert.equal(panel.presentConnectionRef,'actualPresentConnection');}
  for(const id of ['van-camp-poetic-opening','ashevak-visual-work']){const r=c.resources[id];const bound=load(`../reports/${r.report}`).resources[r.resourceId];assert(bound.works.some(w=>w.id===r.workId),'actual selected work resolves');}
  assert.match(c.resources['audlaluk-memory-excerpt'].portion,/paragraphs1,2and4 only/);assert.match(c.resources['audlaluk-memory-excerpt'].contextBoundary,/No complete memoir or original government reports were read/);

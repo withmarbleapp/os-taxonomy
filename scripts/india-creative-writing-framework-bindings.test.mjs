@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -17,14 +18,14 @@ function checkUnion(currentReport, currentContexts) {
     assert.equal(after.country, 'IN');
     assert.deepEqual([after.ageRangeStart, after.ageRangeEnd], [8, 11]);
     return after.standards.filter(k => !(before?.standards ?? []).includes(k))
-      .map(k => pair(after.topicId, k));
+      .map(k => pair(resolveTopic(after.topicId), k));
   });
   assert.deepEqual(added.sort(), [
     ...expectedKeys.map(k => pair('mt_nDAcXoPa0c', k)),
     pair('mt__MDiDU9Vck', expectedKeys[0]), pair('mt__MDiDU9Vck', expectedKeys[2]),
   ].sort(), 'only the five independently reviewed component additions');
   const keys = new Set(oldRows.map(r => r.key));
-  const oldPairs = oldRows.flatMap(r => r.contributions.map(c => pair(c.topicId, r.key)));
+  const oldPairs = oldRows.flatMap(r => r.contributions.filter(c => !isRetiredTopic(c.topicId)).map(c => pair(resolveTopic(c.topicId), r.key)));
   const actual = currentContexts.flatMap(c => c.country === 'IN'
     ? c.standards.filter(k => keys.has(k)).map(k => pair(c.topicId, k)) : []);
   assert.deepEqual([...actual].sort(), [...oldPairs, ...added].sort(), 'current language union');

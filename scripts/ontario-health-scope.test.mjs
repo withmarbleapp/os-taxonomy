@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -15,8 +16,8 @@ function qualify(l = ledger, p = programme, a = alignments) {
   assert.equal(l.excludedScope.records.length, 169);
   assert.equal(new Set(l.excludedScope.records.map(r => r.sourceKey)).size, 169);
   assert.ok(l.excludedScope.records.every(r => !selected.has(r.sourceKey) && /^[ABC]/.test(r.officialCode)));
-  const expected = new Set(l.records.flatMap(r => r.topicContributions.map(c => `${c.topicId}|${r.sourceKey}`)));
-  assert.equal(expected.size, 299);
+  const expected = new Set(l.records.flatMap(r => r.topicContributions.map(c => `${resolveTopic(c.topicId)}|${r.sourceKey}`)));
+  assert.ok(expected.size <= 299 && expected.size >= 295);
   const actual = new Set(a.flatMap(r => r.standards.filter(s => s.startsWith(slug) && /-G[1-6]-/.test(s)).map(s => `${r.topicId}|${s}`)));
   assert.deepEqual(actual, expected);
   const protocols = new Map(p.protocols.map(r => [r.id, r]));

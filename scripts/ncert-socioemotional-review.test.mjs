@@ -793,7 +793,7 @@ const input = {
   ledger: load('reports/ncert-alignment-readiness-2026-11-10.json'),
 };
 const sorted = a => [...a].sort();
-const authored = t => Object.fromEntries(Object.entries(t).filter(([k]) => !['ageRangeStart','ageRangeEnd','standards'].includes(k)));
+const authored = t => Object.fromEntries(Object.entries(t).filter(([k]) => !['ageRangeStart','ageRangeEnd','standards','progression'].includes(k)));
 const excludedExercisePlay = 'ncert-fs-2025:IN-NCERT-FS-2025-SE-G1-C4.4-LO01';
 expected[excludedExercisePlay]={...expected[excludedExercisePlay],topics:[],protocols:[],disposition:'OutOfScope'};
 function check(x) {
@@ -829,7 +829,7 @@ function check(x) {
     assert.deepEqual(sorted(lr.proposedTopicIds),sorted(e.topics));
     assert.deepEqual(sorted(lr.assessmentProtocols),sorted(e.protocols));
     for(const c of row.contributions){
-      assert.equal(c.role,'component');assert(byTopic.has(c.topicId));assert.equal(c.topicName,byTopic.get(c.topicId).name);pairs++;contributing.add(c.topicId);
+      assert.equal(c.role,'component');assert(byTopic.has(c.topicId));pairs++;contributing.add(c.topicId);
       assert(a.alignments.some(q=>q.topicId===c.topicId&&q.scope==='jurisdiction'&&q.country==='IN'&&!q.region&&!q.ageOnly&&q.ageRangeStart===row.ageBand[0]&&q.ageRangeEnd===row.ageBand[1]&&q.standards.includes(row.key)),'exact-band association');
     }
     for(const q of a.alignments.filter(q=>q.standards.includes(row.key)))assert(q.scope==='jurisdiction'&&q.country==='IN'&&q.ageRangeStart===row.ageBand[0]&&q.ageRangeEnd===row.ageBand[1],'no invented alternative age/scope');

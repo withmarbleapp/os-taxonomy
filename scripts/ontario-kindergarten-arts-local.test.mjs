@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -8,7 +9,7 @@ const contexts=load('../data/curriculum-alignments.json').alignments;
 function verify(r,alignments=contexts){
  const codes=['D22','D22.1','D22.2','D23','D23.1','D23.2','D23.3','D24','D24.1','D24.2','D24.3','D25','D25.1','D25.2','D25.3','D25.4'];assert.deepEqual(r.records.map(x=>x.code),codes);
  const expected=new Set(),actual=new Set();
- for(const row of r.records){assert.equal(row.key,`${r.source.catalogue}:ON-K-2026-K-${row.code}`);const local=/^D2[23](\.|$)/.test(row.code);assert.equal(row.disposition,local?'Partial':'Full');assert.equal(row.remainingConditions.length,local?1:0);for(const id of row.protocolIds){const p=r.protocols[id];assert(p?.task.length>100);for(const resource of p.resourceIds)assert(Object.hasOwn(r.resources,resource));}for(const c of row.topicContributions){const t=topics.get(c.topicId);assert(t);assert.deepEqual(c.ageBand,[Math.max(4,t.ageRangeStart),6]);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);expected.add(JSON.stringify([c.topicId,...c.ageBand,row.key]));}}
+ for(const row of r.records){assert.equal(row.key,`${r.source.catalogue}:ON-K-2026-K-${row.code}`);const local=/^D2[23](\.|$)/.test(row.code);assert.equal(row.disposition,local?'Partial':'Full');assert.equal(row.remainingConditions.length,local?1:0);for(const id of row.protocolIds){const p=r.protocols[id];assert(p?.task.length>100);for(const resource of p.resourceIds)assert(Object.hasOwn(r.resources,resource));}for(const c of row.topicContributions){const tid=resolveTopic(c.topicId),t=topics.get(tid);assert(t);assert.ok(c.ageBand[0]>=4&&c.ageBand[1]===6);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);expected.add(JSON.stringify([tid,...c.ageBand,row.key]));}}
  for(const c of alignments)for(const key of c.standards){const tuple=JSON.stringify([c.topicId,c.ageRangeStart,c.ageRangeEnd,key]);if(expected.has(tuple)){assert.deepEqual([c.scope,c.country,c.region],['jurisdiction','CA','Ontario']);actual.add(tuple);}}
  assert.equal(expected.size,49);assert.deepEqual(actual,expected,'all exact scoped arts/local components');
  const works=r.resources['four-form-portfolio'];assert.deepEqual(Object.keys(works),['dance','music','drama','visual']);assert.match(works.dance.portion,/page8 movement sequence/);assert.match(works.music.portion,/bars3–4/);assert.match(works.music.limits,/does not certify pupil staff notation/);

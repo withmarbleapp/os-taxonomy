@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -22,7 +23,7 @@ test('eighteen overall records compose all exact same-grade duties and actual ta
   assert.equal(parents.length, 18); parents.forEach(r => qualify(r));
   assert.equal(parents.reduce((n, r) => n + r.topicContributions.length, 0), 141);
   const a = read('data/curriculum-alignments.json').alignments;
-  for (const r of parents) for (const c of r.topicContributions) assert.ok(a.some(a => a.topicId === c.topicId && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === r.grade + 5 && a.ageRangeEnd === r.grade + 6 && a.standards.includes(r.sourceKey)));
+  for (const r of parents) for (const c of r.topicContributions) assert.ok(a.some(a => a.topicId === resolveTopic(c.topicId) && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === r.grade + 5 && a.ageRangeEnd === r.grade + 6 && a.standards.includes(r.sourceKey)));
 });
 test('dropping one child cannot preserve Full through an unchanged goal label', () => {
   const r = structuredClone(parents[0]); r.sourceRequirements.composition.childSourceKeys.pop(); assert.throws(() => qualify(r));

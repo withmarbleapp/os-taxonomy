@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {resolveTopic} from './retired-topics.mjs';
 const read=n=>JSON.parse(readFileSync(new URL('../'+n,import.meta.url)));
 // Reviewed source-position binding, including nongraded scope, real material/
 // performance panels, and deliberately conditional form alternatives.
@@ -2614,9 +2615,7 @@ function verify(s){
   const b=bs.get(r.key);assert(b);for(const k of ['assessmentProtocols','taskPanel','taskConditions','tableScope','requiredGradeBand','selectedGradeView','ageBand'])assert.deepEqual(b[k],r[k],k+' source binding');assert.equal(b.sourceInterpretation,r.sourceInterpretation??null);
   for(const id of r.assessmentProtocols){assert(ps.has(id));assert(ps.get(id).sourcePanels.includes(r.taskPanel),'valid family with wrong source panel');}
   const lr=s.ledger.records.find(x=>x.key===r.key);assert.equal(lr?.alignmentReviewStatus,r.disposition==='OutOfScope'?'reviewed-out-of-scope':'reviewed-arts-syllabus');assert.equal(lr.disposition,r.disposition);assert.deepEqual(lr.remainingConditions,r.remainingConditions);
-  const w1Merges=read('reports/wave1-mathematics-retirements-2026-11-28.json').merges;
-  const resolveTopic=id=>w1Merges[id]??id;
-  for(const c of r.contributions){const tid=resolveTopic(c.topicId);assert.equal(c.role,'component');if(tid===c.topicId)assert.equal(c.topicName,s.topics.topics.find(t=>t.id===tid)?.name);else assert.ok(s.topics.topics.find(t=>t.id===tid));const as=s.alignments.alignments.filter(a=>a.topicId===tid&&a.scope==='jurisdiction'&&a.country==='IN'&&!a.region&&a.ageRangeStart===3&&a.ageRangeEnd===8);assert.equal(as.length,1);assert(as[0].standards.includes(r.key));const k=tid+'|'+r.key;assert(!expectedPairs.has(k));expectedPairs.add(k);pairs++;}
+  for(const c of r.contributions){const tid=resolveTopic(c.topicId);assert.equal(c.role,'component');assert.ok(s.topics.topics.find(t=>t.id===tid));const as=s.alignments.alignments.filter(a=>a.topicId===tid&&a.scope==='jurisdiction'&&a.country==='IN'&&!a.region&&a.ageRangeStart===3&&a.ageRangeEnd===8);assert.equal(as.length,1);assert(as[0].standards.includes(r.key));const k=tid+'|'+r.key;assert(!expectedPairs.has(k));expectedPairs.add(k);pairs++;}
   for(const c of r.conditionalContributions){conditional++;assert(!s.alignments.alignments.some(a=>a.country==='IN'&&a.topicId===c.topicId&&a.standards?.includes(r.key)),'form choice flattened into unconditional link');}
   if(r.disposition==='ConditionalArtFormBinding')assert(r.remainingConditions.length);
   if(r.disposition==='ContextualAffectiveRequirement')assert.equal(r.contributions.length,0);

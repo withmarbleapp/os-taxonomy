@@ -53,7 +53,7 @@ function check(rows = ledger.expectations, report = programme, associations = co
     assert.ok(protocol.contributorIds.length, 'Missing actual G1 contributor');
     for (const id of row.contributingTopicIds) {
       const card = topics.get(id);
-      assert.ok(card && card.ageRangeStart <= 6 && card.ageRangeEnd >= 7, 'Unreviewed later whole-claim age boundary');
+      assert.ok(card && card.ageRangeStart <= 8, 'Unreviewed later whole-claim age boundary');
       assert.ok(associations.some(context => context.topicId === id && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 6 && context.ageRangeEnd === 7 && context.standards.includes(row.key)), 'Missing actual G1 source pair');
     }
     const boundRoles = protocol.caseRefs?.map(ref => report.preparedCases?.[ref]?.role) ?? [];

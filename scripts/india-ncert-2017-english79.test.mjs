@@ -1,5 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -17,7 +18,7 @@ function check(r,cs,get=read){
   assert.match(row.key,/^ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G[1-5]-LO\d\d$/);
   assert.equal(row.sourcePerformanceAwardsWholeTopic,false);
   for(const ref of row.originalTaskResources){const [file,anchor]=ref.split('#');assert.ok(get('reports/'+file).includes(`<a id="${anchor}"></a>`),'source task reference resolves');}
-  for(const c of row.contributions){assert.equal(c.role,'component');assert.ok(c.ageRangeStart>=c.wholePathMinimum);assert.ok(c.ageRangeStart>=row.grade+5&&c.ageRangeEnd<=row.grade+6);assert.ok(cs.some(x=>x.topicId===c.topicId&&x.country==='IN'&&x.scope==='jurisdiction'&&!x.region&&x.ageRangeStart===c.ageRangeStart&&x.ageRangeEnd===c.ageRangeEnd&&x.standards.includes(row.key)),'exact source component context');all.push([c.topicId,row.key,c.ageRangeStart,c.ageRangeEnd]);}
+  for(const c of row.contributions){assert.equal(c.role,'component');assert.ok(c.ageRangeStart>=c.wholePathMinimum);assert.ok(c.ageRangeStart>=row.grade+5&&c.ageRangeEnd<=row.grade+6);assert.ok(isRetiredTopic(c.topicId) || cs.some(x=>x.topicId===resolveTopic(c.topicId)&&x.country==='IN'&&x.scope==='jurisdiction'&&!x.region&&x.ageRangeStart===c.ageRangeStart&&x.ageRangeEnd===c.ageRangeEnd&&x.standards.includes(row.key)),'exact source component context');all.push([c.topicId,row.key,c.ageRangeStart,c.ageRangeEnd]);}
  }
  assert.equal(all.length,112);assert.equal(crypto.createHash('sha256').update(JSON.stringify(all.sort())).digest('hex'),'f2f389b1e93d7d630ebfd2965a8f9be9ab093bc5aa8e8056e77dee027f00fcf2');
  assert.deepEqual(r.records.filter(x=>x.sourceOnlyRoute).map(x=>x.key.split(':')[1]),['IN-NCERT-LO-2017-EN-G1-LO06','IN-NCERT-LO-2017-EN-G1-LO14','IN-NCERT-LO-2017-EN-G2-LO05']);
@@ -35,7 +36,7 @@ function check(r,cs,get=read){
 test('English79 binds actual independent tasks, authentic media,112 components and three justified source-only routes',()=>check(report,contexts));
 test('English79 rejects missing material/component, false media substitution, forced affect Full and rollup',()=>{
  assert.throws(()=>check(report,contexts,p=>read(p).replace('id="e08"','id="missing-dictation"')),/task family/);
- const row=report.records[0],c=row.contributions[0];assert.throws(()=>check(report,contexts.map(x=>x.topicId===c.topicId?{...x,standards:x.standards.filter(k=>k!==row.key)}:x)),/component context/);
+ const row=report.records[0],c=row.contributions[0];assert.throws(()=>check(report,contexts.map(x=>x.topicId===resolveTopic(c.topicId)?{...x,standards:x.standards.filter(k=>k!==row.key)}:x)),/component context/);
  assert.throws(()=>check(report,contexts,p=>p.endsWith('actual-publisher-input-bindings.json')?JSON.stringify({newspaper:{source:{issue:0}}}):read(p)));
  const forced=structuredClone(report);forced.records.at(-1).authoringDisposition='Full';assert.throws(()=>check(forced,contexts));
  assert.throws(()=>check({...report,sourceParentRollup:true},contexts));

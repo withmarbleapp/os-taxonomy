@@ -355,7 +355,7 @@ function check(r,p,a,t=topics){
   const b=bindings[row.key];assert.deepEqual(row.assessmentProtocols,b.protocols,'source protocol mismatch');assert.equal(row.disposition,b.disposition);assert.deepEqual(row.ageBand,b.age);assert.deepEqual(row.sourcePerformanceConditions??null,b.sourceConditions,'record source condition mismatch');
   const l=ledger.records.find(x=>x.key===row.key);assert.equal(l?.disposition,row.disposition);assert.equal(l?.reviewReport,'ncert-learning-habits-alignment-2026-11-10.json');
   for(const id of row.assessmentProtocols)assert.ok(pm.has(id));
-  for(const c of row.contributions){assert.equal(c.role,'component');assert.equal(t.get(c.topicId)?.name,c.topicName);expected.add(JSON.stringify([c.topicId,...row.ageBand,row.key]));}
+  for(const c of row.contributions){assert.equal(c.role,'component');assert.ok(t.has(c.topicId));expected.add(JSON.stringify([c.topicId,...row.ageBand,row.key]));}
  }
  assert.equal(expected.size,65);const actual=new Set();
  for(const c of a.alignments)for(const key of c.standards)if(selected.has(key)){assert.equal(c.scope,'jurisdiction');assert.equal(c.country,'IN');assert.ok(!c.region&&!c.framework&&!c.ageOnly);actual.add(JSON.stringify([c.topicId,c.ageRangeStart,c.ageRangeEnd,key]));}

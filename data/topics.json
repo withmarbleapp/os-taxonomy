@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "topicCount": 1845,
+  "topicCount": 1831,
   "topics": [
     {
       "id": "mt__p5n8z5soJ",
@@ -1204,7 +1204,7 @@
       "type": "META",
       "subject": "English",
       "domain": "English Thinking",
-      "name": "Author's word choices",
+      "name": "Authorial Choices & Reader Effect",
       "description": "Recognise how an author's deliberate choices — of words, structure, tone, and perspective — create particular effects on you as a reader",
       "centrality": 0.0233739837398374,
       "evidence": [
@@ -1231,7 +1231,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.5"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_GugVunb2lI",
@@ -1367,7 +1367,7 @@
         "uk-nc-2013:Eng.App2.Y1.Sent.1"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_of2GggtxFl",
@@ -1395,7 +1395,7 @@
         "uk-nc-2013:Eng_Y1_WVGP_01"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_yBJyCfhtem",
@@ -1449,7 +1449,7 @@
         "uk-nc-2013:Eng_Y1_WVGP_04"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_TfOiog-ALs",
@@ -1475,7 +1475,7 @@
         "uk-nc-2013:Eng_Y1_WVGP_06"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_YXVQaufkKO",
@@ -1506,7 +1506,7 @@
         "uk-nc-2013:Eng_Y1_WVGP_02"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_VY3rBq8RyP",
@@ -1535,7 +1535,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B3.1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_6lHBTwQPrS",
@@ -1561,7 +1561,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-B3.2"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_18qkgxr_-T",
@@ -1629,7 +1629,7 @@
         "uk-nc-2013:Eng_Y1_WVGP_03"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_j351evNNnB",
@@ -1658,7 +1658,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B1.5"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_mKAZTqItRG",
@@ -1712,7 +1712,7 @@
         "uk-nc-2013:Eng/KS1/Y2/VGP/1"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_RioBUxHz1X",
@@ -1720,22 +1720,23 @@
       "subject": "English",
       "domain": "Grammar & Punctuation",
       "name": "Determiners and articles",
-      "description": "Use determiners (articles a/an/the and demonstratives this/that/these/those) correctly before nouns",
+      "description": "Use determiners — articles (a/an/the) and demonstratives (this/that/these/those) — correctly before nouns, choosing 'a' before consonant sounds and 'an' before vowel sounds including tricky words where spelling and sound differ (e.g., an hour, a uniform)",
       "centrality": 0.002032520325203252,
       "evidence": [
-        "Use 'a' before consonant sounds and 'an' before vowel sounds correctly: 'a ball', 'an apple'",
-        "Distinguish 'this/these' (near) from 'that/those' (far) when pointing to objects",
-        "Select the correct article (a/an/the) to complete a sentence"
+        "Choose 'a' before consonant sounds and 'an' before vowel sounds, including tricky words where spelling and sound differ (e.g., 'an hour' because /h/ is silent, 'a uniform' because /juː/ starts with a consonant sound)",
+        "Distinguish 'this/these' (near) from 'that/those' (far) when referring to singular and plural nouns",
+        "Select the correct article (a/an/the) to complete sentences and correct a/an errors in given text (e.g., 'a orange' → 'an orange')"
       ],
-      "assessmentPrompt": "When {{name}} writes about something nearby versus something far away, do they use the right word — saying \"this book\" for one in their hand and \"that book\" for one across the room?",
+      "assessmentPrompt": "When {{name}} writes, do they choose the right determiner before a noun — using \"this/that\" for near and far, \"the\" for a specific thing, and \"a\" or \"an\" by the starting sound, even on tricky words like \"an hour\" or \"a uniform\"?",
       "standards": [
         "acara-v9:AC9E2LA07",
         "ccss-ela:L.1.1h",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G2-LO10",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-B3.2"
+        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-B3.2",
+        "uk-nc-2013:Eng.App2.Y3.Word.2"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_cU3LcEVkBQ",
@@ -1769,7 +1770,7 @@
         "uk-nc-2013:Eng/KS1/Y2/VGP/2b"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_u1-UfD0rTH",
@@ -1808,7 +1809,7 @@
         "uk-nc-2013:Eng/KS1/Y2/VGP/2a"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_qzwQAOfurw",
@@ -1832,7 +1833,7 @@
         "uk-nc-2013:Eng/KS1/Y2/VGP/3"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_enj1sMcfOT",
@@ -1863,7 +1864,7 @@
         "uk-nc-2013:Eng/KS1/Y2/VGP/2c"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_sZXPK1FnRB",
@@ -1905,7 +1906,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.4"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_Of-WsrRQ8B",
@@ -1929,8 +1930,8 @@
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G5-LO12",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-B3.2"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 10
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_wtbCz5hBdw",
@@ -1956,7 +1957,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B3.1"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_u7Jxjjatkh",
@@ -1987,7 +1988,7 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Grammar & Punctuation",
-      "name": "Subordinate clauses",
+      "name": "Subordinating & Coordinating Conjunctions",
       "description": "Use subordination (when, if, that, because) and co-ordination (or, and, but) to join clauses and create compound and complex sentences",
       "centrality": 0.04878048780487805,
       "evidence": [
@@ -2026,7 +2027,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_1"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_8bIXVKTdtK",
@@ -2069,26 +2070,6 @@
       ],
       "ageRangeStart": 7,
       "ageRangeEnd": 9
-    },
-    {
-      "id": "mt_2l06snztdP",
-      "type": "LANGUAGE",
-      "subject": "English",
-      "domain": "Grammar & Punctuation",
-      "name": "Choosing A or An",
-      "description": "Use the correct form of the indefinite article — 'a' before words beginning with a consonant sound and 'an' before words beginning with a vowel sound (e.g., a rock, an open box, an hour, a unicorn)",
-      "centrality": 0.002032520325203252,
-      "evidence": [
-        "Choose 'a' or 'an' correctly before nouns beginning with consonant or vowel sounds (e.g., 'a ball', 'an egg', 'an umbrella')",
-        "Apply the rule to tricky words where spelling and sound differ (e.g., 'an hour' because /h/ is silent, 'a uniform' because /juː/ starts with a consonant sound)",
-        "Correct errors in a/an usage in given sentences (e.g., change 'a orange' to 'an orange')"
-      ],
-      "assessmentPrompt": "When {{name}} writes, do they automatically choose \"a\" before a word that starts with a consonant sound and \"an\" before a vowel sound — like \"a cat\" but \"an apple\" or \"an hour\"?",
-      "standards": [
-        "uk-nc-2013:Eng.App2.Y3.Word.2"
-      ],
-      "ageRangeStart": 7,
-      "ageRangeEnd": 8
     },
     {
       "id": "mt_X1L9DoUwjF",
@@ -2139,7 +2120,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_4"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_B8JOz79O6t",
@@ -2169,7 +2150,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_6"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_KIG5FQI5fC",
@@ -2213,7 +2194,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-B3.2"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_G7jhJrOD2P",
@@ -2257,7 +2238,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_3"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_-mw3JeIjhU",
@@ -2287,7 +2268,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_9"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_7D-vlii8F-",
@@ -2312,7 +2293,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_2"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_2NfIKEYdbm",
@@ -2355,8 +2336,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-B3.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B3.2"
       ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_39Yyr1KG7F",
@@ -2403,7 +2384,7 @@
         "uk-nc-2013:Eng.UKS2.Write.VGP.1d"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_0QJoKWABdC",
@@ -2431,7 +2412,7 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_7"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_J5cx6S_eT9",
@@ -2699,7 +2680,7 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Grammar & Punctuation",
-      "name": "Expanded noun phrases (age 9+)",
+      "name": "Prepositional Phrases",
       "description": "Form and use prepositional phrases (preposition + noun phrase) to add detail about time, location, or direction within sentences, recognising how they function as adjective or adverb phrases",
       "centrality": 0.01829268292682927,
       "evidence": [
@@ -2716,7 +2697,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B3.1"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_7oZ2YenzhX",
@@ -2783,7 +2764,7 @@
         "uk-nc-2013:Eng.UKS2.Write.Comp.2d"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_mkDqmejLMw",
@@ -3011,14 +2992,14 @@
       "subject": "English",
       "domain": "Grammar & Punctuation",
       "name": "Commas After Introductory Elements",
-      "description": "Use a comma to separate an introductory element from the rest of the sentence, including introductory words, phrases, and clauses",
+      "description": "Use a comma to separate introductory dependent clauses and conjunctive adverbs from the main clause of a sentence (e.g., 'When the bell rang, we left'; 'However, the ferry was late')",
       "centrality": 0.01117886178861789,
       "evidence": [
-        "Place commas after introductory adverbs such as 'However' or 'Therefore' at the start of sentences",
-        "Use commas after introductory prepositional phrases like 'In the morning' or 'After the game'",
-        "Punctuate introductory dependent clauses correctly such as 'When the bell rang, we left'"
+        "Place commas after introductory conjunctive adverbs such as 'However,' 'Therefore,' or 'Meanwhile,' at the start of sentences",
+        "Punctuate introductory dependent clauses correctly with a comma before the main clause, such as 'When the bell rang, we left' or 'Although it rained, they played'",
+        "Distinguish sentences that begin with an introductory dependent clause or conjunctive adverb from sentences that begin directly with the subject, avoiding unnecessary commas"
       ],
-      "assessmentPrompt": "When {{name}} begins a sentence with a phrase or clause — like \"Despite the rain,\" or \"If you look closely,\" — do they put a comma after that opening part before the main sentence begins?",
+      "assessmentPrompt": "When {{name}} begins a sentence with a dependent clause or a conjunctive adverb — like \"Although it was raining,\" or \"However,\" — do they put a comma before the main clause begins?",
       "standards": [
         "acara-v9:AC9E5LA09",
         "acara-v9:AC9E6LA09",
@@ -3183,7 +3164,7 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Grammar & Punctuation",
-      "name": "Types of Sentences",
+      "name": "Simple, Compound & Complex Sentences",
       "description": "Choose among and construct simple, compound, complex, and compound-complex sentences to signal different relationships among ideas, varying sentence patterns deliberately for meaning, interest, and style",
       "centrality": 0.02032520325203252,
       "evidence": [
@@ -3200,8 +3181,8 @@
         "uk-nc-2013:KS3-ENG-GV-1a",
         "uk-nc-2013:KS3-ENG-GV-1b"
       ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 14
+      "ageRangeStart": 11,
+      "ageRangeEnd": 13
     },
     {
       "id": "mt_ZO2iP89cld",
@@ -3309,7 +3290,7 @@
         "ccss-ela:RL.7.5",
         "uk-nc-2013:KS3-ENG-GV-1b"
       ],
-      "ageRangeStart": 11,
+      "ageRangeStart": 12,
       "ageRangeEnd": 14
     },
     {
@@ -3408,7 +3389,7 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Handwriting & Transcription",
-      "name": "Sitting and holding a pencil",
+      "name": "Pencil grip and lowercase letter formation",
       "description": "Sit correctly at a table holding a pencil comfortably and correctly; form lower-case letters in the correct direction starting and finishing in the right place",
       "centrality": 0.5985772357723578,
       "evidence": [
@@ -3434,7 +3415,7 @@
         "uk-nc-2013:Eng_Y1_WH_02"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_oAK9GXSfqV",
@@ -3456,8 +3437,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-A6.3",
         "uk-nc-2013:Eng_Y1_WH_04"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 8
+      "ageRangeStart": 4,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_H7DquwQi_F",
@@ -3511,7 +3492,7 @@
         "uk-nc-2013:Eng_Y1_WH_05"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_02DH7sGXCi",
@@ -3545,7 +3526,7 @@
         "uk-nc-2013:Eng_LKS2_Write_Trans_Hand_2"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_So_5wBv8fI",
@@ -3570,7 +3551,21 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.2"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 12,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 7,
+          "ageRangeEnd": 9,
+          "scope": "Automaticity on short copied or dictated sentences and common letter strings (e.g. -ing, th), maintaining accurate letter formation, sizing, and spacing without pausing to think about letter shapes"
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 9,
+          "ageRangeEnd": 12,
+          "scope": "Sustained legible fluency at speed during longer timed free-writes, maintaining consistent size and spacing while adapting neatness to the task (quick notes vs. final copy)"
+        }
+      ]
     },
     {
       "id": "mt_G8PH3onbBS",
@@ -3629,7 +3624,7 @@
         "uk-nc-2013:Eng_Y1_RWR_03"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_9-OHslmt1g",
@@ -3660,7 +3655,7 @@
         "uk-nc-2013:Eng_App1_Y1_52"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_frDIaXzWbx",
@@ -3690,7 +3685,7 @@
         "uk-nc-2013:Eng_Y1_WT_05"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_PvU3eoikev",
@@ -3698,14 +3693,14 @@
       "subject": "English",
       "domain": "Phonics & Word Reading",
       "name": "Onsets & Rimes",
-      "description": "Blend and segment onsets and rimes in single-syllable words; isolate and pronounce individual phonemes (initial, medial, final) in CVC words; add or substitute phonemes to make new words",
+      "description": "Blend and segment onsets and rimes in single-syllable words; isolate and pronounce individual phonemes (initial, medial, final) in simple CVC words and make simple initial-sound swaps",
       "centrality": 0.1869918699186992,
       "evidence": [
         "Blend onset and rime to say a word (e.g. /c/ + /at/ → 'cat')",
-        "Identify the first, middle, or last sound in a CVC word",
-        "Change one sound to make a new word (e.g. change /c/ in 'cat' to /b/ → 'bat')"
+        "Identify the first, middle, or last sound in a spoken CVC word",
+        "Swap the initial sound of a simple CVC word to make a new word (e.g. change /c/ in 'cat' to /b/ → 'bat')"
       ],
-      "assessmentPrompt": "If you slowly say the sounds '/d/ /o/ /g/', can {{name}} blend them together and say 'dog'? And if you say 'cat', can they tell you the three separate sounds: /k/ /a/ /t/?",
+      "assessmentPrompt": "If you split a word into its first sound and ending — like '/c/ … /at/' — can {{name}} put it together to say 'cat', and can they hear the first, middle, or last sound in simple words like 'dog' or 'sun'?",
       "standards": [
         "acara-v9:AC9E1LY09",
         "acara-v9:AC9E1LY10",
@@ -3721,7 +3716,7 @@
         "uk-nc-2013:Eng_App1_Y1_04"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_4GiE83rJF_",
@@ -3729,12 +3724,12 @@
       "subject": "English",
       "domain": "Phonics & Word Reading",
       "name": "Rhyming words",
-      "description": "Recognise and produce rhyming words; join in with predictable phrases and rhymes in stories and poems; learn to appreciate and recite poems by heart",
+      "description": "Recognise and produce rhyming words; join in with predictable phrases and rhymes in stories and songs",
       "centrality": 0.1890243902439024,
       "evidence": [
-        "Identify which words rhyme from a set (e.g. cat, bat, dog)",
-        "Generate a word that rhymes with a given target",
-        "Join in with repeated refrains and rhyming patterns during shared reading"
+        "Identify which words rhyme from a spoken set (e.g. cat, bat, dog)",
+        "Generate a real or playful word that rhymes with a given target",
+        "Join in with repeated refrains and predict rhyming words during shared reading"
       ],
       "assessmentPrompt": "When you read a rhyming book to {{name}}, do they join in and predict the rhyming words — and can they come up with their own rhyme for a simple word like 'cat'?",
       "standards": [
@@ -3754,7 +3749,7 @@
         "uk-nc-2013:Eng_Y1_RC_05"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_F978c32kDr",
@@ -3788,7 +3783,7 @@
         "uk-nc-2013:Eng_Y1_RWR_02"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_1KCwbGvm1F",
@@ -3849,7 +3844,7 @@
         "uk-nc-2013:Eng_App1_Y1_33"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_70Ys4i1AB1",
@@ -3927,7 +3922,7 @@
         "uk-nc-2013:Eng_App1_Y1_50"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_a6m7PqTuJN",
@@ -3975,22 +3970,22 @@
         "uk-nc-2013:Eng_Y1_RWR_07"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_ZhvwM6LMBL",
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Phonics & Word Reading",
-      "name": "Reading fluently",
-      "description": "Read aloud books matched to phonic ability accurately and with growing fluency; reread familiar texts to build confidence, speed, and expression",
+      "name": "Reading Decodable Texts Fluently",
+      "description": "Read aloud decodable and emergent-reader books matched to taught phonic knowledge accurately and with growing fluency; reread familiar decodable texts to build confidence, smooth phrasing, and understanding",
       "centrality": 0.1138211382113821,
       "evidence": [
-        "Read a phonically appropriate text with 90%+ accuracy",
-        "Reread familiar texts with improved pace and expression",
-        "Read emergent-reader texts with purpose and understanding"
+        "Read a phonically matched decodable text aloud with 90%+ accuracy",
+        "Reread familiar decodable books with smoother phrasing and less overt sounding out",
+        "Read emergent-reader texts aloud with purpose and basic understanding of what happened"
       ],
-      "assessmentPrompt": "When {{name}} reads a book aloud at their level, can they get through most words without stumbling — sounding less like they're decoding and more like they're telling a story?",
+      "assessmentPrompt": "When {{name}} reads a decodable book matched to the phonics sounds they know, can they read most words accurately and sound smoother and more confident when they reread it?",
       "standards": [
         "acara-v9:AC9E1LY04",
         "acara-v9:AC9E2LY04",
@@ -4023,7 +4018,7 @@
         "uk-nc-2013:Eng_Y1_RWR_09"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_YKkCM63fSC",
@@ -4085,7 +4080,7 @@
         "uk-nc-2013:Eng_Y1_RWR_04"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt__CMXZiPfTV",
@@ -4115,7 +4110,7 @@
         "uk-nc-2013:Eng_Y1_RWR_06"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_C7abt7pRr6",
@@ -4169,15 +4164,15 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Phonics & Word Reading",
-      "name": "Syllables",
-      "description": "Count, blend, and segment syllables in spoken words; divide written words into syllables as an aid to reading and spelling",
+      "name": "Hearing & Counting Syllables",
+      "description": "Hear, count, blend, and segment syllables in spoken words through clapping, tapping, or speaking parts aloud",
       "centrality": 0.1890243902439024,
       "evidence": [
-        "Clap out syllables in spoken words (e.g. 'butterfly' = 3 claps)",
-        "Blend syllables to form words (e.g. 'rain' + 'bow' → 'rainbow')",
-        "Segment a word into its syllable parts orally"
+        "Clap or tap out syllables in spoken words (e.g. 'butterfly' = 3 claps)",
+        "Blend spoken syllables to form words (e.g. 'rain' + 'bow' → 'rainbow')",
+        "Segment a spoken word orally into its syllable parts"
       ],
-      "assessmentPrompt": "Can {{name}} clap out the syllables in words — two claps for 'pen-cil' or three for 'com-pu-ter' — and split a spoken word into its parts?",
+      "assessmentPrompt": "Can {{name}} clap out the syllables in spoken words — two claps for 'pen-cil' or three for 'com-pu-ter' — and put spoken parts like 'rain' and 'bow' together?",
       "standards": [
         "acara-v9:AC9EFLY09",
         "ccss-ela:RF.K.2.b",
@@ -4193,7 +4188,7 @@
         "uk-nc-2013:Eng_App1_Y1_09"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_roAgL1rQRF",
@@ -4293,7 +4288,7 @@
         "uk-nc-2013:Eng_App1_Y2_20"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_xIoQJbQ0yP",
@@ -4314,8 +4309,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-A2.3",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-B2.1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 7
+      "ageRangeStart": 4,
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_-nj-DnW4uU",
@@ -4349,14 +4344,14 @@
       "subject": "English",
       "domain": "Phonics & Word Reading",
       "name": "Reading with Expression and Accuracy",
-      "description": "Read aloud with accuracy, appropriate rate, and expression (prosody), re-reading familiar texts to build fluency and confidence, and using context to self-correct",
+      "description": "Read grade-level texts aloud with accuracy, appropriate pacing, and expression (prosody), using punctuation and meaning to guide phrasing and self-correcting miscues using context",
       "centrality": 0.1097560975609756,
       "evidence": [
-        "Read a grade-level passage aloud with expression and appropriate pacing",
-        "Self-correct miscues during oral reading by re-reading or using context cues",
-        "Re-read a familiar book demonstrating increased fluency and confidence"
+        "Read a grade-level passage aloud with appropriate pacing, phrasing, and expression that matches punctuation and mood",
+        "Monitor comprehension while reading aloud and self-correct miscues using context and rereading",
+        "Adjust voice, pitch, and pauses for dialogue, questions, exclamations, and narrative shifts"
       ],
-      "assessmentPrompt": "When {{name}} reads a story aloud, do they vary their voice to match the mood — pausing at punctuation, slowing for sad parts, speeding up for excitement?",
+      "assessmentPrompt": "When {{name}} reads a grade-level story or passage aloud, do they read smoothly with expression — pausing at punctuation, changing their voice for dialogue or mood, and catching and fixing their own mistakes?",
       "standards": [
         "acara-v9:AC9E1LY04",
         "acara-v9:AC9E2LY04",
@@ -4427,7 +4422,21 @@
         "uk-nc-2013:Eng_LKS2_Read_Word_1"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 6,
+          "ageRangeEnd": 8,
+          "scope": "Read early grade-level passages aloud smoothly, pausing at full stops and commas, adjusting intonation for questions and exclamations, and self-correcting miscues when meaning breaks down."
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 8,
+          "ageRangeEnd": 10,
+          "scope": "Read longer, more complex grade-level fiction and non-fiction aloud with natural pacing, expressive dialogue and mood shifts, and fluid context-based self-correction."
+        }
+      ]
     },
     {
       "id": "mt_7DEMuNxUTh",
@@ -4455,7 +4464,7 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Phonics & Word Reading",
-      "name": "Syllables (age 6+)",
+      "name": "Decoding Multi-Syllable Words",
       "description": "Decode words of two or more syllables by breaking them into syllable chunks, applying knowledge that every syllable must contain a vowel sound, and blending the parts together",
       "centrality": 0.01016260162601626,
       "evidence": [
@@ -4480,7 +4489,7 @@
         "uk-nc-2013:Eng/KS1/Y2/WR/3"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_14OR-MhGJ9",
@@ -4510,14 +4519,14 @@
       "subject": "English",
       "domain": "Phonics & Word Reading",
       "name": "Prefixes and suffixes",
-      "description": "Read words containing common prefixes and suffixes from the Y3-4 programme, applying knowledge of root words, prefixes and suffixes (morphology and etymology) to read aloud and understand new words",
+      "description": "Apply knowledge of root words, prefixes, suffixes, and etymology (including Latin and Greek roots) to read aloud and understand unfamiliar words",
       "centrality": 0.008130081300813009,
       "evidence": [
         "Read words with common prefixes (dis-, mis-, re-, pre-) and suffixes (-ation, -ous, -ly) by identifying the root word first",
-        "Apply morphological knowledge to attempt unfamiliar words (e.g. recognise 'happy' inside 'unhappiness')",
+        "Use morphological and etymological knowledge (including Latin and Greek roots and advanced affixes) to decode and infer the meaning of unfamiliar multisyllabic words",
         "Explain how a prefix or suffix changes the meaning or word class of a root word (e.g. 'care' → 'careless' → 'carelessly')"
       ],
-      "assessmentPrompt": "When {{name}} sees a word like 'disappear' or 'comfortable', can they spot the root word and figure out what the prefix or suffix is adding to its meaning?",
+      "assessmentPrompt": "When {{name}} sees an unfamiliar longer word like 'disappear', 'comfortable', or 'autobiography', can they spot the root word, prefix, or suffix and use those parts to read it and work out its meaning?",
       "standards": [
         "acara-v9:AC9E3LY04",
         "acara-v9:AC9E3LY10",
@@ -4534,7 +4543,21 @@
         "uk-nc-2013:Eng_LKS2_Read_Word_1"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 12,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 7,
+          "ageRangeEnd": 9,
+          "scope": "Read and understand words with common prefixes (dis-, mis-, re-, pre-, sub-) and suffixes (-ation, -ous, -ly, -less, -ness) by identifying familiar root words and noting how affixes change meaning or word class."
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 9,
+          "ageRangeEnd": 12,
+          "scope": "Apply knowledge of Latin and Greek roots, advanced affixes, and etymology to decode, pronounce, and infer the meaning of unfamiliar multisyllabic and academic words."
+        }
+      ]
     },
     {
       "id": "mt_8-POYyg7GJ",
@@ -4586,7 +4609,7 @@
         "uk-nc-2013:Eng_Y1_RC_11"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_OTFABm2xdf",
@@ -4671,35 +4694,33 @@
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-C1.2",
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-C1.4"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 4,
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_XeMZdf2Y9W",
       "type": "CONCEPTUAL",
       "subject": "English",
       "domain": "Reading Comprehension",
-      "name": "Book Features and Author's Reasons",
-      "description": "Identify front cover, back cover, and title page of a book; identify the reasons an author gives to support points in informational text",
+      "name": "Parts of a Book",
+      "description": "Identify the front cover, back cover, spine, and title page of a book, and use them to find the title, author, and illustrator",
       "centrality": 0.09247967479674797,
       "evidence": [
-        "Point to and name parts of a book (front cover, back cover, title page)",
-        "Use the title page to find the title, author, and illustrator",
-        "Identify a reason the author gives for a claim in a simple non-fiction text"
+        "Point to and name key parts of a book (front cover, back cover, spine, title page)",
+        "Use the front cover and title page to locate the title, author, and illustrator",
+        "Explain what each part of a book is for (e.g. the cover protects the book and shows the title; the back cover tells what it is about)"
       ],
-      "assessmentPrompt": "Can {{name}} find the contents page or index in a non-fiction book and use it to locate specific information — and do they understand why the author included those features?",
+      "assessmentPrompt": "When you hand {{name}} a new picture book, can they point to the front cover, back cover, and title page — and show you where to find the title, author, and illustrator?",
       "standards": [
         "acara-v9:AC9E1LA05",
         "acara-v9:AC9EFLA04",
         "ccss-ela:RI.1.5",
-        "ccss-ela:RI.1.8",
         "ccss-ela:RI.2.4",
         "ccss-ela:RI.K.5",
-        "ccss-ela:RI.K.8",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-C1.3"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 8
+      "ageRangeStart": 4,
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_sSQlLOnAow",
@@ -4748,7 +4769,7 @@
         "uk-nc-2013:Eng_Y1_RC_03"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_GLY3R3YSlf",
@@ -4791,7 +4812,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C2.5"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_5n-O41lUgn",
@@ -4854,7 +4875,7 @@
         "uk-nc-2013:Eng_Y1_RC_07"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_gZIo5oiBMt",
@@ -4902,7 +4923,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C2.1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_thsY1ZesaU",
@@ -4956,7 +4977,7 @@
         "uk-nc-2013:Eng_Y1_RC_13"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_mLPEMpYb_R",
@@ -5067,7 +5088,7 @@
         "uk-nc-2013:Eng_Y1_RC_01"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_aFvsj35QzC",
@@ -5105,7 +5126,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D3"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_RNYNrRMqKL",
@@ -5204,7 +5225,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C2.7"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_YrDlg_J4kQ",
@@ -5249,8 +5270,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A2.4",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.3"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_OlhMP7ShFT",
@@ -5368,7 +5389,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C2.3"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_E5KC4AnRLW",
@@ -5458,7 +5479,7 @@
         "uk-nc-2013:Eng_Y1_RC_10"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_zlSoIKPyId",
@@ -5499,8 +5520,8 @@
         "uk-nc-2013:Eng/KS1/Y2/C/1c",
         "uk-nc-2013:Eng/KS1/Y2/C/2c"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_rQ2YJJi4uh",
@@ -5540,8 +5561,8 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_9",
         "uk-nc-2013:Eng_Y1_RC_08"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_HF1t82HCJu",
@@ -5639,8 +5660,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D1.1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_xjl6AEhnjk",
@@ -5684,7 +5705,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.4"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_fL1Xz8ostr",
@@ -5728,8 +5749,8 @@
         "uk-nc-2013:Eng/KS1/Y2/C/1g",
         "uk-nc-2013:Eng_LKS2_Read_Comp_7"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_yIk_4o0MOa",
@@ -5769,8 +5790,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A3.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.2"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_jIcgbCmziD",
@@ -5800,7 +5821,7 @@
         "uk-nc-2013:KS3-ENG-R-2c"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 14
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_QCWWmDMYZR",
@@ -5831,7 +5852,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.3"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_ZhUuT__i2H",
@@ -5875,7 +5896,7 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_2"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_mSpJK-rKW_",
@@ -5902,67 +5923,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C3.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_VEwM7ClYYE",
-      "type": "CONCEPTUAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "Story Sequence and Central Message",
-      "description": "Discuss the sequence of events in narrative texts and how items of information are related in non-fiction, retelling stories including key details and demonstrating understanding of central message or lesson",
-      "centrality": 0.09451219512195122,
-      "evidence": [
-        "Retell a story in correct sequence with beginning, middle, and end",
-        "Identify the central message or lesson of a story",
-        "Explain how two pieces of information in a non-fiction text are connected"
-      ],
-      "assessmentPrompt": "After {{name}} finishes a chapter book, can they explain the beginning, middle, and end in their own words — and describe what the story was really about at its heart?",
-      "standards": [
-        "acara-v9:AC9E1LY05",
-        "ccss-ela:RI.1.3",
-        "ccss-ela:RI.2.10",
-        "ccss-ela:RL.1.2",
-        "ccss-ela:RL.2.10",
-        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G1-LO08",
-        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G2-LO03",
-        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G3-LO04",
-        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G5-LO04",
-        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G5-LO08",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-LANG-COMP-C-10.5",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-LANG-COMP-C-9.5",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R1-COMP-C-2.2",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R2-COMP-C-1.1",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R2-COMP-C-1.2",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R2-COMP-C-2.4",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R2-GOAL-CG-2",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-A3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-C1.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-C2.6",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-C3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-C3.4",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-A3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-C1.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-C2.6",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-C3.4",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G3-A3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G3-C2.6",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G3-C3.4",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-A3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-C3.2",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-C3.4",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-A3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C3.2",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C3.4",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.2",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.4",
-        "uk-nc-2013:Eng/KS1/Y2/C/1b",
-        "uk-nc-2013:Eng/KS1/Y2/C/1c"
-      ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_TffvIu6VgG",
@@ -5989,7 +5951,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.5"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_gR5_n99Ntt",
@@ -6015,7 +5977,7 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_8"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_qdd0t4Sj6A",
@@ -6077,7 +6039,7 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_11"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_sMAcZW6vWM",
@@ -6117,7 +6079,7 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_15"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_JcLwbDGGvJ",
@@ -6145,22 +6107,25 @@
       "subject": "English",
       "domain": "Reading Comprehension",
       "name": "Story Lessons and Morals",
-      "description": "Determine the central message, lesson, or moral of a story, fable, or folktale, explaining what the story teaches the reader and supporting the interpretation with key details from the text",
+      "description": "Determine the central message, lesson, or moral of a story, fable, folktale, or myth across diverse cultures, explaining how it is conveyed through key details in the text",
       "centrality": 0.0315040650406504,
       "evidence": [
-        "State the lesson or moral of a fable in one sentence (e.g. 'The Tortoise and the Hare teaches that slow and steady wins the race')",
-        "Explain what a story's central message is using at least two details from the text as support",
-        "Distinguish the central message from a summary of events — explain what the story means, not just what happens"
+        "Retell a fable, folktale, or myth and state its central message or moral in one sentence, citing key details from the text that convey it",
+        "Distinguish a story's central message or lesson from its topic and from a summary of plot events",
+        "Compare how two traditional stories or myths from different cultures convey a similar lesson through different characters and events"
       ],
-      "assessmentPrompt": "After reading a fable like \"The Tortoise and the Hare\", can {{name}} tell you the lesson the story is teaching — and point to a moment in the story that shows that lesson?",
+      "assessmentPrompt": "After reading a fable, folktale, or myth from any culture, can {{name}} tell you the lesson or value the story is teaching — distinguish it from just what happened — and point to key moments that show that lesson?",
       "standards": [
+        "acara-v9:AC9E3LE01",
+        "acara-v9:AC9E5LE01",
         "ccss-ela:RL.2.2",
+        "ccss-ela:RL.3.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-C1.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C1.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.2"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_aVZJhPbc_1",
@@ -6225,7 +6190,7 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_14"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_yHQacItlhf",
@@ -6250,7 +6215,7 @@
         "uk-nc-2013:Eng_LKS2_Read_Comp_5"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_OltpfaX7l6",
@@ -6292,7 +6257,7 @@
         "uk-nc-2013:KS3-ENG-R-2c"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 14
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_vPmPulZtJG",
@@ -6338,7 +6303,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.2"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_8FwtdJzeDh",
@@ -6346,23 +6311,26 @@
       "subject": "English",
       "domain": "Reading Comprehension",
       "name": "Combining information from texts",
-      "description": "Integrate information from two texts on the same topic in order to write or speak about the subject knowledgeably, combining and comparing what each source contributes",
+      "description": "Integrate and synthesise information from two or more texts on the same topic in order to write or speak knowledgeably, combining shared and unique details in one's own words without plagiarising and crediting sources",
       "centrality": 0.01524390243902439,
       "evidence": [
-        "Read two informational texts on the same topic and identify information that appears in both, information unique to each, and any contradictions between them",
-        "Combine key details from two sources into a coherent summary or short report that draws on both texts",
-        "Explain how reading a second text on the same topic added to, confirmed, or challenged understanding gained from the first text"
+        "Read two or more informational texts on the same topic and identify shared facts, unique details, and any contradictions across sources",
+        "Synthesise key information from multiple sources into a coherent summary, fact sheet, or short report in one's own words without plagiarising",
+        "Present written or spoken information drawn from multiple texts while crediting sources and explaining how additional sources extended or challenged earlier understanding"
       ],
-      "assessmentPrompt": "If {{name}} is researching a topic using two different books or articles, can they combine the information they've gathered from both to talk or write about the subject more fully than either source alone?",
+      "assessmentPrompt": "When {{name}} researches a topic using two or more books or articles, can they combine the information into their own words without copying — crediting their sources to talk or write about the subject more fully than any single source alone?",
       "standards": [
         "acara-v9:AC9E4LY05",
         "acara-v9:AC9E6LY05",
         "acara-v9:AC9HS3S04",
         "acara-v9:AC9HS4S04",
-        "ccss-ela:RI.4.9"
+        "acara-v9:AC9HS6S02",
+        "acara-v9:AC9HS6S07",
+        "ccss-ela:RI.4.9",
+        "ccss-ela:RI.5.9"
       ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_w4wKFP3jud",
@@ -6390,7 +6358,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.3"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_Eehl12cSnN",
@@ -6440,29 +6408,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.4",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-A1.1"
       ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_H0ajATAlus",
-      "type": "CONCEPTUAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "Morals in Fables, Folktales and Myths",
-      "description": "Explain how the central message, lesson, or moral of a story is conveyed through key details across diverse text types including fables, folktales, and myths",
-      "centrality": 0.0233739837398374,
-      "evidence": [
-        "Retell a fable and identify the moral, citing three key details that convey it",
-        "Compare how two myths from different cultures convey a similar central message through different events",
-        "Explain the difference between the topic of a story and its central message or lesson"
-      ],
-      "assessmentPrompt": "After reading a myth or folktale from another culture, can {{name}} explain what lesson or value it was teaching — and say which details in the story showed that?",
-      "standards": [
-        "acara-v9:AC9E3LE01",
-        "acara-v9:AC9E5LE01",
-        "ccss-ela:RL.3.2"
-      ],
-      "ageRangeStart": 8,
+      "ageRangeStart": 9,
       "ageRangeEnd": 11
     },
     {
@@ -6489,8 +6435,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C3.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.5"
       ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_M-S5oQhxYa",
@@ -6558,7 +6504,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.2"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_oVwNnjYPUY",
@@ -6586,7 +6532,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.3"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_tX0R4-4WXy",
@@ -6612,7 +6558,7 @@
         "ccss-ela:RL.4.9"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_ZanQuV90qi",
@@ -6639,20 +6585,21 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Reading Comprehension",
-      "name": "Explaining Events & Ideas",
-      "description": "Explain events, procedures, ideas, or concepts in an informational text, including what happened and why, by citing specific textual evidence about causes, effects, and steps in a process",
+      "name": "Explaining Events, Ideas and Relationships in Texts",
+      "description": "Explain events, procedures, ideas, or concepts — and the relationships or interactions between individuals, events, ideas, or concepts — in historical, scientific, or technical texts, citing specific textual evidence about causes, effects, and interdependent steps",
       "centrality": 0.01422764227642276,
       "evidence": [
-        "Explain a historical event described in an informational text by identifying both what happened and the causes leading to it, using specific details from the text",
-        "Describe the steps in a procedure or process presented in an informational text, explaining why each step is necessary based on information in the text",
-        "Identify cause-and-effect relationships between ideas or events in an informational passage and explain them using evidence from the text"
+        "Explain a historical event or interaction by identifying what happened, the causes leading to it, and how key individuals influenced events or other people, citing specific textual evidence",
+        "Describe the steps in a scientific or technical procedure, explaining why each step is necessary and how sequential steps depend on each other based on the text",
+        "Identify and explain cause-and-effect and other logical relationships between ideas, concepts, or events in an informational passage using evidence from the text"
       ],
-      "assessmentPrompt": "After reading a non-fiction article that explains how something works — like how volcanoes form — can {{name}} write down the main steps or causes in their own words, citing the specific evidence the author used?",
+      "assessmentPrompt": "After reading a history, science, or technical text — like how volcanoes form or how a discovery changed events — can {{name}} explain what happened, why, and how key people, steps, or ideas influenced one another using specific evidence from the text?",
       "standards": [
-        "ccss-ela:RI.4.3"
+        "ccss-ela:RI.4.3",
+        "ccss-ela:RI.5.3"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_V6456X6pJE",
@@ -6725,8 +6672,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-A3.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A3.2"
       ],
-      "ageRangeStart": 9,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_k-V37x3zsF",
@@ -6734,21 +6681,23 @@
       "subject": "English",
       "domain": "Reading Comprehension",
       "name": "How authors support their points",
-      "description": "Explain how an author of an informational text uses reasons and evidence to support particular points, evaluating whether the reasoning is sound and the evidence is relevant and sufficient",
+      "description": "Explain how an author of an informational or persuasive text uses reasons and evidence to support particular points, mapping which specific reasons and evidence support which points and evaluating whether the support is relevant and sufficient",
       "centrality": 0.004065040650406504,
       "evidence": [
-        "Identify the key points an author makes in an informational text and list the specific reasons and evidence provided to support each point",
-        "Evaluate whether the evidence an author uses (facts, statistics, examples, expert opinions) is relevant to the point being made and sufficient to be convincing",
-        "Distinguish between well-supported claims backed by evidence and unsupported opinions or assertions in an informational text"
+        "Identify an author's main points and map which specific reasons and pieces of evidence support each particular point",
+        "Evaluate whether the evidence provided (facts, statistics, examples, expert opinions) is relevant and sufficient to support each point",
+        "Distinguish well-supported claims from points or assertions that lack sufficient evidence or sound reasoning"
       ],
-      "assessmentPrompt": "After reading a persuasive article — like one arguing for or against something — can {{name}} identify the reasons the author gives and say whether each one is convincing and well-supported?",
+      "assessmentPrompt": "After reading a persuasive or informational article, can {{name}} map out which specific reasons and evidence support each of the author's points — and judge which claims are well-supported versus unsupported?",
       "standards": [
         "acara-v9:AC9E4LY03",
         "acara-v9:AC9E4LY05",
         "acara-v9:AC9E5LA02",
+        "acara-v9:AC9E5LY03",
         "acara-v9:AC9E5LY05",
         "acara-v9:AC9E6LY03",
         "ccss-ela:RI.4.8",
+        "ccss-ela:RI.5.8",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-A2",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-A2.4",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-A2.5",
@@ -6757,7 +6706,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-B2.5"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_oX753JF2Ub",
@@ -6873,7 +6822,7 @@
         "uk-nc-2013:Eng.UKS2.Read.Comp.8"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_5FREdVoS8s",
@@ -6899,7 +6848,7 @@
         "acara-v9:AC9HS6S07",
         "ccss-ela:RI.5.6"
       ],
-      "ageRangeStart": 9,
+      "ageRangeStart": 10,
       "ageRangeEnd": 12
     },
     {
@@ -6908,23 +6857,25 @@
       "subject": "English",
       "domain": "Reading Comprehension",
       "name": "Narrator's Point of View",
-      "description": "Compare and contrast the point of view from which different stories are narrated, including distinguishing between first-person and third-person narration and explaining how the narrator's perspective shapes the reader's understanding",
+      "description": "Compare and contrast narrative points of view — distinguishing first-person, third-person limited, and omniscient narration — and explain how a narrator's perspective, knowledge, or bias shapes how events are described and understood",
       "centrality": 0.0508130081300813,
       "evidence": [
-        "Identify whether a story is told in first person (I/we) or third person (he/she/they) and explain how this affects what the reader knows about characters' thoughts and feelings",
-        "Compare two versions of a story or event told from different points of view and explain how each narrator's perspective changes what is emphasised, omitted, or revealed",
-        "Explain why an author might choose first-person narration (immediacy, personal voice) versus third-person narration (broader view, objectivity) for a particular story"
+        "Identify first-person, third-person limited, and omniscient narration and explain how each affects what the reader knows about characters' thoughts and feelings",
+        "Compare how events are described from different narrators' perspectives and explain what each viewpoint emphasises, omits, or reveals",
+        "Analyse how a narrator's limited knowledge, personal bias, or authorial choice of viewpoint shapes the reader's interpretation of events"
       ],
-      "assessmentPrompt": "After reading a story written in first person, can {{name}} explain how the story might feel different if it were told by a different character or by a narrator watching from the outside?",
+      "assessmentPrompt": "After reading a story, can {{name}} explain how the narrator's point of view — whether a single first-person character with limited knowledge or an all-knowing outside narrator — shapes how events are described and what the reader learns?",
       "standards": [
         "acara-v9:AC9E5LE03",
+        "acara-v9:AC9E6LA02",
         "ccss-ela:RL.4.6",
+        "ccss-ela:RL.5.6",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-C1.6",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C1.6",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.6"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_4IxR66uGLc",
@@ -7058,7 +7009,7 @@
         "uk-nc-2013:KS3-ENG-R-2c"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 14
+      "ageRangeEnd": 12
     },
     {
       "id": "mt_JVVKT-_AD9",
@@ -7096,7 +7047,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.2"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_sUVOS2jH3J",
@@ -7104,17 +7055,18 @@
       "subject": "English",
       "domain": "Reading Comprehension",
       "name": "Comparing Books",
-      "description": "Make comparisons within and across books, identifying similarities and differences in themes, characters, settings, and authorial choices across multiple texts",
+      "description": "Make comparisons within and across books — including stories in the same genre — analysing how different authors approach similar themes, topics, characters, settings, and narrative techniques",
       "centrality": 0.04979674796747968,
       "evidence": [
-        "Compare how two authors develop similar themes using different narrative techniques",
-        "Identify similarities and differences between characters across books by the same author",
-        "Analyse how settings function differently in two texts from the same genre"
+        "Compare how two authors in the same genre (e.g. mystery or adventure) develop similar themes or topics using different narrative techniques",
+        "Identify similarities and differences between characters, conflicts, or resolutions across books by the same author or within the same genre",
+        "Analyse how settings and authorial choices shape the effect of two texts and explain a reasoned preference for one approach"
       ],
-      "assessmentPrompt": "After reading a few books by the same author or in the same genre, can {{name}} compare them — discussing what themes, styles, or character types the author tends to use?",
+      "assessmentPrompt": "After reading two books by the same author or in the same genre, can {{name}} compare how each author handled similar themes, characters, or challenges — and explain which approach worked better and why?",
       "standards": [
         "acara-v9:AC9E6LE02",
         "acara-v9:AC9E6LE03",
+        "ccss-ela:RL.5.9",
         "uk-nc-2013:Eng.UKS2.Read.Comp.1f"
       ],
       "ageRangeStart": 10,
@@ -7158,69 +7110,6 @@
         "acara-v9:AC9E6LA03",
         "acara-v9:AC9E6LY03",
         "ccss-ela:RI.5.5"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_LCJNRaRXtW",
-      "type": "CONCEPTUAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "Different viewpoints in texts",
-      "description": "Describe how a narrator's or speaker's point of view influences how events are described, recognising the difference between limited and omniscient narration and how perspective shapes storytelling",
-      "centrality": 0.0508130081300813,
-      "evidence": [
-        "Identify whether a story uses first-person or third-person narration and explain the effect",
-        "Explain how events would be described differently if told from another character's perspective",
-        "Analyse how the narrator's knowledge or bias affects what information the reader receives"
-      ],
-      "assessmentPrompt": "Can {{name}} explain how a story told by an all-knowing narrator feels different from one told by a single character who only knows their own side — and give an example of how that changes what the reader knows?",
-      "standards": [
-        "acara-v9:AC9E5LE03",
-        "acara-v9:AC9E6LA02",
-        "ccss-ela:RL.5.6"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_iv-BJS9W60",
-      "type": "PROCEDURAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "Explaining Relationships in Texts",
-      "description": "Explain the relationships or interactions between two or more individuals, events, ideas, or concepts in historical, scientific, or technical texts based on specific information",
-      "centrality": 0.01422764227642276,
-      "evidence": [
-        "Explain the cause-and-effect relationship between events in a historical text",
-        "Describe how a scientific process involves sequential steps that depend on each other",
-        "Identify how key individuals in a text influenced events or other people"
-      ],
-      "assessmentPrompt": "After reading a history or science text about how two events or discoveries were connected, can {{name}} explain that relationship clearly — describing how one thing led to or influenced the other?",
-      "standards": [
-        "ccss-ela:RI.5.3"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 11
-    },
-    {
-      "id": "mt_jO0gHMk7Ti",
-      "type": "CONCEPTUAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "How Authors Treat Similar Themes",
-      "description": "Compare and contrast stories in the same genre on their approaches to similar themes and topics, identifying how different authors treat common ideas",
-      "centrality": 0.0233739837398374,
-      "evidence": [
-        "Compare how two mystery stories create suspense using different techniques",
-        "Identify common themes in adventure stories and explain how each author develops them differently",
-        "Analyse how two authors from the same genre approach the theme of friendship or courage"
-      ],
-      "assessmentPrompt": "After reading two adventure stories in the same genre, can {{name}} compare how each author handled similar elements — like the hero's challenge or the resolution — and say which approach they preferred and why?",
-      "standards": [
-        "acara-v9:AC9E6LE02",
-        "ccss-ela:RL.5.9"
       ],
       "ageRangeStart": 10,
       "ageRangeEnd": 12
@@ -7271,8 +7160,8 @@
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-C1.5",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-C1.5"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_XnRhhEqJLJ",
@@ -7294,52 +7183,6 @@
       ],
       "ageRangeStart": 10,
       "ageRangeEnd": 11
-    },
-    {
-      "id": "mt_S3XMQOYt_D",
-      "type": "CONCEPTUAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "Supporting ideas with evidence",
-      "description": "Explain how an author uses reasons and evidence to support particular points in a text, identifying which reasons and evidence support which specific points",
-      "centrality": 0.004065040650406504,
-      "evidence": [
-        "Match each of an author's main points with the evidence used to support it",
-        "Evaluate whether the evidence provided adequately supports the author's argument",
-        "Identify points in a text that lack sufficient evidence or reasoning"
-      ],
-      "assessmentPrompt": "After reading a persuasive text, can {{name}} map out which reasons the author uses to support which specific points — showing that they understand the structure of the argument, not just the conclusion?",
-      "standards": [
-        "acara-v9:AC9E5LY03",
-        "acara-v9:AC9E5LY05",
-        "acara-v9:AC9E6LY03",
-        "ccss-ela:RI.5.8"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_kJ4xXKL_nO",
-      "type": "PROCEDURAL",
-      "subject": "English",
-      "domain": "Reading Comprehension",
-      "name": "Synthesising across multiple texts",
-      "description": "Integrate information from several texts on the same topic in order to write or speak about the subject knowledgeably, combining information without plagiarising",
-      "centrality": 0.01524390243902439,
-      "evidence": [
-        "Combine information from three sources into a coherent paragraph using own words",
-        "Create a fact sheet that synthesises key information from multiple texts on one topic",
-        "Present information orally that draws on multiple sources while crediting the sources"
-      ],
-      "assessmentPrompt": "When {{name}} writes a school report using several sources, do they bring together information from all of them into their own words — rather than just quoting or copying from one source at a time?",
-      "standards": [
-        "acara-v9:AC9E6LY05",
-        "acara-v9:AC9HS6S02",
-        "acara-v9:AC9HS6S07",
-        "ccss-ela:RI.5.9"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 12
     },
     {
       "id": "mt_II6iw4BmJI",
@@ -7789,8 +7632,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-B2.1",
         "uk-nc-2013:Eng.SL.2"
       ],
-      "ageRangeStart": 4,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_4A7FYmvVhA",
@@ -7910,8 +7753,8 @@
         "uk-nc-2013:Eng.SL.5",
         "uk-nc-2013:Eng.SL.8"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 4,
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_n6GhzDPllD",
@@ -7945,7 +7788,7 @@
         "uk-nc-2013:Eng.SL.7"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_S0hzjAeLSK",
@@ -7953,14 +7796,14 @@
       "subject": "English",
       "domain": "Speaking & Listening",
       "name": "Expressing & Justifying Opinions",
-      "description": "Articulate and justify answers, arguments, and opinions; participate in discussions, presentations, performances, role play, and debates",
+      "description": "State and justify simple opinions and answers clearly by giving relevant reasons (e.g. 'I think ... because ...') in everyday conversations and discussions",
       "centrality": 0.1361788617886179,
       "evidence": [
-        "State an opinion and give a reason (e.g. 'I think ... because ...')",
-        "Participate in a class presentation or performance with confidence",
-        "Explain thinking when answering a question rather than just giving a one-word answer"
+        "State an opinion and give at least one relevant reason (e.g. 'I think ... because ...')",
+        "Explain thinking when answering a question rather than giving only a one-word answer",
+        "Respond to a simple follow-up question ('Why do you think that?') by adding or clarifying a reason"
       ],
-      "assessmentPrompt": "When {{name}} disagrees with something or has an opinion, can they say why they think that and back it up with a reason rather than just saying \"because I just do\"?",
+      "assessmentPrompt": "When {{name}} has an opinion or disagrees with something, can they say why they think that and back it up with a reason rather than just saying \"because I just do\"?",
       "standards": [
         "acara-v9:AC9E1LA02",
         "acara-v9:AC9E1LY07",
@@ -8205,8 +8048,8 @@
         "uk-nc-2013:Eng.SL.4",
         "uk-nc-2013:Eng.SL.9"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 4,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_wwdRhPyz6s",
@@ -8299,8 +8142,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B1.3",
         "uk-nc-2013:Eng.SL.6"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 4,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_mB7DVai-Uf",
@@ -8311,9 +8154,9 @@
       "description": "Listen and respond appropriately to adults and peers; follow agreed-upon rules for discussion such as listening to others and taking turns speaking",
       "centrality": 0.3567073170731707,
       "evidence": [
-        "Demonstrate attentive listening by making eye contact and responding relevantly",
+        "Demonstrate attentive listening by staying engaged with the speaker and responding relevantly",
         "Follow classroom discussion rules (e.g. raise hand, wait for turn)",
-        "Show understanding of what was said by paraphrasing or responding appropriately"
+        "Show understanding of what was said by giving a relevant spoken response or following up on the speaker's point"
       ],
       "assessmentPrompt": "When {{name}} is in a group conversation at school or at the dinner table, do they listen while others are talking and wait for their turn before speaking?",
       "standards": [
@@ -8401,7 +8244,7 @@
         "uk-nc-2013:Eng.SL.1"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_2_fB4LuVwc",
@@ -8505,8 +8348,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B1.3"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_dALEWRHXnZ",
@@ -8538,34 +8381,26 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B1.4"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_ZBMcX2oRor",
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Speaking & Listening",
-      "name": "Reciting Poetry",
-      "description": "Learn poems by heart and recite with appropriate intonation, adding visual displays to descriptions when appropriate, and producing complete sentences in spoken presentations",
+      "name": "Reciting Poetry Aloud",
+      "description": "Learn short poems by heart and recite them aloud with appropriate intonation, rhythm, pace, and expression to convey meaning and mood",
       "centrality": 0.03556910569105691,
       "evidence": [
-        "Recite a poem from memory with expression and clear enunciation",
-        "Add a drawing or visual display to support an oral description or presentation",
-        "Present information to the class using complete sentences and audible voice"
+        "Recite a short poem from memory with clear enunciation and audible voice",
+        "Vary intonation, pace, and volume to match the rhythm, mood, and meaning of a poem",
+        "Explain how a vocal choice (such as a pause, emphasis, or change in tone) helps bring out a line's meaning"
       ],
-      "assessmentPrompt": "Can {{name}} memorise a short poem and recite it with expression — changing their voice to match the mood of the words?",
+      "assessmentPrompt": "Can {{name}} memorise a short poem and recite it aloud with expression — changing their voice and pace to match the mood of the words?",
       "standards": [
         "acara-v9:AC9E2LY07",
         "acara-v9:AC9E3LY07",
         "acara-v9:AC9E4LY07",
-        "ccss-ela:SL.1.4",
-        "ccss-ela:SL.1.5",
-        "ccss-ela:SL.1.6",
-        "ccss-ela:SL.2.5",
-        "ccss-ela:SL.2.6",
-        "ccss-ela:SL.3.5",
-        "ccss-ela:SL.3.6",
-        "ccss-ela:SL.4.5",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G1-LO05",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G3-LO01",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G4-LO01",
@@ -8576,22 +8411,22 @@
         "uk-nc-2013:Eng/KS1/Y2/C/1h"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_sXRHr7tfS5",
       "type": "META",
       "subject": "English",
       "domain": "Speaking & Listening",
-      "name": "Engaging Listeners and Valuing Viewpoints",
-      "description": "Gain, maintain and monitor the interest of listeners when speaking; consider and evaluate different viewpoints, attending to and building on others' contributions; begin to select appropriate language for different situations",
+      "name": "Valuing Viewpoints in Discussion",
+      "description": "Consider and evaluate different viewpoints in group discussions, listening attentively to peers and building on, agreeing with, or respectfully challenging others' contributions with reasons",
       "centrality": 0.03963414634146342,
       "evidence": [
-        "Use strategies to engage listeners during a presentation (e.g., make eye contact, vary tone and pace, ask the audience a question)",
-        "Listen to a peer's viewpoint and respond by agreeing, disagreeing, or extending their idea with a reason (e.g., 'I agree with Priya because… but I also think…')",
-        "Choose more formal language for a class presentation and more informal language for a group discussion, explaining the difference"
+        "Listen to a peer's viewpoint and respond by agreeing, disagreeing respectfully, or extending their idea with a reason (e.g., 'I agree with Priya because… but I also think…')",
+        "Summarise or acknowledge another speaker's perspective accurately before adding a different point of view",
+        "Ask a follow-up question to understand why a classmate holds a different opinion during a group discussion"
       ],
-      "assessmentPrompt": "When {{name}} is talking in a group, do they notice if people are losing interest and adjust how they're speaking — or pick up on what others have said and add to it thoughtfully?",
+      "assessmentPrompt": "When {{name}} is in a group discussion, do they listen to other people's viewpoints and respond by building on or respectfully questioning what others have said?",
       "standards": [
         "acara-v9:AC9E2LA01",
         "acara-v9:AC9E3LA01",
@@ -8704,8 +8539,8 @@
         "uk-nc-2013:Eng.SL.11",
         "uk-nc-2013:Eng.SL.12"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_r-BgS-lqTe",
@@ -8788,8 +8623,8 @@
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-A1.3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-B1.2"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_ds2TOtP8I1",
@@ -8876,7 +8711,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G4-SS-A2.6"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_gBK8uXQlQW",
@@ -8906,14 +8741,14 @@
       "subject": "English",
       "domain": "Speaking & Listening",
       "name": "Preparing for and Explaining in Discussions",
-      "description": "Come to discussions prepared, draw on preparation and known information, and explain ideas in light of the discussion",
+      "description": "Come to discussions prepared with notes, questions, or key points from reading or study, and draw explicitly on that preparation to explain and support ideas during the conversation",
       "centrality": 0.0274390243902439,
       "evidence": [
-        "Read assigned material and prepare three discussion points or questions before a group conversation",
-        "During discussion, refer explicitly to the text or preparation notes to support a point",
-        "After a group exchange, explain how one's own thinking changed or was confirmed by others' contributions"
+        "Read or review assigned material and prepare two or three discussion points or questions before a group conversation",
+        "During discussion, refer explicitly to the text or preparation notes to explain and support a point",
+        "Explain clearly how a prepared fact, example, or quote connects to the discussion topic"
       ],
-      "assessmentPrompt": "If {{name}} knows they're going to discuss a topic in class, do they think about it beforehand and come ready with ideas or facts to share?",
+      "assessmentPrompt": "If {{name}} knows they're going to discuss a topic in class, do they prepare notes or questions beforehand and refer back to them to explain their ideas during the discussion?",
       "standards": [
         "acara-v9:AC9E6LY02",
         "ccss-ela:SL.3.1.a",
@@ -8926,7 +8761,7 @@
         "ccss-ela:SL.5.1.a"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_LNYTNpJOGT",
@@ -8959,18 +8794,19 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Speaking & Listening",
-      "name": "Identifying Reasons Behind a Speaker's Points",
-      "description": "Identify the reasons and evidence a speaker provides to support particular points, evaluating whether the reasoning is logical and the evidence is relevant",
+      "name": "Evaluating a Speaker's Argument",
+      "description": "Summarise the points a speaker makes, identify the reasons and evidence supporting each claim, and evaluate whether the reasoning is logical and which evidence most effectively and relevantly supports the argument",
       "centrality": 0.03455284552845529,
       "evidence": [
-        "Listen to a speaker's argument or presentation and list the specific reasons and evidence provided to support each main point",
-        "Evaluate whether the reasons a speaker gives are logical and whether the evidence cited is relevant to the claim being made",
+        "Summarise a speaker's main claims and list the specific reasons and evidence provided to support each point",
+        "Evaluate whether a speaker's reasons logically support their claims, identifying irrelevant evidence or weak reasoning, and explain which pieces of evidence are strongest",
         "Ask follow-up questions that probe the strength of a speaker's reasoning, e.g. 'What evidence supports that claim?' or 'Are there other explanations?'"
       ],
-      "assessmentPrompt": "When {{name}} listens to someone making an argument or giving reasons for something, can they tell you whether the reasons given actually support what the person is claiming?",
+      "assessmentPrompt": "When {{name}} listens to someone making a case for something, can they summarise what the speaker claimed, identify the reasons and evidence given, and judge whether those reasons actually support the argument?",
       "standards": [
         "acara-v9:AC9E6LY02",
-        "ccss-ela:SL.4.3"
+        "ccss-ela:SL.4.3",
+        "ccss-ela:SL.5.3"
       ],
       "ageRangeStart": 9,
       "ageRangeEnd": 12
@@ -9029,35 +8865,38 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D3.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D3.2"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_-DuXzMVVXQ",
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Speaking & Listening",
-      "name": "Paraphrasing What You Hear",
-      "description": "Paraphrase portions of a text read aloud or information presented in diverse media and formats, capturing the key ideas accurately in one's own words",
+      "name": "Paraphrasing & Summarising Spoken and Media Presentations",
+      "description": "Paraphrase and summarise portions of a text read aloud or information presented in diverse media and formats—including visually, quantitatively, and orally—capturing key ideas accurately in one's own words",
       "centrality": 0.02845528455284553,
       "evidence": [
-        "Listen to a passage read aloud and restate the main idea and key details in own words without looking at the original text",
-        "Paraphrase information from a short video, podcast, or presentation, identifying the central message and supporting details",
-        "Distinguish between paraphrasing (restating in own words) and copying, demonstrating the ability to capture meaning without repeating exact wording"
+        "Listen to a passage read aloud or watch a short video or audio presentation and paraphrase or summarise the main idea and key details in own words without copying exact wording",
+        "Identify key information from a graph, chart, or infographic and explain it orally as part of a spoken summary",
+        "Distinguish between paraphrasing or summarising in own words and copying verbatim, preserving accurate meaning"
       ],
-      "assessmentPrompt": "If {{name}} listens to a short talk or watches a video clip about a topic, can they explain the main points back to you in their own words?",
+      "assessmentPrompt": "After {{name}} listens to a talk, watches an informational video, or looks at a chart alongside a presentation, can they paraphrase and summarise the main points in their own words?",
       "standards": [
         "acara-v9:AC9E4LY02",
         "acara-v9:AC9E5LY02",
         "acara-v9:AC9E6LY02",
         "ccss-ela:SL.4.2",
+        "ccss-ela:SL.5.2",
+        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G4-LO19",
+        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R1-COMP-C-1.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-B1.3",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-B1.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-B1.3",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B1.2"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_PsQdUQBw0D",
@@ -9124,49 +8963,6 @@
       ],
       "ageRangeStart": 10,
       "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_on7FHCDmi-",
-      "type": "PROCEDURAL",
-      "subject": "English",
-      "domain": "Speaking & Listening",
-      "name": "Evaluating a Speaker's Argument",
-      "description": "Summarise the points a speaker makes and explain how each claim is supported by reasons and evidence, evaluating the logic and relevance of the support",
-      "centrality": 0.03048780487804878,
-      "evidence": [
-        "Identify the main claim in a spoken presentation and the evidence used to support it",
-        "Evaluate whether a speaker's reasons logically support their main argument",
-        "Explain which pieces of evidence most effectively support a speaker's points"
-      ],
-      "assessmentPrompt": "When {{name}} listens to a speaker making a case for something, can they explain back to you both what the speaker claimed and the reasons and evidence they gave to back it up?",
-      "standards": [
-        "acara-v9:AC9E6LY02",
-        "ccss-ela:SL.5.3"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_A4YUbzUFan",
-      "type": "PROCEDURAL",
-      "subject": "English",
-      "domain": "Speaking & Listening",
-      "name": "Summarising Spoken and Media Presentations",
-      "description": "Summarise a written text read aloud or information presented in diverse media and formats including visually, quantitatively, and orally",
-      "centrality": 0.02845528455284553,
-      "evidence": [
-        "Summarise the main points of a video or audio presentation in own words",
-        "Identify key information from a graph, chart, or infographic and explain it orally",
-        "Listen to a passage read aloud and provide an accurate summary of the content"
-      ],
-      "assessmentPrompt": "After listening to a talk or watching an informational video, can {{name}} give you a spoken summary of what the main message was in their own words?",
-      "standards": [
-        "ccss-ela:SL.5.2",
-        "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G4-LO19",
-        "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R1-COMP-C-1.2"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 11
     },
     {
       "id": "mt_4coR4NiDTl",
@@ -9266,7 +9062,7 @@
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-B1.4",
         "uk-nc-2013:KS3-ENG-SE-1d"
       ],
-      "ageRangeStart": 3,
+      "ageRangeStart": 11,
       "ageRangeEnd": 14
     },
     {
@@ -9393,7 +9189,7 @@
         "uk-nc-2013:Eng_Y1_WT_01"
       ],
       "ageRangeStart": 4,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_AhfyJoTQtY",
@@ -9419,14 +9215,14 @@
         "uk-nc-2013:Eng_Y1_WT_10"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_QdMMLRYWhn",
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Spelling & Word Study",
-      "name": "Spelling Verb Endings",
+      "name": "Basic Suffixes (No Root Change)",
       "description": "Spell words with common suffixes (-s/-es for plurals and third person verbs, -ing, -ed, -er, -est) where no change to the root word is needed",
       "centrality": 0.02540650406504065,
       "evidence": [
@@ -9452,7 +9248,7 @@
         "uk-nc-2013:Eng_Y1_WT_08"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_zBUcAPDRPM",
@@ -9480,7 +9276,7 @@
         "uk-nc-2013:Eng_Y1_WT_07"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_Jq0MjURrRC",
@@ -9511,7 +9307,7 @@
         "uk-nc-2013:Eng_Y1_WT_03"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_p_jxNLdus4",
@@ -9645,14 +9441,14 @@
         "uk-nc-2013:Eng_App1_Y2_21"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_HdI1y5KsBl",
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Spelling & Word Study",
-      "name": "Apostrophes for possession (age 7+)",
+      "name": "Plural Possessive Apostrophes",
       "description": "Use the possessive apostrophe accurately with both regular and irregular plural nouns (e.g., the girls' bags, the children's toys), distinguishing singular from plural possession",
       "centrality": 0.01727642276422764,
       "evidence": [
@@ -9672,31 +9468,47 @@
         "uk-nc-2013:Eng_LKS2_Write_VGP_8"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_37QCuGOxFe",
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Spelling & Word Study",
-      "name": "Homophones",
-      "description": "Distinguish and correctly spell common homophones and near-homophones encountered at Y3-4 level (e.g., accept/except, affect/effect, brake/break, grate/great), including using the /eɪ/ sound spelt ei, eigh, or ey",
+      "name": "Homophones & Commonly Confused Words",
+      "description": "Distinguish and correctly spell homophones, near-homophones, and commonly confused words by meaning and word class across Year 3–4 pairs (e.g., accept/except, brake/break, grate/great, here/hear, peace/piece, there/their/they're) and Year 5–6 pairs including noun -ce / verb -se distinctions (e.g., advice/advise, practice/practise, licence/license, affect/effect, complement/compliment, aisle/isle, led/lead)",
       "centrality": 0.01626016260162602,
       "evidence": [
-        "Spell pairs of homophones correctly in context (e.g., 'there/their/they're', 'brake/break', 'grate/great')",
-        "Choose the correct homophone to complete a sentence (e.g., 'The dog wagged its/it's tail')",
-        "Spell words with the /eɪ/ sound as ei, eigh, or ey (e.g., vein, eight, they, neighbour)"
+        "Spell common Year 3–4 homophones and near-homophones accurately in context (e.g., 'there/their/they're', 'to/too/two', 'brake/break', 'grate/great', 'its/it's')",
+        "Apply word-class clues to spell -ce (noun) and -se (verb) pairs accurately (e.g., 'advice/advise', 'practice/practise', 'licence/license')",
+        "Identify and correct homophone and commonly confused word errors in extended writing (e.g., 'affect/effect', 'complement/compliment', 'aisle/isle', 'whose/who's')"
       ],
-      "assessmentPrompt": "When {{name}} writes, do they use the right spelling for words that sound the same but mean different things — like \"brake\" (on a bike) and \"break\" (snap something)?",
+      "assessmentPrompt": "When {{name}} writes, do they choose the right spelling for homophones and commonly confused words — from everyday pairs like \"brake/break\" and \"there/their/they're\" to trickier word-class pairs like \"affect/effect\" and \"practice/practise\"?",
       "standards": [
         "acara-v9:AC9E3LY12",
         "acara-v9:AC9E4LY11",
-        "uk-nc-2013:Eng_App1_Sp_Y34_15",
+        "ccss-ela:L.4.1g",
+        "uk-nc-2013:Eng.UKS2.Write.Trans.Spell.3",
         "uk-nc-2013:Eng_App1_Sp_Y34_17",
+        "uk-nc-2013:Eng_App1_Sp_Y56_11",
         "uk-nc-2013:Eng_LKS2_Write_Trans_Spell_2"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 11,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 7,
+          "ageRangeEnd": 9,
+          "scope": "Common Year 3–4 homophones and near-homophones distinguished by meaning in context (e.g., accept/except, brake/break, grate/great, here/hear, peace/piece, there/their/they're, its/it's)"
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 9,
+          "ageRangeEnd": 11,
+          "scope": "Year 5–6 word-class -ce (noun) / -se (verb) pairs (advice/advise, practice/practise, licence/license, device/devise) and advanced commonly confused words (affect/effect, complement/compliment, aisle/isle, led/lead, principal/principle, stationary/stationery)"
+        }
+      ]
     },
     {
       "id": "mt_T6nrrf2K43",
@@ -9725,7 +9537,7 @@
         "uk-nc-2013:Eng_LKS2_Write_Trans_Spell_1"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_O2dS6gvClw",
@@ -9754,14 +9566,14 @@
       "subject": "English",
       "domain": "Spelling & Word Study",
       "name": "Suffixes (age 7+)",
-      "description": "Spell words using productive suffixes (-ation, -ly, -ous) and less common sound-spelling correspondences (/ɪ/ as y, /ʌ/ as ou, endings sounding like /ʒə/, /tʃə/, /ʒən/, /ʃən/) introduced in the Year 3-4 programme",
+      "description": "Spell words using Year 3–4 productive suffixes and word endings: doubling final consonants in stressed syllables before vowel suffixes, adding -ation, -ly, and -ous, and spelling endings /ʒə/ as -sure, /tʃə/ as -ture, and /ʒən/ as -sion",
       "centrality": 0.02032520325203252,
       "evidence": [
+        "Double the final consonant before a vowel suffix when the last syllable is stressed (e.g., forgetting, beginner) but not when unstressed (e.g., gardening, limited)",
         "Spell words with suffixes -ation (e.g., information, sensation), -ly (e.g., sadly, gently, happily), and -ous (e.g., famous, enormous, various)",
-        "Spell words with less common vowel patterns: /ɪ/ as y (e.g., myth, gym), /ʌ/ as ou (e.g., young, touch, double)",
-        "Spell words with endings /ʒə/ as -sure (e.g., measure, treasure), /tʃə/ as -ture (e.g., creature, furniture), /ʒən/ as -sion (e.g., division, television)"
+        "Spell words with endings /ʒə/ as -sure (e.g., measure, treasure), /tʃə/ as -ture (e.g., creature, furniture), and /ʒən/ as -sion (e.g., division, television)"
       ],
-      "assessmentPrompt": "Can {{name}} spell words with endings like \"-tion,\" \"-ous,\" or \"-ly\" correctly — for example, \"nation,\" \"famous,\" or \"quietly\" — without needing to look them up?",
+      "assessmentPrompt": "Can {{name}} spell words with Year 3–4 suffixes and endings like \"-ation,\" \"-ly,\" \"-ous,\" \"-sure,\" \"-ture,\" and \"-sion\" — such as \"information,\" \"famous,\" \"measure,\" and \"division\" — without needing to look them up?",
       "standards": [
         "acara-v9:AC9E3LY09",
         "acara-v9:AC9E3LY11",
@@ -9770,8 +9582,6 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-B2.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-B2.1",
         "uk-nc-2013:Eng_App1_Sp_Y34_01",
-        "uk-nc-2013:Eng_App1_Sp_Y34_02",
-        "uk-nc-2013:Eng_App1_Sp_Y34_03",
         "uk-nc-2013:Eng_App1_Sp_Y34_05",
         "uk-nc-2013:Eng_App1_Sp_Y34_06",
         "uk-nc-2013:Eng_App1_Sp_Y34_07",
@@ -9781,7 +9591,7 @@
         "uk-nc-2013:Eng_LKS2_Write_Trans_Spell_1"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_6W5zzDIGZH",
@@ -9812,7 +9622,7 @@
         "uk-nc-2013:Eng_LKS2_Write_Trans_Spell_5"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_y8sicbhMci",
@@ -9820,14 +9630,14 @@
       "subject": "English",
       "domain": "Spelling & Word Study",
       "name": "Spellings from Greek, French and Latin",
-      "description": "Spell words with etymological letter patterns from Greek (ch = /k/), French (ch = /ʃ/, -gue, -que), and Latin (sc = /s/) origins",
+      "description": "Spell words with etymological letter patterns from Greek (ch = /k/, medial y = /ɪ/), French (ch = /ʃ/, -gue, -que, ou = /ʌ/), and Latin (sc = /s/) origins",
       "centrality": 0.01727642276422764,
       "evidence": [
-        "Spell words with Greek ch such as 'scheme', 'chorus', 'chemist', 'echo' and explain the /k/ sound pattern",
-        "Spell words with French ch such as 'chef', 'chalet', 'machine' and -gue/-que endings like 'league', 'unique'",
-        "Spell words with Latin sc such as 'science', 'scene', 'discipline' and identify the silent letter pattern"
+        "Spell words with Greek patterns: ch as /k/ (e.g., 'scheme', 'chorus', 'chemist', 'echo') and medial y as /ɪ/ (e.g., 'myth', 'gym', 'pyramid')",
+        "Spell words with French patterns: ch as /ʃ/ (e.g., 'chef', 'chalet', 'machine'), -gue/-que endings (e.g., 'league', 'unique'), and ou as /ʌ/ (e.g., 'young', 'touch', 'double')",
+        "Spell words with Latin sc as /s/ (e.g., 'science', 'scene', 'discipline') and identify the silent letter pattern"
       ],
-      "assessmentPrompt": "Does {{name}} know that some words have letter patterns from other languages — like \"ch\" making a \"k\" sound in \"school\" or \"chorus\" — and can they spell those words correctly?",
+      "assessmentPrompt": "Does {{name}} know that some English words use letter patterns from other languages — like \"ch\" saying /k/ in \"chorus,\" \"y\" saying /ɪ/ in \"myth,\" or \"ou\" saying /ʌ/ in \"young\" — and can they spell those words correctly?",
       "standards": [
         "acara-v9:AC9E4LY10",
         "acara-v9:AC9E5LA08",
@@ -9841,7 +9651,7 @@
         "uk-nc-2013:Eng_App1_Sp_Y34_14"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_U_HQXCnAaG",
@@ -9870,28 +9680,6 @@
       ],
       "ageRangeStart": 9,
       "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_u3OuIXqmAo",
-      "type": "PROCEDURAL",
-      "subject": "English",
-      "domain": "Spelling & Word Study",
-      "name": "Homophones (age 9+)",
-      "description": "Distinguish and correctly spell homophones and commonly confused words at Y5-6 level (e.g., affect/effect, practice/practise, advice/advise, complement/compliment, aisle/isle, led/lead), including confused words such as to/too/two and there/their/they're",
-      "centrality": 0.01626016260162602,
-      "evidence": [
-        "Select the correct spelling from a pair of homophones by analysing meaning in context, e.g. 'The doctor's advice (noun) was to practise (verb) daily'",
-        "Spell commonly confused words accurately by applying word-class clues: advise/advice, practise/practice, licence/license (verb ends in -ise, noun ends in -ice)",
-        "Identify and correct homophone errors in extended writing, including to/too/two, there/their/they're, whose/who's, and its/it's"
-      ],
-      "assessmentPrompt": "When {{name}} writes, do they use the right spelling for commonly mixed-up words — like \"affect\" vs \"effect,\" \"practice\" vs \"practise,\" or \"there,\" \"their,\" and \"they're\"?",
-      "standards": [
-        "ccss-ela:L.4.1g",
-        "uk-nc-2013:Eng.UKS2.Write.Trans.Spell.3",
-        "uk-nc-2013:Eng_App1_Sp_Y56_11"
-      ],
-      "ageRangeStart": 9,
-      "ageRangeEnd": 10
     },
     {
       "id": "mt_XK7NYt61cO",
@@ -10106,7 +9894,7 @@
         "uk-nc-2013:Eng_Y1_RC_06"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_VLu59hpQ4T",
@@ -10135,7 +9923,7 @@
         "ccss-ela:L.K.5d"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_oL9s_bufDp",
@@ -10172,7 +9960,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D1.4"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_NP101Zl-4g",
@@ -10246,8 +10034,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-B2",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-B2.6"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 4,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_aw0PldeT_L",
@@ -10279,7 +10067,7 @@
         "uk-nc-2013:Eng.App2.Y1.Word.3"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_f_dMmvzxwo",
@@ -10342,7 +10130,7 @@
         "uk-nc-2013:Eng.App2.Y2.Word.3"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_86DyHo9zO3",
@@ -10371,7 +10159,7 @@
         "ccss-ela:SL.4.6"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_A8pSrj0E-D",
@@ -10394,7 +10182,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-C3.1"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_p1imGSFgJT",
@@ -10420,7 +10208,7 @@
         "uk-nc-2013:Eng.App2.Y3.Word.3"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_WzOyJFKDIu",
@@ -10455,7 +10243,7 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-R2-GOAL-CG-4"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_SUOhjmRqv9",
@@ -10478,7 +10266,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.1"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_hJW7hVflm3",
@@ -10508,7 +10296,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.1"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt__3hJj0H4HF",
@@ -10536,14 +10324,14 @@
       "subject": "English",
       "domain": "Vocabulary",
       "name": "Antonyms & Synonyms",
-      "description": "Demonstrate understanding of words by relating them to their antonyms (opposites) and synonyms (words with similar meanings), using synonym and antonym relationships to refine vocabulary and improve precision in writing",
+      "description": "Demonstrate understanding of words by relating them to their antonyms (opposites) and synonyms (words with similar meanings), comparing shades of meaning and using synonym and antonym relationships to refine vocabulary and improve precision in writing",
       "centrality": 0.008130081300813009,
       "evidence": [
         "Generate synonyms and antonyms for given words and explain subtle differences between synonyms, e.g. happy/joyful/ecstatic differ in intensity",
-        "Use a thesaurus to find synonyms and select the most precise word for a given context, e.g. choosing 'sprinted' rather than 'ran' to convey speed",
+        "Choose the most precise synonym or antonym for a given sentence context and explain why weaker alternatives fit less well, e.g. choosing 'sprinted' rather than 'ran' to convey speed and urgency",
         "Replace overused words in writing with more precise synonyms and explain how the substitution changes the tone or emphasis"
       ],
-      "assessmentPrompt": "When {{name}} is writing, can they swap out a basic word for a more precise one — for example, replacing \"happy\" with \"elated\" or \"said\" with \"whispered\" — to make their meaning clearer?",
+      "assessmentPrompt": "Can {{name}} think of synonyms (words with similar meanings) and antonyms (opposites) for a word — and choose a more precise synonym like \"elated\" instead of \"happy\" to fit a sentence?",
       "standards": [
         "acara-v9:AC9E4LA11",
         "acara-v9:AC9E4LY06",
@@ -10553,7 +10341,7 @@
         "uk-nc-2013:Eng.App2.Y6.Word.2"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_x_Lg4RASVU",
@@ -10782,8 +10570,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-A1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A1.1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_OyOYHlZ2_T",
@@ -10816,8 +10604,8 @@
         "uk-nc-2013:Eng_Y1_WC_04",
         "uk-nc-2013:Eng_Y1_WC_05"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeStart": 6,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_PJyCGJz5Hv",
@@ -10844,7 +10632,7 @@
         "uk-nc-2013:Eng_Y1_WC_02"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_4A4RpX-Go9",
@@ -10930,7 +10718,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-B2.5"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_nYU6x2E2T8",
@@ -11022,7 +10810,7 @@
         "uk-nc-2013:Eng_Y1_WC_06"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_nDAcXoPa0c",
@@ -11077,7 +10865,7 @@
         "uk-nc-2013:Eng_Y1_WC_03"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_91f1XFvGZq",
@@ -11123,7 +10911,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.3"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_o8ciHks8t2",
@@ -11131,14 +10919,14 @@
       "subject": "English",
       "domain": "Writing Composition",
       "name": "Writing Process Vocabulary",
-      "description": "Know and use the vocabulary of the writing process — compose, plan, draft, revise, edit, proofread, genre, audience, purpose, narrative, recount, instruction, paragraph, sequence, and detail — and understand that these words describe distinct steps and decisions that all writers make, not just tasks to tick off",
+      "description": "Know and use foundational vocabulary of the writing process — compose, plan, draft, revise, edit, narrative, recount, instruction, sequence, and detail — and understand that these words describe distinct steps and decisions that all writers make, not just tasks to tick off",
       "centrality": 0.133130081300813,
       "evidence": [
-        "Use 'compose', 'revise', and 'edit' correctly when describing the stages of writing",
-        "Explain who the 'audience' is for a piece of writing and how that changes what they write",
-        "Describe the purpose of a piece of writing (to persuade, inform, entertain, or instruct) and match their language to it"
+        "Use 'plan', 'draft', 'revise', and 'edit' accurately when describing what they are doing at different stages of a piece of writing",
+        "Distinguish between revising ideas or adding 'detail' and editing surface errors like spelling or punctuation",
+        "Name basic text types they write ('narrative', 'recount', 'instruction') and use 'sequence' to talk about ordering events or steps"
       ],
-      "assessmentPrompt": "If you asked {{name}} to explain what they're doing when they write a story at school, could they walk you through each step using words like 'plan', 'draft', and 'revise' — showing they understand it's a process, not just one sitting?",
+      "assessmentPrompt": "If you asked {{name}} to explain what they're doing when they write a story at school, could they walk you through each step using words like 'plan', 'draft', 'revise', and 'edit' — showing they understand it's a process, not just one sitting?",
       "standards": [
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-D1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-D3.1",
@@ -11160,7 +10948,7 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G6-A1.5"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt__MDiDU9Vck",
@@ -11193,7 +10981,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D1.1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_hp2qJ-QRBn",
@@ -11238,8 +11026,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D2.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_lIs10UMkPG",
@@ -11268,7 +11056,7 @@
         "uk-nc-2013:Eng/KS1/Y2/WC/1d"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_9P9o6d0Qm3",
@@ -11354,7 +11142,7 @@
         "uk-nc-2013:Eng_LKS2_Write_Comp_2"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_I65kFjWwnF",
@@ -11440,7 +11228,7 @@
         "uk-nc-2013:Eng/KS1/Y2/WC/3c"
       ],
       "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_WKxX-b86Vr",
@@ -11484,8 +11272,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D2.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_YNe6siFTFq",
@@ -11516,8 +11304,8 @@
         "uk-nc-2013:Eng/KS1/Y2/C/1h",
         "uk-nc-2013:Eng/KS1/Y2/WC/1c"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_NTAc_EMeHZ",
@@ -11585,7 +11373,7 @@
         "uk-nc-2013:Eng_LKS2_Write_Comp_5"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_AvJMWQbDsr",
@@ -11631,8 +11419,8 @@
         "uk-nc-2013:Eng_LKS2_Write_Comp_4",
         "uk-nc-2013:Eng_LKS2_Write_Comp_6"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_FGCFUCqJBB",
@@ -11659,15 +11447,16 @@
       "type": "PROCEDURAL",
       "subject": "English",
       "domain": "Writing Composition",
-      "name": "Revising and editing (age 7+)",
-      "description": "Evaluate and edit writing by assessing effectiveness, proposing changes to grammar and vocabulary for consistency, and proof-reading for spelling, grammar and punctuation errors at Y3-4 level",
+      "name": "Independent Revising and Editing",
+      "description": "Read back and evaluate own writing critically and independently without teacher prompts; propose and make substantive revisions to clarity, sentence structure, grammar, and vocabulary for consistency and reader effect, and proof-read independently for spelling, grammar, and punctuation errors",
       "centrality": 0.05487804878048781,
       "evidence": [
-        "Read own or a peer's writing aloud and suggest specific improvements to vocabulary or sentence structure",
-        "Propose changes to grammar and word choice to improve clarity and consistency across a piece of writing",
-        "Proof-read writing at Y3-4 level for spelling, punctuation, and grammatical errors and correct them independently"
+        "Reread own writing independently and identify where meaning is unclear, where a reader might be confused, or where vocabulary and sentence structure could be stronger",
+        "Make substantive revisions beyond spelling and punctuation — improving clarity, tense consistency, word choice, or sentence structure — and explain in their own words why the change helps the reader",
+        "Evaluate a peer's or own draft and suggest specific improvements to effectiveness, grammar, and vocabulary",
+        "Proof-read own writing independently for spelling, punctuation, and grammatical errors and correct them accurately"
       ],
-      "assessmentPrompt": "When {{name}} revisits a draft piece of writing, can they improve it — changing word choices to be more precise, fixing inconsistent tenses, and correcting spelling and punctuation errors?",
+      "assessmentPrompt": "When {{name}} reads back a draft they've written — a story, report, or letter — can they independently spot what isn't working and improve it without adult prompts, making word choices more precise, clarifying confusing sentences, and fixing tense, spelling, and punctuation errors?",
       "standards": [
         "acara-v9:AC9E3LE05",
         "acara-v9:AC9E3LY06",
@@ -11706,8 +11495,8 @@
         "uk-nc-2013:Eng_LKS2_Write_Comp_8",
         "uk-nc-2013:Eng_LKS2_Write_Comp_9"
       ],
-      "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_v5DyOEpbbr",
@@ -11715,81 +11504,99 @@
       "subject": "English",
       "domain": "Writing Composition",
       "name": "Choosing Form and Tone for Your Audience",
-      "description": "Identify the audience for and purpose of writing before beginning, selecting the appropriate form, tone, and register to match the intended reader and communicative goal",
+      "description": "Identify the task, audience, and purpose of writing before beginning, selecting the appropriate form, tone, and register; produce clear, coherent writing with logical organisation and consistent style and structure throughout for the intended reader",
       "centrality": 0.05386178861788618,
       "evidence": [
-        "Determine the audience (e.g., peers, teacher, younger children, a public audience) and purpose (to persuade, inform, entertain, or explain) before drafting and explain how these choices affect language and structure",
-        "Select an appropriate form for the writing task (letter, report, story, instructions, review) based on audience and purpose",
-        "Adjust vocabulary, sentence length, and level of formality to suit the identified audience, e.g. using simpler language for younger readers and more formal language for an official letter"
+        "Determine the task, audience (e.g. peers, teacher, younger children, public audience), and purpose (to persuade, inform, entertain, or explain) before drafting and explain how these choices shape language and structure",
+        "Select an appropriate form (letter, report, story, instructions, review) and organise ideas logically from introduction through development to conclusion so each section serves a clear purpose",
+        "Adjust vocabulary, sentence length, and level of formality to suit the intended reader, e.g. simpler language for younger readers and more formal register for an official letter",
+        "Review a draft to check that organisation, style, and tone stay consistent and appropriate for the intended reader throughout"
       ],
-      "assessmentPrompt": "Before {{name}} starts a piece of writing, do they think about who will read it and why — adjusting their tone, vocabulary, and format accordingly, like writing more formally for a teacher than for a friend?",
+      "assessmentPrompt": "When {{name}} writes for school, do they think about who will read it and why — choosing an appropriate form, organising ideas coherently from start to finish, and maintaining a consistent tone, vocabulary, and level of formality throughout?",
       "standards": [
         "acara-v9:AC9E3LY01",
         "acara-v9:AC9S3I06",
         "acara-v9:AC9S4I06",
         "acara-v9:AC9S5I06",
         "acara-v9:AC9S6I06",
+        "ccss-ela:W.4.4",
+        "ccss-ela:W.5.4",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G4-LO14",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G5-LO14",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EN-G5-LO15",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D3.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D1",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D1.1",
+        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D1.2",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D3",
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D3.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-D1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-D2.3",
+        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-D2.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D2.3",
+        "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D2.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.3",
+        "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.5",
         "uk-nc-2013:Eng.UKS2.Write.Comp.1a"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_AHXePdicRf",
@@ -11839,26 +11646,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D3.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D3.2"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_HWYAspz-LK",
-      "type": "META",
-      "subject": "English",
-      "domain": "Writing Composition",
-      "name": "Revising and editing (age 8+)",
-      "description": "Read back your own writing critically and independently — notice where meaning is unclear, where a word could be stronger, or where the reader might be confused; make revisions without needing teacher prompts, using your own judgment about what is and isn't working",
-      "centrality": 0.04674796747967479,
-      "evidence": [
-        "Reread a paragraph silently and independently identify at least one place where meaning could be clearer or a word choice improved",
-        "Make a revision that goes beyond spelling/punctuation — changing a sentence for clarity or effect",
-        "Explain in their own words why they changed something ('I thought the reader wouldn't understand what I meant')"
-      ],
-      "assessmentPrompt": "Can {{name}} read back something they've written — a story, a report, a letter — and spot a part that isn't quite right or could be better, all by themselves without you or a teacher pointing it out?",
-      "standards": [],
       "ageRangeStart": 8,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_FW9_8F52bw",
@@ -11923,7 +11712,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-B2.6"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_LMX-nZETLM",
@@ -11968,8 +11757,8 @@
         "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D1.4",
         "uk-nc-2013:Eng.UKS2.Write.Comp.2a"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_82KKv0Fca3",
@@ -11988,58 +11777,6 @@
       "standards": [],
       "ageRangeStart": 8,
       "ageRangeEnd": 11
-    },
-    {
-      "id": "mt_cB7hV8sw7X",
-      "type": "META",
-      "subject": "English",
-      "domain": "Writing Composition",
-      "name": "Writing for an audience",
-      "description": "Produce clear and coherent writing in which the development and organisation are appropriate to the task, purpose, and audience, maintaining a consistent style and structure throughout",
-      "centrality": 0.03658536585365853,
-      "evidence": [
-        "Identify the task, purpose, and audience before writing and make deliberate choices about structure, tone, and vocabulary to suit them",
-        "Organise ideas logically so that the writing flows from introduction through development to conclusion, with each section serving a clear purpose",
-        "Review a draft to check that the organisation, style, and level of formality are consistent and appropriate for the intended reader"
-      ],
-      "assessmentPrompt": "When {{name}} writes for school, does the piece feel well-organised and appropriate for its purpose — whether it's a formal essay, a creative story, or a persuasive argument — with a consistent tone throughout?",
-      "standards": [
-        "acara-v9:AC9E3LY01",
-        "ccss-ela:W.4.4",
-        "ccss-ela:W.5.4",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G1-IMMERSION-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G2-IMMERSION-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G3-IMMERSION-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-CORE-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-EXTENDED-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G4-IMMERSION-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-CORE-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-EXTENDED-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G5-IMMERSION-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-CORE-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-EXTENDED-D1.2",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D1",
-        "the-ontario-curriculum-french-as-a-second-langua:ON-FSL-2013-G6-IMMERSION-D1.2",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-D2.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-D2.5",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D2.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D2.5",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.5"
-      ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
     },
     {
       "id": "mt_ZxdfRbwkKM",
@@ -12120,7 +11857,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-D1.3",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D1.3"
       ],
-      "ageRangeStart": 9,
+      "ageRangeStart": 10,
       "ageRangeEnd": 12
     },
     {
@@ -15261,7 +14998,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_S4G6GLKr1-",
@@ -15296,7 +15033,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_klyw-tdlhP",
@@ -15368,8 +15105,8 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G6-B1.2",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-B1.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_v5yDTWEiyQ",
@@ -15514,8 +15251,8 @@
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-D2",
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-D2.4"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_LE7nFEwS12",
@@ -15565,8 +15302,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-A1.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A1.1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_32B7xjUPwF",
@@ -15585,7 +15322,7 @@
         "ncert-fs-2025:IN-NCERT-FS-2025-ART-SYL-FS-CG12-LO04",
         "ncert-fs-2025:IN-NCERT-FS-2025-ART-SYL-FS-CG7-LO03"
       ],
-      "ageRangeStart": 3,
+      "ageRangeStart": 6,
       "ageRangeEnd": 8
     },
     {
@@ -15641,7 +15378,7 @@
       "standards": [
         "ncert-fs-2025:IN-NCERT-FS-2025-ART-SYL-FS-CG7-LO01"
       ],
-      "ageRangeStart": 3,
+      "ageRangeStart": 7,
       "ageRangeEnd": 9
     },
     {
@@ -15677,7 +15414,7 @@
       "standards": [
         "ncert-fs-2025:IN-NCERT-FS-2025-ART-SYL-FS-CG12-LO04"
       ],
-      "ageRangeStart": 3,
+      "ageRangeStart": 7,
       "ageRangeEnd": 9
     },
     {
@@ -15697,7 +15434,7 @@
       "standards": [
         "ncert-fs-2025:IN-NCERT-FS-2025-COG-B3-G1-G2-C7.2-LO03"
       ],
-      "ageRangeStart": 6,
+      "ageRangeStart": 7,
       "ageRangeEnd": 9
     },
     {
@@ -15759,19 +15496,19 @@
       "subject": "Life Skills",
       "domain": "Entrepreneurship",
       "name": "Buyers & Sellers",
-      "description": "When someone makes or has something, they can sell it; when someone wants something, they can buy it; introduction to the concept of exchange and transactions",
+      "description": "Understanding the two-sided roles of buyer and seller in a voluntary exchange: a seller offers a good or service, a buyer gives money for it, both expect to gain from a fair exchange, and the same person can act as a buyer at one time and a seller at another",
       "centrality": 0.02439024390243903,
       "evidence": [
-        "Explain what a buyer does and what a seller does",
-        "Act out a simple buying and selling transaction with a partner",
-        "Describe a time they or a family member bought something from a person (market stall, car boot sale, bake sale)"
+        "Explain what a buyer does, what a seller does, and what each person gets in a fair exchange",
+        "Explain why both a buyer and a seller expect to gain from a voluntary exchange, and that the same person can be a buyer at one time and a seller at another",
+        "Describe a real or familiar situation where one person sells something directly to another (e.g. a school fair stall, market stall, or bake sale)"
       ],
-      "assessmentPrompt": "If {{name}} set up a stall at a school fair, could they explain who the buyers and sellers are and what each person does?",
+      "assessmentPrompt": "If {{name}} set up a stall at a school fair, could they explain who the buyers and sellers are, what each person gets, and why both are happy with the exchange?",
       "standards": [
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-1.4"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_RgQxPddV8v",
@@ -15801,7 +15538,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-B3.6"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_CrGnpVjnk8",
@@ -15826,7 +15563,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A1.1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_vpMDMbx4pc",
@@ -15941,7 +15678,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G4-F1.3"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_M2Gou3O6qT",
@@ -16101,7 +15838,7 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G5-E2"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_yDQmYTrrzP",
@@ -16158,7 +15895,27 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C1.1"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 10,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 3,
+          "ageRangeEnd": 5,
+          "scope": "Getting-ready-to-cook routines with reminders: washing and drying hands with soap, tying back long hair, wiping down surfaces, and washing fruit and vegetables before eating or handling"
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 6,
+          "ageRangeEnd": 8,
+          "scope": "Independent hygiene habits and preventing cross-contamination: using clean utensils and equipment, keeping separate boards for raw and ready-to-eat foods, and explaining why germs spread from hands and surfaces to food"
+        },
+        {
+          "id": "band_3",
+          "ageRangeStart": 8,
+          "ageRangeEnd": 10,
+          "scope": "Food-safety reasoning around storage, temperature, and allergens: explaining why perishable foods must be kept cold in the fridge, checking best-before/use-by dates, and checking ingredient labels and allergies before sharing food with others"
+        }
+      ]
     },
     {
       "id": "mt_F62VTeHB4-",
@@ -16196,8 +15953,8 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C2",
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C2.5"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 8
+      "ageRangeStart": 4,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_V6SzjffDoE",
@@ -16268,7 +16025,7 @@
       "subject": "Life Skills",
       "domain": "Money & Finance",
       "name": "Buying Things",
-      "description": "How buying and selling works: prices, paying for items, receiving change; the basic transaction process in shops and markets",
+      "description": "How consumer transactions work in shops and markets: reading prices, checking whether you have enough money, paying with coins or notes, and receiving change",
       "centrality": 0.05284552845528456,
       "evidence": [
         "Explain what happens when you buy something in a shop (choose, pay, get change)",
@@ -16307,8 +16064,8 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G2-F1.1",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G3-F1.1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 9
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_asRwlPZXC3",
@@ -16339,8 +16096,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G4-SS-B3.2",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G4-SS-B3.6"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 10
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_FNSeo9_T2Z",
@@ -16390,7 +16147,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-B3.6"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_zrCyqhngYm",
@@ -16413,7 +16170,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.3"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_SsS7GptD_o",
@@ -16432,29 +16189,6 @@
       "standards": [],
       "ageRangeStart": 5,
       "ageRangeEnd": 7
-    },
-    {
-      "id": "mt_aWOK1npO5s",
-      "type": "PROCEDURAL",
-      "subject": "Life Skills",
-      "domain": "Money & Finance",
-      "name": "Making Change",
-      "description": "Calculating totals and change from a purchase in the local currency, working with its main and smaller units together (for example pounds and pence, or dollars and cents); solving practical money problems involving addition and subtraction",
-      "centrality": 0.02032520325203252,
-      "evidence": [
-        "Calculate the change from a note when buying items, e.g. from £5 for a £2.75 comic, or from $20 for a $4 drink and a $7 sandwich",
-        "Add two or three prices together to find a total cost and say whether a given note is enough",
-        "Check whether they have been given the correct change in a role-play scenario (in Australia, cash totals are rounded to the nearest 5 cents)"
-      ],
-      "assessmentPrompt": "If {{name}} buys a comic for 2.75 (pounds or dollars) and pays with a 5 note, could they work out they should get 2.25 back?",
-      "standards": [
-        "acara-v9:AC9M1N05",
-        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G3-F1.1",
-        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G4-F1.2",
-        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G5-F1.2"
-      ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 11
     },
     {
       "id": "mt_My0OL6fhGL",
@@ -16479,7 +16213,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.4"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_uSUqTjOl8m",
@@ -16502,7 +16236,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.5"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_Qzbh-_v0Gq",
@@ -16526,7 +16260,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.3"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_uP9faJlnRq",
@@ -16550,7 +16284,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.4"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_HPf-dVtA3p",
@@ -16589,7 +16323,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G5-F1.1"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_W5euSyU2sO",
@@ -16612,7 +16346,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.2"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_bAy4dmP1-A",
@@ -16637,7 +16371,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.5"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_r1hw-KenpK",
@@ -16663,7 +16397,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.3"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_0Rx1ISxXFE",
@@ -16691,7 +16425,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G6-SS-B3.9"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_udgPy5oAvR",
@@ -24904,18 +24638,23 @@
       "subject": "Mathematics",
       "domain": "Measurement",
       "name": "Adding money and giving change",
-      "description": "Find different combinations of coins that equal the same amount of money",
+      "description": "Find different combinations of coins that equal the same amount of money, add prices together to find total costs in main and smaller currency units, and calculate and check change from a purchase using practical addition and subtraction",
       "centrality": 0.03353658536585366,
       "evidence": [
-        "Show that 50p can be made with 2×20p + 1×10p, or 5×10p, or 1×50p",
-        "Systematically find multiple coin combinations for a given total",
-        "Explain why different coin sets give the same total"
+        "Systematically find multiple valid combinations of real coins that make the same total (e.g. 50p as 2x20p + 1x10p, 5x10p, or 1x50p) and explain why different coin sets have the same value",
+        "Add two or three prices together in main and smaller currency units (e.g. pounds and pence, or dollars and cents) to find a total cost and say whether a given coin or note is enough",
+        "Calculate the change from a coin or note when buying items (e.g. from £5 for a £2.75 comic, or from $20 for a $4 drink and a $7 sandwich)",
+        "Check whether the correct change has been given in a practical or role-play purchase by counting up or subtracting"
       ],
-      "assessmentPrompt": "If {{name}} needs to make exactly 30p, can they find two or three different ways to do it using different combinations of coins?",
+      "assessmentPrompt": "If {{name}} needs to make 50p in two different ways with coins, or buys a 2.75 comic with a 5 note, can they combine coins accurately, work out the 2.25 change, and check it?",
       "standards": [
+        "acara-v9:AC9M1N05",
         "acara-v9:AC9M3M06",
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-MATH-G2-LO01",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G2-F1.1",
+        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G3-F1.1",
+        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G4-F1.2",
+        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G5-F1.2",
         "uk-nc-2013:Maths/Y2/M/4"
       ],
       "ageRangeStart": 6,
@@ -29289,8 +29028,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.6",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_ggcamLzXAy",
@@ -29322,20 +29061,22 @@
       "subject": "Personal & Social Development",
       "domain": "Emotional Literacy",
       "name": "Naming Basic Emotions",
-      "description": "Name and recognise basic emotions — happy, sad, angry, scared, excited, and surprised — in themselves and in others by looking at facial expressions and body language",
+      "description": "Name and recognise basic emotions — happy, sad, angry, scared, excited, and surprised — in themselves and in others using facial expressions, body language, and what happened, and pause to label what they are feeling as a first step to understanding and managing it",
       "centrality": 0.1371951219512195,
       "evidence": [
         "Label at least five basic emotions from pictures or real situations",
-        "Match facial expressions to emotion words in a sorting activity",
-        "Say 'I feel ___' using a correct emotion word when asked about their own day"
+        "Match facial expressions and story clues to emotion words in a sorting activity",
+        "Pause to notice and name what they are feeling — saying 'I feel ___' using a fitting emotion word — as a first step to understanding or managing a feeling"
       ],
-      "assessmentPrompt": "If {{name}} sees a friend crying at a birthday party, can they tell you what that friend might be feeling and name the emotion?",
+      "assessmentPrompt": "If {{name}} sees a friend crying at a birthday party or feels upset, excited, or angry themselves, can they pause to notice and name the basic emotion?",
       "standards": [
         "acara-v9:AC9HPFP03",
         "ib-pyp-pspe:PSPE-ID-LO-P1-5",
         "ib-pyp-pspe:PSPE-ID-LO-P1-6",
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-SE-COMP-C-4.2",
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-SE-GOAL-CG-4",
+        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G2-D2",
+        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G2-D2.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-B1.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G1-B1.4",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-B1.2",
@@ -29357,7 +29098,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_9Y5-GjF2B0",
@@ -29383,7 +29124,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A1.4"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_Ytd8XC3eQr",
@@ -29511,8 +29252,8 @@
       "standards": [
         "ib-pyp-pspe:PSPE-ID-CU-P3-5"
       ],
-      "ageRangeStart": 9,
-      "ageRangeEnd": 11
+      "ageRangeStart": 10,
+      "ageRangeEnd": 12
     },
     {
       "id": "mt_KA5j5OeGvw",
@@ -29634,8 +29375,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A3.4",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A3.5"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_wzUzVEBqJb",
@@ -29677,8 +29418,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.2",
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G1-B1.1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 4,
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_OJVkWvIaM_",
@@ -29744,8 +29485,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-A3.6",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G2-SS-B3.8"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_wRlf0g2MbB",
@@ -29815,8 +29556,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G4-SS-B3",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G4-SS-B3.5"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_9NQEiYLQA3",
@@ -29846,8 +29587,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C1.6",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-D2.4"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_S7UTAhptLi",
@@ -29871,7 +29612,7 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-4.6"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_mDp-1vlL3R",
@@ -29901,8 +29642,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.2"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 11
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_a6AYrbb7x4",
@@ -29920,7 +29661,7 @@
       "assessmentPrompt": "If {{name}} hears a classmate say something that groups all people of a certain background together, can they explain why that's a stereotype and how it differs from a fact about an individual person?",
       "standards": [],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_Mk_Bup-vsr",
@@ -29941,31 +29682,6 @@
       ],
       "ageRangeStart": 8,
       "ageRangeEnd": 9
-    },
-    {
-      "id": "mt_urxvHF8Vds",
-      "type": "CONCEPTUAL",
-      "subject": "Personal & Social Development",
-      "domain": "Empathy & Social Awareness",
-      "name": "How stereotypes shape choices",
-      "description": "Describe how stereotypes can influence people's choices and actions, such as the toys, activities, sports, careers or clothes people choose or avoid",
-      "centrality": 0.009146341463414634,
-      "evidence": [
-        "Give examples of how a stereotype might stop someone choosing an activity (e.g. 'only boys play football', 'only girls do dance')",
-        "Describe how repeated portrayals in ads, TV, books or games (e.g. toy ads aimed at boys or girls, or who is shown as a nurse or engineer) can shape what people choose or expect to do",
-        "Suggest how to make a choice based on interests and strengths rather than stereotypes"
-      ],
-      "assessmentPrompt": "Does {{name}} notice when ideas like 'that's a boys' toy' or 'girls don't play that' might stop someone from doing what they enjoy?",
-      "standards": [
-        "acara-v9:AC9HP4P03",
-        "acara-v9:AC9HP6P03",
-        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D1",
-        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D1.3",
-        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D3",
-        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D3.3"
-      ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
     },
     {
       "id": "mt_HFN1pGASpZ",
@@ -29996,8 +29712,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.3"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_1kdEZRLyaZ",
@@ -30021,8 +29737,8 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-2.2",
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-4.2"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 6,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_2oswCNuapH",
@@ -30030,33 +29746,37 @@
       "subject": "Personal & Social Development",
       "domain": "Empathy & Social Awareness",
       "name": "Stereotypes and Individual Differences",
-      "description": "Recognise stereotypes — oversimplified beliefs about groups of people based on gender, race, age, or other characteristics — and understand that stereotypes are unfair because they ignore individual differences",
+      "description": "Recognise stereotypes — oversimplified beliefs about groups of people based on gender, race, age, or other characteristics — understand that stereotypes are unfair because they ignore individual differences, and describe how stereotypes and repeated portrayals in ads, TV, books, or games can shape the toys, activities, sports, or careers people choose or avoid",
       "centrality": 0.02032520325203252,
       "evidence": [
-        "Define what a stereotype is in their own words",
-        "Identify a common stereotype and explain why it is inaccurate",
-        "Challenge a stereotype they encounter by giving a counter-example"
+        "Define what a stereotype is in their own words and explain why it is unfair because it ignores individual differences",
+        "Identify common stereotypes in everyday life or repeated portrayals in ads, TV, books, or games and explain how they can limit the activities, sports, or careers people choose or expect to do",
+        "Challenge a stereotype with a counter-example and suggest how to make choices based on personal interests and strengths rather than stereotypes"
       ],
-      "assessmentPrompt": "If someone says 'boys don't cry' or 'girls aren't good at maths', can {{name}} explain why those statements are unfair stereotypes that don't apply to everyone?",
+      "assessmentPrompt": "If someone says 'boys don't cry' or 'girls aren't good at maths', or an advert shows only boys playing with science kits, can {{name}} explain why those stereotypes are unfair, how they can limit people's choices, and give a counter-example?",
       "standards": [
         "acara-v9:AC9HP4P03",
         "acara-v9:AC9HP6P03",
         "acara-v9:AC9HP6P05",
         "ib-pyp-pspe:PSPE-ID-CU-P4-3",
         "ib-pyp-pspe:PSPE-ID-LO-P4-6",
+        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D1",
+        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D1.3",
+        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D3",
+        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D3.3",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G4-C3.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-C3.5",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C3.5"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_DkzsZdyaL2",
       "type": "CONCEPTUAL",
       "subject": "Personal & Social Development",
       "domain": "Empathy & Social Awareness",
-      "name": "The world contains many cultures, traditions",
+      "name": "Cultural Diversity and Traditions",
       "description": "Understand that the world contains many cultures, traditions, and belief systems, and that learning about others' perspectives enriches our own understanding — developing genuine curiosity about and respect for cultural diversity",
       "centrality": 0.01219512195121951,
       "evidence": [
@@ -30142,8 +29862,8 @@
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-D3",
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-D3.1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_oqrqjd9jm9",
@@ -30185,8 +29905,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D20",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D20.1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_cOknxrYhwL",
@@ -30321,8 +30041,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.1",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_sh1Mq-mshx",
@@ -30330,14 +30050,14 @@
       "subject": "Personal & Social Development",
       "domain": "Friendship & Cooperation",
       "name": "Asking permission",
-      "description": "Seek permission respectfully before borrowing or touching other people's possessions or entering their personal space — asking clearly, waiting for the answer and accepting 'no'",
+      "description": "Seek permission respectfully in everyday interactions before borrowing or touching other people's possessions or entering their personal space — asking clearly, waiting for the answer, and accepting 'no' calmly by choosing another option",
       "centrality": 0.01117886178861789,
       "evidence": [
-        "Ask 'May I borrow your pencil?' or 'Can I sit next to you?' before taking or moving close, and wait for an answer",
-        "Accept a 'no' calmly and choose another option (e.g. ask someone else or wait for a turn)",
-        "Practise asking permission in role-plays (e.g. before hugging a friend or playing with someone's toy) and say what made the request respectful"
+        "Ask 'May I borrow your pencil?' or 'Can I sit next to you?' before taking an item or moving close, and wait for an answer",
+        "Accept a 'no' calmly and choose another option (e.g. ask someone else, use a different item, or wait for a turn)",
+        "Practise asking permission in everyday role-plays (e.g. before hugging a friend or playing with someone's toy) and say what made the request respectful"
       ],
-      "assessmentPrompt": "Does {{name}} ask before borrowing a sibling's toy or giving a friend a hug — and accept it calmly if the answer is no?",
+      "assessmentPrompt": "Does {{name}} ask clearly before borrowing a sibling's toy, sitting close, or giving a friend a hug — wait for the answer, and accept 'no' calmly by choosing another option?",
       "standards": [
         "acara-v9:AC9HP2P04",
         "acara-v9:AC9HP4P07",
@@ -30350,7 +30070,7 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A2.2"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_rqLMfiw61L",
@@ -30390,8 +30110,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.1",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.3"
       ],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_YbX3LD0Eca",
@@ -30460,15 +30180,15 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-A1",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 13
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_HBcvu0UxYe",
       "type": "CONCEPTUAL",
       "subject": "Personal & Social Development",
       "domain": "Friendship & Cooperation",
-      "name": "Makes someone a good friend",
+      "name": "What Makes a Good Friend",
       "description": "Understand what makes someone a good friend — being kind, honest, reliable, and including others — and recognise behaviours that are not friendly, such as being bossy, leaving people out, or saying mean things",
       "centrality": 0.01727642276422764,
       "evidence": [
@@ -30495,7 +30215,7 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C14.3"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_FwI7q7DSIx",
@@ -30534,7 +30254,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A3.5"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_NS5t-Jzlh8",
@@ -30578,8 +30298,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C14",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C14.4"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_w4nSIDhIgC",
@@ -30601,7 +30321,7 @@
         "ib-pyp-pspe:PSPE.INT.P2.LO.5",
         "ib-pyp-pspe:PSPE.INT.P2.LO.6"
       ],
-      "ageRangeStart": 6,
+      "ageRangeStart": 7,
       "ageRangeEnd": 10
     },
     {
@@ -30610,14 +30330,14 @@
       "subject": "Personal & Social Development",
       "domain": "Friendship & Cooperation",
       "name": "When permission is needed",
-      "description": "Describe situations when permission is required — borrowing things, touching or hugging, entering private spaces, taking or sharing photos and personal information online — and who can give it",
+      "description": "Judge when permission is required in everyday and digital situations — entering private spaces, accessing someone's personal belongings or messages, and taking or sharing photos, videos, or personal information online — and identify who has the authority to give consent",
       "centrality": 0.009146341463414634,
       "evidence": [
-        "Sort scenarios into 'needs permission' and 'doesn't' (e.g. borrowing a phone, posting a photo of a friend, hugging someone, opening a classmate's bag) and justify each choice",
-        "Explain why permission is needed before sharing someone else's photo or information online",
-        "Explain who can give permission in a situation (e.g. the owner of a possession, the person in a photo, a parent for a younger child)"
+        "Sort scenarios into 'needs permission' and 'does not' (e.g. posting a photo or video of a friend, opening a classmate's bag or device, entering someone's private space) and justify each choice",
+        "Explain why permission is needed before taking or sharing someone else's photo, video, or personal information online, even in a small or family group",
+        "Identify who has the authority to give permission in a situation (e.g. the owner of private property, the person pictured, or a parent/carer for a younger child) and recognise when someone cannot consent on another's behalf"
       ],
-      "assessmentPrompt": "Does {{name}} know when they need to ask first — like before posting a photo of a friend or borrowing someone's phone?",
+      "assessmentPrompt": "Can {{name}} judge when permission is needed — such as entering a private space or sharing a friend's photo or personal details online — and identify who actually has the authority to say yes?",
       "standards": [
         "acara-v9:AC9HP4P07",
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G1-D2",
@@ -30637,8 +30357,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G5-A2.1",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A2.1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_QxsoqVUt6u",
@@ -30735,8 +30455,8 @@
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-B1",
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G6-B1.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 13
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_Ag9NSWJu-X",
@@ -30754,7 +30474,7 @@
       "assessmentPrompt": "If {{name}} and a friend have a disagreement, can they describe it using words like 'conflict' or 'compromise' — and explain how assertive communication is different from aggressive or passive behaviour?",
       "standards": [],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_X7Tu94-a2m",
@@ -30818,8 +30538,8 @@
         "ncert-fs-2025:IN-NCERT-FS-2025-LH-G1-C13.2-LO03",
         "ncert-fs-2025:IN-NCERT-FS-2025-LH-G2-C13.2-LO03"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_AbnwmKD8oe",
@@ -30937,7 +30657,7 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-B2.5"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 9
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_hHcaPPtPzS",
@@ -30959,7 +30679,7 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-3.1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_q3vRl4dddK",
@@ -31013,8 +30733,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C16",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C16.4"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_DRNXFr0ds6",
@@ -31044,8 +30764,8 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C2",
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C2.7"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_I9cDkW4Qz-",
@@ -31072,8 +30792,8 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G1-D2",
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G1-D2.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 8
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_R2_rZ4F6r4",
@@ -31106,8 +30826,8 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G5-D2.2",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C16.4"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_Wc6cOTQ1bA",
@@ -31132,7 +30852,7 @@
       "type": "CONCEPTUAL",
       "subject": "Personal & Social Development",
       "domain": "Responsible Decision-Making",
-      "name": "Rules and agreements exist",
+      "name": "Why Rules and Agreements Exist",
       "description": "Understand why rules and agreements exist — that they help keep people safe, make things fair, and help groups work well together — and follow agreed rules willingly rather than only when being watched",
       "centrality": 0.02235772357723577,
       "evidence": [
@@ -31158,8 +30878,8 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-4.7",
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-GOAL-CG-4"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_uTKgmWqSoI",
@@ -31230,8 +30950,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A2.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A2.7"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_yCmYV9ruQu",
@@ -31254,7 +30974,7 @@
         "ib-pyp-pspe:PSPE.INT.P1.CU.5",
         "ib-pyp-pspe:PSPE.INT.P2.LO.11"
       ],
-      "ageRangeStart": 6,
+      "ageRangeStart": 7,
       "ageRangeEnd": 10
     },
     {
@@ -31275,7 +30995,7 @@
         "acara-v9:AC9HP2P05",
         "acara-v9:AC9HP4P08"
       ],
-      "ageRangeStart": 6,
+      "ageRangeStart": 7,
       "ageRangeEnd": 10
     },
     {
@@ -31302,7 +31022,7 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G5-B1.3"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 11
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_RhntJz7p_6",
@@ -31348,8 +31068,8 @@
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C15.4",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-D21.2"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_h-z88yf9Pn",
@@ -31371,7 +31091,7 @@
         "acara-v9:AC9TDI6P08"
       ],
       "ageRangeStart": 7,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_h_shhH-6DC",
@@ -31427,7 +31147,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.4"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_Udv6pH1nRh",
@@ -31450,7 +31170,7 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G4-D1.2"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_IiWjd0377Z",
@@ -31478,7 +31198,7 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-SE-COMP-C-4.5",
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-SE-GOAL-CG-4"
       ],
-      "ageRangeStart": 3,
+      "ageRangeStart": 7,
       "ageRangeEnd": 9
     },
     {
@@ -31486,7 +31206,7 @@
       "type": "CONCEPTUAL",
       "subject": "Personal & Social Development",
       "domain": "Responsible Decision-Making",
-      "name": "Why people join in",
+      "name": "Community Participation and Volunteering",
       "description": "Explain why people participate within communities (e.g. to help others, to belong, for enjoyment, to improve a place) and how students can actively participate and contribute",
       "centrality": 0.01829268292682927,
       "evidence": [
@@ -31501,7 +31221,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-F1.5"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_6xj94tmpi-",
@@ -31572,7 +31292,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-F1.2"
       ],
       "ageRangeStart": 9,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_OzdI2-ZoXX",
@@ -31613,7 +31333,7 @@
         "ncert-elementary-learning-outcomes-2017:IN-NCERT-LO-2017-EVS-G5-LO04",
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-PREP-TWAU-COMP-C-1.4"
       ],
-      "ageRangeStart": 8,
+      "ageRangeStart": 9,
       "ageRangeEnd": 11
     },
     {
@@ -31803,29 +31523,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A3.1",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A3.2"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
-    },
-    {
-      "id": "mt_69hFD2NgGe",
-      "type": "META",
-      "subject": "Personal & Social Development",
-      "domain": "Self-Awareness",
-      "name": "Naming Your Feelings",
-      "description": "Notice what you are feeling and put a name to it — being able to label an emotion is the first step to understanding and managing it",
-      "centrality": 0.0233739837398374,
-      "evidence": [
-        "emotional literacy research",
-        "Fostering Emotional Literacy in Young Children (HeadStart.gov)",
-        "emotion vocabulary development 4-11 years (PMC)"
-      ],
-      "assessmentPrompt": "When {{name}} seems upset, excited, or frustrated, can they stop and tell you what emotion they're feeling — even if they can't fully explain why?",
-      "standards": [
-        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G2-D2",
-        "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G2-D2.5"
-      ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_H4YZ1rSKP3",
@@ -31843,7 +31542,7 @@
       "assessmentPrompt": "After a difficult moment — a falling-out with a friend or a frustrating task — can {{name}} talk about what happened using words like 'trigger' or 'reflect', showing they're thinking about their own reactions rather than just what the other person did?",
       "standards": [],
       "ageRangeStart": 5,
-      "ageRangeEnd": 10
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_TU3BcLOgiV",
@@ -31865,8 +31564,8 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G1-D3",
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G1-D3.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 8
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_ij20XUbMHg",
@@ -31903,8 +31602,8 @@
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A2.4",
         "the-ontario-curriculum-social-studies-history-an:ON-SSHG-2026-G1-SS-A2.5"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_H8dEMH_wik",
@@ -31944,7 +31643,7 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G5-D3.2"
       ],
       "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_Mb1JUJmnbX",
@@ -32054,7 +31753,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 13
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_nNDX_jZ-cb",
@@ -32106,26 +31805,26 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-A1",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 13
+      "ageRangeStart": 5,
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_SeNxOZTHCN",
       "type": "LANGUAGE",
       "subject": "Personal & Social Development",
       "domain": "Self-Regulation & Resilience",
-      "name": "Words for Big Feelings",
-      "description": "Know and use the key words for managing big feelings — calm, strategy, cope, settle, patience, overwhelmed, and breathe — and understand that having words for these ideas is the first step to using them",
+      "name": "Vocabulary: Calming & Coping",
+      "description": "Know and use the key vocabulary for calming and coping with big feelings — calm, strategy, cope, settle, patience, overwhelmed, and breathe — and understand that having words for these ideas is the first step to using them",
       "centrality": 0.09146341463414634,
       "evidence": [
-        "Use words like 'frustrated', 'anxious', 'overwhelmed', and 'disappointed' accurately to describe how they feel in difficult moments",
+        "Use words like 'overwhelmed', 'calm', 'settle', 'cope', and 'patience' accurately when talking about big feelings in stories or difficult moments",
         "Explain what 'calm down' strategies are in their own words and name at least two they have tried (e.g. deep breaths, counting, walking away)",
-        "Distinguish between similar feelings — e.g. explain the difference between being angry and being disappointed"
+        "Use calming and coping vocabulary to say what might help someone settle (e.g. 'I feel overwhelmed — I need a strategy like slow breaths to settle')"
       ],
-      "assessmentPrompt": "When {{name}} is feeling really upset or frustrated, can they use words like 'I need to calm down' or 'I'm feeling overwhelmed' instead of just acting out?",
+      "assessmentPrompt": "When {{name}} has a big feeling, can they use calming and coping words like 'overwhelmed', 'settle', 'patience', or 'I need a calming strategy' to describe what might help?",
       "standards": [],
       "ageRangeStart": 5,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 7
     },
     {
       "id": "mt_j8Pv3s7TZR",
@@ -32164,8 +31863,8 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-A1",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 13
+      "ageRangeStart": 7,
+      "ageRangeEnd": 9
     },
     {
       "id": "mt_pAuo9Op89t",
@@ -32199,8 +31898,8 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-A1",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 13
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_35-DhMh_Yr",
@@ -32233,8 +31932,8 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-A1",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-A1"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 13
+      "ageRangeStart": 7,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_miGrca8zaS",
@@ -32297,8 +31996,8 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G5-B1",
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G5-B1.1"
       ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_-beOa1AO6W",
@@ -32324,8 +32023,8 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D2",
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D2.5"
       ],
-      "ageRangeStart": 8,
-      "ageRangeEnd": 12
+      "ageRangeStart": 9,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_Amw5ikSSQI",
@@ -32346,7 +32045,7 @@
         "ib-pyp-pspe:PSPE-ID-CU-P4-8",
         "ib-pyp-pspe:PSPE-ID-LO-P4-7"
       ],
-      "ageRangeStart": 8,
+      "ageRangeStart": 9,
       "ageRangeEnd": 11
     },
     {
@@ -32420,8 +32119,8 @@
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-A1.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G6-C2.7"
       ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 10
     },
     {
       "id": "mt_HoJGVsMO7H",
@@ -32449,8 +32148,8 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-LH-GOAL-CG-13",
         "the-ontario-curriculum-kindergarten-2026:ON-K-2026-K-C15.3"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeStart": 8,
+      "ageRangeEnd": 11
     },
     {
       "id": "mt_0VOZSVjo6c",
@@ -45289,7 +44988,21 @@
         "ncert-ncfse-2023-ed2024:IN-NCERT-NCFSE-2023-ED2024-FOUNDATION-PHYSICAL-GOAL-CG-2"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 8
+      "ageRangeEnd": 8,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 3,
+          "ageRangeEnd": 5,
+          "scope": "Basic visual matching of a simple unfamiliar form or picture after brief hiding, finding the match among distinct alternatives and pointing out a remembered visual feature."
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 6,
+          "ageRangeEnd": 8,
+          "scope": "Delayed recognition and feature/orientation discrimination after an intervening activity, distinguishing a remembered symbol or representation from close alternatives with altered orientation, missing parts, or rearranged elements across different symbol families."
+        }
+      ]
     },
     {
       "id": "mt_utJE_Bt7MD",
@@ -45318,7 +45031,27 @@
         "the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G6-D2.2"
       ],
       "ageRangeStart": 3,
-      "ageRangeEnd": 12
+      "ageRangeEnd": 12,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 3,
+          "ageRangeEnd": 5,
+          "scope": "Concrete sensory noticing during a brief quiet moment—choosing an ordinary sound, touch, or comfortable breath and naming or showing one specific feature noticed."
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 6,
+          "ageRangeEnd": 8,
+          "scope": "Noticing when attention wanders to a thought or another sensation during an everyday activity, signalling the shift without needing to share private thoughts, and bringing attention back to the chosen focus."
+        },
+        {
+          "id": "band_3",
+          "ageRangeStart": 9,
+          "ageRangeEnd": 12,
+          "scope": "Non-judgmental attentional regulation across varied everyday contexts (both calm and upset), deliberately sustaining and returning attention while distinguishing noticing an experience from judging, suppressing, or trying to make it feel positive."
+        }
+      ]
     },
     {
       "id": "mt_PJE57bAvMG",
@@ -45377,8 +45110,28 @@
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G5-B3",
         "the-ontario-curriculum-the-arts-2009:ON-ARTS-2009-G5-B3.2"
       ],
-      "ageRangeStart": 3,
-      "ageRangeEnd": 11
+      "ageRangeStart": 5,
+      "ageRangeEnd": 11,
+      "progression": [
+        {
+          "id": "band_1",
+          "ageRangeStart": 5,
+          "ageRangeEnd": 7,
+          "scope": "Identify familiar everyday roles (such as pupil, friend, family member, or helper caring for a plant or shared place) and connect each role with concrete responsibilities toward people and shared spaces."
+        },
+        {
+          "id": "band_2",
+          "ageRangeStart": 7,
+          "ageRangeEnd": 9,
+          "scope": "Compare how one person's roles, relationships, and responsibilities differ across two settings (e.g. school, home, community) and explain why duties shift when a situation or need changes."
+        },
+        {
+          "id": "band_3",
+          "ageRangeStart": 9,
+          "ageRangeEnd": 11,
+          "scope": "Analyse how broader events or changing circumstances reshape social roles, relationships, and environmental care duties in unfamiliar scenarios, questioning assumptions that tie duties to gender or a single family structure."
+        }
+      ]
     },
     {
       "id": "mt_gSBJxNBQh3",
@@ -47158,6 +46911,54 @@
       ],
       "ageRangeStart": 10,
       "ageRangeEnd": 12
+    },
+    {
+      "id": "mt_w2_authreas",
+      "type": "CONCEPTUAL",
+      "subject": "English",
+      "domain": "Reading Comprehension",
+      "name": "Author's Reasons in Non-Fiction",
+      "description": "Identify the specific reasons an author gives to support points or claims in simple informational texts",
+      "centrality": null,
+      "evidence": [
+        "Identify a main point or claim an author makes in a short non-fiction text",
+        "Point to the specific reason(s) the author gives to support that point (e.g. 'Bees are important because they carry pollen')",
+        "Distinguish between a point the author is making and the reason given to back it up"
+      ],
+      "assessmentPrompt": "When {{name}} reads a short non-fiction passage that makes a point — like why bees are important — can they tell you the specific reasons the author gives to back it up?",
+      "standards": [
+        "ccss-ela:RI.1.8",
+        "ccss-ela:RI.K.8"
+      ],
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
+    },
+    {
+      "id": "mt_w2_oralvis1",
+      "type": "PROCEDURAL",
+      "subject": "English",
+      "domain": "Speaking & Listening",
+      "name": "Oral Presentations with Visuals",
+      "description": "Produce complete sentences in spoken presentations and add simple drawings or visual displays to clarify ideas, thoughts, and feelings for listeners",
+      "centrality": null,
+      "evidence": [
+        "Present information or describe an experience to a group using complete sentences and an audible voice",
+        "Create and refer to a simple drawing, diagram, or visual display that clarifies a spoken description or presentation",
+        "Answer a listener's question about a presentation in complete sentences, pointing to the visual display to help explain"
+      ],
+      "assessmentPrompt": "When {{name}} shares information or tells about something in front of others, can they speak in complete sentences and use a simple drawing or picture to help listeners understand?",
+      "standards": [
+        "acara-v9:AC9E2LY07",
+        "ccss-ela:SL.1.4",
+        "ccss-ela:SL.1.5",
+        "ccss-ela:SL.1.6",
+        "ccss-ela:SL.2.5",
+        "ccss-ela:SL.2.6",
+        "ccss-ela:SL.3.5",
+        "ccss-ela:SL.3.6"
+      ],
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     }
   ]
 }
