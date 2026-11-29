@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -28,7 +29,7 @@ test('all twelve mental-health source duties retain actual causal, practical and
   const a = read('data/curriculum-alignments.json').alignments;
   for (const r of rows) for (const c of r.topicContributions) {
     assert.equal(c.role, 'component');
-    assert.ok(a.some(a => a.topicId === c.topicId && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === r.grade + 5 && a.ageRangeEnd === r.grade + 6 && a.standards.includes(r.sourceKey)));
+    assert.ok(a.some(a => a.topicId === resolveTopic(c.topicId) && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === r.grade + 5 && a.ageRangeEnd === r.grade + 6 && a.standards.includes(r.sourceKey)));
   }
 });
 test('a valid general coping task cannot replace the perceived-threat mechanism', () => {
@@ -60,7 +61,7 @@ test('help never requires a perfect English label, diagnosis or manufactured dis
   const p = programme.protocols.find(p => p.id === 'feeling-names-and-help');
   assert.equal(p.sourceModel.perfectEnglishWordRequiredBeforeHelp, false); assert.equal(p.sourceModel.privateDisclosureRequired, false);
   const a = read('data/curriculum-alignments.json').alignments;
-  assert.ok(a.some(a => a.topicId === 'mt_69hFD2NgGe' && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === 7 && a.ageRangeEnd === 8 && a.standards.includes('the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G2-D2.5')));
+  assert.ok(a.some(a => a.topicId === resolveTopic('mt_69hFD2NgGe') && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === 7 && a.ageRangeEnd === 8 && a.standards.includes('the-ontario-curriculum-health-and-physical-educa:ON-HPE-2019-G2-D2.5')));
   assert.equal(programme.conditions.mentalHealth.noManufacturedThreatDistressOrBodyResponse, true);
   for (const id of ['mt_0VOZSVjo6c', 'mt_gf4RUcACLg']) assert.ok(!rows.some(r => r.topicContributions.some(c => c.topicId === id)));
 });

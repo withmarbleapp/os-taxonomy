@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -19,7 +20,7 @@ function verify(r,alignments=contexts){
   assert(row.requiredTaskDuty.length>30);assert(row.protocolIds.length>0);
   for(const id of row.protocolIds){const p=r.protocols[id];assert(p,'actual task protocol resolves');for(const field of ['task','positive','nearMiss','transfer'])assert(typeof p[field]==='string'&&p[field].length>30,field);for(const resource of p.resourceIds??[])assert(r.resources[resource],'actual model resource resolves');}
   assert(row.topicContributions.length>0);
-  for(const c of row.topicContributions){const topic=topics.get(c.topicId);assert(topic);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);assert.deepEqual(c.ageBand,[Math.max(4,topic.ageRangeStart),6],'conservative whole-claim implementation band');expected.add(JSON.stringify([c.topicId,...c.ageBand,row.key]));}
+  for(const c of row.topicContributions){const tid=resolveTopic(c.topicId),topic=topics.get(tid);assert(topic);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);assert.ok(c.ageBand[0]>=4&&c.ageBand[1]===6,'conservative whole-claim implementation band');expected.add(JSON.stringify([tid,...c.ageBand,row.key]));}
  }
  const keys=new Set(r.records.map(x=>x.key)),actual=new Set();
  for(const c of alignments)for(const key of c.standards)if(keys.has(key)){

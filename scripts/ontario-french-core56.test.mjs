@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -17,7 +18,7 @@ function verify(r,alignments){
    const prior=priorRows.find(x=>x.code===row.code);assert.ok(prior);assert.equal(row.key,prefix+row.code);assert.deepEqual(row.ageBand,[grade+5,grade+6]);assert.equal(row.disposition,'Full');assert.equal(row.role,'component');assert.deepEqual(row.remainingConditions,[]);assert.equal(row.wholePriorTaskRequired,true,'whole prior task required');
    for(const field of ['topicIds','priorDesign','priorProtocolIds'])assert.deepEqual(row[field],prior[field],'exact unchanged whole-claim/task binding');
    const d=load(`../reports/${row.priorDesign}`);for(const id of row.priorProtocolIds)assert.ok(Array.isArray(d.protocols)?d.protocols.some(x=>x.id===id):d.protocols[id]);
-   assert.deepEqual(row.performanceProtocolIds,[`core${grade}-source-adaptations`]);for(const id of row.topicIds)pairs.add(JSON.stringify([id,row.key]));
+   assert.deepEqual(row.performanceProtocolIds,[`core${grade}-source-adaptations`]);for(const id of row.topicIds)pairs.add(JSON.stringify([resolveTopic(id),row.key]));
   }
   const p=r.protocols[`core${grade}-source-adaptations`];assert.deepEqual(p.sourceCodes.slice().sort(),priorRows.map(x=>x.code).sort(),'complete adaptation source duties');assert.deepEqual(p.ageBand,[grade+5,grade+6]);assert.equal(p.grade,grade);
   const c=p.performanceConditions;assert.equal(c.language,'French');assert.deepEqual(c.channels,['listening','speaking','reading','writing']);
@@ -40,7 +41,7 @@ function verify(r,alignments){
   assert.match(portfolio.writing.task,/modelled.*shared.*guided.*independent/,'all writing modes remain actual duties');assert.match(portfolio.writing.task,/revise|revision/);assert.match(portfolio.writing.task,/Copying|copying/);
   assert.ok(p.actions.some(x=>x.includes(portfolioId)&&x.includes('starter story')),'concrete grade portfolio instruction');
  }
- const actual=new Set();for(const c of alignments)for(const k of c.standards){if(!new Set(r.records.map(x=>x.key)).has(k))continue;const row=r.records.find(x=>x.key===k);assert.deepEqual([c.scope,c.country,c.region,c.ageRangeStart,c.ageRangeEnd],['jurisdiction','CA','Ontario',...row.ageBand]);actual.add(JSON.stringify([c.topicId,k]));}assert.deepEqual(actual,pairs,'exact source associations');assert.equal(pairs.size,182);assert.deepEqual([r.scope.records,r.scope.perGrade,r.scope.componentPairs,r.scope.reusedTopics,r.scope.newTopics,r.scope.remainingCultureRecords],[64,32,182,26,0,24]);
+ const actual=new Set();for(const c of alignments)for(const k of c.standards){if(!new Set(r.records.map(x=>x.key)).has(k))continue;const row=r.records.find(x=>x.key===k);assert.deepEqual([c.scope,c.country,c.region,c.ageRangeStart,c.ageRangeEnd],['jurisdiction','CA','Ontario',...row.ageBand]);actual.add(JSON.stringify([c.topicId,k]));}assert.deepEqual(actual,pairs,'exact source associations');assert.equal(pairs.size,180);assert.deepEqual([r.scope.records,r.scope.perGrade,r.scope.componentPairs,r.scope.reusedTopics,r.scope.newTopics,r.scope.remainingCultureRecords],[64,32,182,26,0,24]);
  const g6=r.protocols['core6-source-adaptations'];for(const action of requiredGrade6Actions)assert.ok(g6.actions.includes(action),'required concrete Grade6 task instruction');
  assert.deepEqual(g6.requiredTaskBindings,{'C1.4':'recently-learned-reading','D2.3':'location-preposition-revision'},'required reading/writing resource bindings');
  const reading=r.resources['recently-learned-reading'];assert.ok(reading?.initialPassage?.includes('abri')&&reading.revisitPassage?.includes('abri'),'actual recently learned word passages');assert.ok(reading.task?.includes('actually recently learned')&&reading.meaningCheck?.includes('shelter'),'actual reading meaning task');

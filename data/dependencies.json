@@ -1,7 +1,7 @@
 {
   "version": "v1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 3895,
+  "edgeCount": 3843,
   "dependencies": [
     {
       "topicId": "mt__00ZSLnB7p",
@@ -1036,16 +1036,10 @@
       "reason": "Multiplication table patterns exercise repeated reasoning"
     },
     {
-      "topicId": "mt_2l06snztdP",
-      "prerequisiteId": "mt_RioBUxHz1X",
-      "strength": "hard",
-      "reason": "A/an article choice builds on Y2 determiners understanding"
-    },
-    {
-      "topicId": "mt_2l06snztdP",
+      "topicId": "mt_RioBUxHz1X",
       "prerequisiteId": "mt_yBJyCfhtem",
-      "strength": "soft",
-      "reason": "Noun knowledge supports understanding article placement"
+      "strength": "hard",
+      "reason": "Must know what nouns are before learning words that precede them"
     },
     {
       "topicId": "mt_2NfIKEYdbm",
@@ -1780,18 +1774,6 @@
       "reason": "Shared research and writing uses 'genre', 'purpose', 'audience', 'plan', and 'draft' vocabulary"
     },
     {
-      "topicId": "mt_4A7FYmvVhA",
-      "prerequisiteId": "mt_S0hzjAeLSK",
-      "strength": "soft",
-      "reason": "Oral expression skills support understanding formality in speech"
-    },
-    {
-      "topicId": "mt_4A7FYmvVhA",
-      "prerequisiteId": "mt_wwdRhPyz6s",
-      "strength": "soft",
-      "reason": "Conversational skills support oral description"
-    },
-    {
       "topicId": "mt_4bc3EAxhlY",
       "prerequisiteId": "mt_cdMlC7EpTJ",
       "strength": "soft",
@@ -2195,12 +2177,6 @@
     },
     {
       "topicId": "mt_5n-O41lUgn",
-      "prerequisiteId": "mt_LE7nFEwS12",
-      "strength": "soft",
-      "reason": "Linking reading to own experiences is the English-domain application of the universal prior-knowledge activation habit"
-    },
-    {
-      "topicId": "mt_5n-O41lUgn",
       "prerequisiteId": "mt_mLPEMpYb_R",
       "strength": "soft",
       "reason": "Personal connection emerges from comprehension"
@@ -2410,16 +2386,10 @@
       "reason": "The full stores-and-pathways repertoire supports disciplined energy bookkeeping; qualitative conservation and dissipation can be demonstrated with the actual stores and transfers in a supplied process without mastery of every store/pathway classification."
     },
     {
-      "topicId": "mt_69hFD2NgGe",
+      "topicId": "mt_LhkP_KKIRS",
       "prerequisiteId": "mt_H4YZ1rSKP3",
-      "strength": "hard",
-      "reason": "Noticing and naming feelings requires the basic vocabulary of self-awareness and reflection"
-    },
-    {
-      "topicId": "mt_69hFD2NgGe",
-      "prerequisiteId": "mt_klyw-tdlhP",
       "strength": "soft",
-      "reason": "Naming what you are feeling is emotional comprehension monitoring — the universal habit of noticing what's happening inside applied to emotional experience"
+      "reason": "Broader emotion-regulation vocabulary (such as trigger, assumption, and perspective) supports later discussion, but naming basic emotions at ages 3-6 does not require mastering it."
     },
     {
       "topicId": "mt_69w5GVudJl",
@@ -3431,12 +3401,6 @@
     },
     {
       "topicId": "mt_9gpUHWVKMR",
-      "prerequisiteId": "mt_aWOK1npO5s",
-      "strength": "soft",
-      "reason": "Cross-domain: making change skills (Money & Finance) support profit calculation"
-    },
-    {
-      "topicId": "mt_9gpUHWVKMR",
       "prerequisiteId": "mt_phpn6KhCAv",
       "strength": "hard",
       "reason": "Must understand planning before learning about costs and revenue"
@@ -3566,12 +3530,6 @@
       "prerequisiteId": "mt_4A7FYmvVhA",
       "strength": "soft",
       "reason": "Oral expression supports saying aloud what you'll write"
-    },
-    {
-      "topicId": "mt_9P9o6d0Qm3",
-      "prerequisiteId": "mt_AvJMWQbDsr",
-      "strength": "soft",
-      "reason": "Planning skills build on earlier oral skills"
     },
     {
       "topicId": "mt_9P9o6d0Qm3",
@@ -3731,9 +3689,8 @@
     },
     {
       "topicId": "mt_A0htaNaK7b",
-      "prerequisiteId": "mt_H0ajATAlus",
-      "strength": "hard",
-      "reason": "Determining theme and summarising builds on explaining how central message is conveyed through details; the step up is from message/moral to broader theme plus objective summary"
+      "prerequisiteId": "mt_v33BwiyRnd",
+      "strength": "hard"
     },
     {
       "topicId": "mt_A0htaNaK7b",
@@ -3854,12 +3811,6 @@
       "prerequisiteId": "mt_Y6P9y1Rz-u",
       "strength": "soft",
       "reason": "Critiquing the reasoning of others in maths requires the elaborative-interrogation habit of asking why things work or fail"
-    },
-    {
-      "topicId": "mt_A4YUbzUFan",
-      "prerequisiteId": "mt_-DuXzMVVXQ",
-      "strength": "hard",
-      "reason": "Summarising media builds on paraphrasing text"
     },
     {
       "topicId": "mt_a6m7PqTuJN",
@@ -4625,12 +4576,6 @@
     },
     {
       "topicId": "mt_av-uRBrhwT",
-      "prerequisiteId": "mt_HWYAspz-LK",
-      "strength": "soft",
-      "reason": "independent, unprompted self-critical reading is one route; planned revision can also be guided by peers and adults"
-    },
-    {
-      "topicId": "mt_av-uRBrhwT",
       "prerequisiteId": "mt_pis4novXWQ",
       "strength": "hard",
       "reason": "KS3 revision and editing extends KS2 evaluating and editing writing"
@@ -4666,25 +4611,13 @@
       "reason": "Context clues support morphological analysis"
     },
     {
-      "topicId": "mt_aWOK1npO5s",
-      "prerequisiteId": "mt_6J1wmCWf41",
-      "strength": "soft",
-      "reason": "Curriculum money problem-solving (Maths Y2) provides arithmetic foundation for making change"
-    },
-    {
-      "topicId": "mt_aWOK1npO5s",
-      "prerequisiteId": "mt_AF2BeFQwfX",
-      "strength": "soft",
-      "reason": "Finding coin combinations (Maths Y2) supports change calculation"
-    },
-    {
-      "topicId": "mt_aWOK1npO5s",
+      "topicId": "mt_AF2BeFQwfX",
       "prerequisiteId": "mt_FIkqA0qhnj",
       "strength": "hard",
       "reason": "Must recognise coin/note values before calculating change"
     },
     {
-      "topicId": "mt_aWOK1npO5s",
+      "topicId": "mt_AF2BeFQwfX",
       "prerequisiteId": "mt_RNRymbz5SO",
       "strength": "hard",
       "reason": "Must understand buying transactions before calculating change"
@@ -5710,22 +5643,21 @@
       "reason": "rounding to a place uses the rounding procedure learned for 10, 100 and 1 000 (same procedure, earlier)"
     },
     {
-      "topicId": "mt_cB7hV8sw7X",
+      "topicId": "mt_v5DyOEpbbr",
       "prerequisiteId": "mt_82KKv0Fca3",
       "strength": "soft",
-      "reason": "Writing-craft vocabulary supports discussing coherent writing; deliberately matching task, purpose and audience, organising development and reviewing consistent style do not require the complete rhetoric, voice, cohesion and style terminology inventory."
+      "reason": "Writing-craft vocabulary supports explaining form and tone choices; identifying audience and purpose, choosing an appropriate form and adjusting vocabulary, sentence length and formality do not require the complete rhetoric, voice, cohesion and style terminology inventory."
     },
     {
-      "topicId": "mt_cB7hV8sw7X",
+      "topicId": "mt_v5DyOEpbbr",
       "prerequisiteId": "mt_9P9o6d0Qm3",
       "strength": "hard",
-      "reason": "Producing coherent writing matched to task/purpose/audience builds on planning skills; learners must know how to plan before they can match organisation to purpose"
+      "reason": "Identifying audience and purpose before writing builds on general planning skills; the step up is from planning content to strategically matching form and tone to audience"
     },
     {
-      "topicId": "mt_cB7hV8sw7X",
+      "topicId": "mt_v5DyOEpbbr",
       "prerequisiteId": "mt_AvJMWQbDsr",
-      "strength": "soft",
-      "reason": "Coherent organisation requires facility with paragraphs and structural devices like headings"
+      "strength": "soft"
     },
     {
       "topicId": "mt_CBHwluE6Lp",
@@ -6032,12 +5964,6 @@
       "prerequisiteId": "mt_i1kk9HDctI",
       "strength": "soft",
       "reason": "Goal-setting and progress monitoring uses vocabulary of self-regulation and managing distress when things go wrong"
-    },
-    {
-      "topicId": "mt_cJjnPjuvCU",
-      "prerequisiteId": "mt_jIszRCO2ij",
-      "strength": "soft",
-      "reason": "PSD goal-setting scaffolds the learning goal practices taught in Learning-to-Learn"
     },
     {
       "topicId": "mt_cJjnPjuvCU",
@@ -6959,7 +6885,7 @@
     },
     {
       "topicId": "mt_ds2TOtP8I1",
-      "prerequisiteId": "mt_ZBMcX2oRor",
+      "prerequisiteId": "mt_w2_oralvis1",
       "strength": "soft",
       "reason": "Oral reporting connects to recitation and spoken presentation skills"
     },
@@ -7526,12 +7452,6 @@
       "prerequisiteId": "mt_N8CpN1EJrP",
       "strength": "soft",
       "reason": "Sentence concept supports understanding how verbs function in sentences"
-    },
-    {
-      "topicId": "mt_enj1sMcfOT",
-      "prerequisiteId": "mt_qzwQAOfurw",
-      "strength": "soft",
-      "reason": "Progressive forms concept extends from earlier verb knowledge"
     },
     {
       "topicId": "mt_enj1sMcfOT",
@@ -8387,21 +8307,9 @@
     },
     {
       "topicId": "mt_FW9_8F52bw",
-      "prerequisiteId": "mt_r8XnXwRA6g",
-      "strength": "soft",
-      "reason": "Cross-subject: independent research projects may involve collecting and presenting data using charts and graphs"
-    },
-    {
-      "topicId": "mt_FW9_8F52bw",
       "prerequisiteId": "mt_sMAcZW6vWM",
       "strength": "soft",
       "reason": "Note-taking for research benefits from summarising and recording skills"
-    },
-    {
-      "topicId": "mt_FwI7q7DSIx",
-      "prerequisiteId": "mt_NS5t-Jzlh8",
-      "strength": "soft",
-      "reason": "Cooperation vocabulary supports discussing turn-taking and sharing; actually taking turns, sharing materials and explaining the benefit of fair participation does not require the entire compromise/active-listening vocabulary claim."
     },
     {
       "topicId": "mt_FX4a2Q8XXN",
@@ -8878,12 +8786,6 @@
       "reason": "Need story elements to compare texts"
     },
     {
-      "topicId": "mt_GLY3R3YSlf",
-      "prerequisiteId": "mt_wvcFlwOrDl",
-      "strength": "soft",
-      "reason": "Identifying patterns and similarities across texts is the reading form of the universal pattern-recognition habit"
-    },
-    {
       "topicId": "mt_gLy3ZgZWiN",
       "prerequisiteId": "mt_4i-FKXDDXh",
       "strength": "hard",
@@ -9182,18 +9084,6 @@
       "prerequisiteId": "mt_-3udyo6VyB",
       "strength": "hard",
       "reason": "Understanding quadratic graphs requires prior experience plotting linear graphs"
-    },
-    {
-      "topicId": "mt_H0ajATAlus",
-      "prerequisiteId": "mt_v33BwiyRnd",
-      "strength": "hard",
-      "reason": "Explaining how central message is conveyed extends identifying the central message"
-    },
-    {
-      "topicId": "mt_H0ajATAlus",
-      "prerequisiteId": "mt_yHQacItlhf",
-      "strength": "soft",
-      "reason": "Understanding themes across genres supports explaining central messages in fables/myths"
     },
     {
       "topicId": "mt_h0CVtqI2xo",
@@ -9958,25 +9848,25 @@
       "reason": "Noticing the observation/interpretation distinction requires monitoring your own thinking — the universal comprehension-monitoring habit applied to scientific reasoning"
     },
     {
-      "topicId": "mt_HWYAspz-LK",
+      "topicId": "mt_pis4novXWQ",
       "prerequisiteId": "mt_6eTZUwKQZr",
       "strength": "soft",
       "reason": "Reading your own writing critically requires the self-explanation habit developed in Learning to Learn — recognising what you understand vs. what is unclear"
     },
     {
-      "topicId": "mt_HWYAspz-LK",
+      "topicId": "mt_pis4novXWQ",
       "prerequisiteId": "mt_82KKv0Fca3",
-      "strength": "hard",
-      "reason": "Critical self-reading of writing requires vocabulary to name what is and isn't working: 'coherence', 'tone', 'structure'"
+      "strength": "soft",
+      "reason": "writing-craft terminology helps talk about revisions but is not needed to choose a clearer word or fix a tense"
     },
     {
-      "topicId": "mt_HWYAspz-LK",
+      "topicId": "mt_pis4novXWQ",
       "prerequisiteId": "mt_nYU6x2E2T8",
       "strength": "hard",
       "reason": "Critical independent self-reading of one's own writing builds directly on the prior skill of reading one's own work aloud clearly — the auditory/fluent reading out loud is the mechanism through which children first detect where their writing sounds wrong"
     },
     {
-      "topicId": "mt_HWYAspz-LK",
+      "topicId": "mt_pis4novXWQ",
       "prerequisiteId": "mt_OyOYHlZ2_T",
       "strength": "hard",
       "reason": "Independent writing self-evaluation (8-9) builds directly on the scaffolded version introduced with teacher support (5-7)"
@@ -10439,12 +10329,6 @@
     },
     {
       "topicId": "mt_IiWjd0377Z",
-      "prerequisiteId": "mt_h_shhH-6DC",
-      "strength": "soft",
-      "reason": "'Community Rights and Responsibilities' supports 'Who makes the rules?'"
-    },
-    {
-      "topicId": "mt_IiWjd0377Z",
       "prerequisiteId": "mt_rkrG2w7WXI",
       "strength": "hard",
       "reason": "'Who makes the rules?' builds on 'Rules and agreements exist'"
@@ -10762,10 +10646,10 @@
       "reason": "Measuring volume with unit cubes extends measuring area by counting unit squares, and the evidence contrasts volume with area"
     },
     {
-      "topicId": "mt_iv-BJS9W60",
+      "topicId": "mt_nKS_vCYrg3",
       "prerequisiteId": "mt_w4wKFP3jud",
       "strength": "hard",
-      "reason": "Explaining relationships builds on describing connections"
+      "reason": "Explaining events/procedures/causes builds on describing connections in informational text; the step up is from identifying connections to explaining what happened and why"
     },
     {
       "topicId": "mt_IwEOCN6bL1",
@@ -10829,21 +10713,14 @@
     },
     {
       "topicId": "mt_IX37F4rNed",
-      "prerequisiteId": "mt_2ESZh70NyS",
-      "strength": "soft",
-      "reason": "Cross-subject: providing reasoned justifications for views about texts benefits from constructing logical multi-step arguments in maths"
-    },
-    {
-      "topicId": "mt_IX37F4rNed",
       "prerequisiteId": "mt_ukLvUD8DFA",
       "strength": "hard",
       "reason": "Justified views requires drawing inferences with evidence"
     },
     {
       "topicId": "mt_ix4nIsZzS3",
-      "prerequisiteId": "mt_LCJNRaRXtW",
-      "strength": "soft",
-      "reason": "'Different viewpoints in texts' supports 'How context shapes responses'"
+      "prerequisiteId": "mt_E_OryWIYkn",
+      "strength": "soft"
     },
     {
       "topicId": "mt_ix4nIsZzS3",
@@ -11356,12 +11233,6 @@
       "reason": "Knowing text purposes supports reasoning about audience (from retired JWjS; soft because HF1t is AU-only and jIcg also serves GB)"
     },
     {
-      "topicId": "mt_jIcgbCmziD",
-      "prerequisiteId": "mt_V6456X6pJE",
-      "strength": "soft",
-      "reason": "Telling fact from opinion helps spot persuasive texts aimed at an audience, but identifying the intended audience does not require it"
-    },
-    {
       "topicId": "mt_jIszRCO2ij",
       "prerequisiteId": "mt_2uHYdoxD0H",
       "strength": "hard",
@@ -11446,10 +11317,9 @@
       "reason": "'Life in the first colony' builds on 'Why Britain colonised in 1788'"
     },
     {
-      "topicId": "mt_jO0gHMk7Ti",
+      "topicId": "mt_sUVOS2jH3J",
       "prerequisiteId": "mt_tX0R4-4WXy",
-      "strength": "hard",
-      "reason": "Genre comparison builds on comparing themes across texts"
+      "strength": "soft"
     },
     {
       "topicId": "mt_JpQUM1129q",
@@ -12040,12 +11910,6 @@
       "reason": "Must understand Earth's rotation and orbit before comparing geocentric vs heliocentric models"
     },
     {
-      "topicId": "mt_kJ4xXKL_nO",
-      "prerequisiteId": "mt_8FwtdJzeDh",
-      "strength": "hard",
-      "reason": "Integrating several texts builds on integrating two texts"
-    },
-    {
       "topicId": "mt_kJ5wYzO8qC",
       "prerequisiteId": "mt_nyK25mNOeR",
       "strength": "hard",
@@ -12494,12 +12358,6 @@
       "prerequisiteId": "mt_-p_xp4hMvh",
       "strength": "hard",
       "reason": "Must experience contact forces like friction before distinguishing contact vs non-contact forces"
-    },
-    {
-      "topicId": "mt_LCJNRaRXtW",
-      "prerequisiteId": "mt_E_OryWIYkn",
-      "strength": "hard",
-      "reason": "Narrator POV influence builds on comparing POV"
     },
     {
       "topicId": "mt_lC_Q5mSL_I",
@@ -13996,12 +13854,6 @@
       "reason": "Analysing grammar as a writer's tool requires understanding sentence variety"
     },
     {
-      "topicId": "mt_n6GhzDPllD",
-      "prerequisiteId": "mt_klyw-tdlhP",
-      "strength": "soft",
-      "reason": "Using talk to explore ideas and speculate requires noticing what you don't yet understand — the comprehension-monitoring habit in a spoken register"
-    },
-    {
       "topicId": "mt_N9zffZxuu5",
       "prerequisiteId": "mt_7D-vlii8F-",
       "strength": "soft",
@@ -14096,12 +13948,6 @@
       "prerequisiteId": "mt_nqM2OW0Qlm",
       "strength": "hard",
       "reason": "Advanced cooperation skills depends on foundational advanced friendship skills"
-    },
-    {
-      "topicId": "mt_nDAcXoPa0c",
-      "prerequisiteId": "mt_M5PPDJStGm",
-      "strength": "soft",
-      "reason": "Sequencing events in narrative writing draws on the ordinal/sequential thinking developed through counting"
     },
     {
       "topicId": "mt_nDAcXoPa0c",
@@ -14258,12 +14104,6 @@
       "prerequisiteId": "mt__KHQttMde3",
       "strength": "hard",
       "reason": "'Reading and spelling consonant blends' builds on 'Blending Sounds to Read Words'"
-    },
-    {
-      "topicId": "mt_nKS_vCYrg3",
-      "prerequisiteId": "mt_w4wKFP3jud",
-      "strength": "hard",
-      "reason": "Explaining events/procedures/causes builds on describing connections in informational text; the step up is from identifying connections to explaining what happened and why"
     },
     {
       "topicId": "mt_NLSfvB9vUl",
@@ -14974,12 +14814,6 @@
       "reason": "Advanced neuroscience covering synapse function and neurotransmission depends on nervous system basics"
     },
     {
-      "topicId": "mt_oL9s_bufDp",
-      "prerequisiteId": "mt_dmNvjroCPT",
-      "strength": "soft",
-      "reason": "Sorting and categorising objects uses the same counting/cardinality skills from maths"
-    },
-    {
       "topicId": "mt_olFzbawexJ",
       "prerequisiteId": "mt_DbI1kNg_0R",
       "strength": "hard",
@@ -15011,7 +14845,7 @@
     },
     {
       "topicId": "mt_OltpfaX7l6",
-      "prerequisiteId": "mt_XeMZdf2Y9W",
+      "prerequisiteId": "mt_w2_authreas",
       "strength": "soft",
       "reason": "Recognising purpose/stance from a text's words does not require mastering book anatomy or every reason-finding clause, especially for messages without covers; helpful context only"
     },
@@ -15050,12 +14884,6 @@
       "prerequisiteId": "mt_SdIWVjzopp",
       "strength": "hard",
       "reason": "Naming specific bones builds on knowing the body has a skeleton that supports and protects"
-    },
-    {
-      "topicId": "mt_on7FHCDmi-",
-      "prerequisiteId": "mt_iodbOOmEQs",
-      "strength": "hard",
-      "reason": "Evaluating speaker builds on identifying speaker's evidence"
     },
     {
       "topicId": "mt_-OndzpVsrv",
@@ -15662,18 +15490,6 @@
       "prerequisiteId": "mt_SFOSbVnrJ8",
       "strength": "hard",
       "reason": "Applying the law of reflection and refraction requires both 'angle of incidence/reflection' and 'refraction' vocabulary"
-    },
-    {
-      "topicId": "mt_pis4novXWQ",
-      "prerequisiteId": "mt_82KKv0Fca3",
-      "strength": "soft",
-      "reason": "writing-craft terminology helps talk about revisions but is not needed to choose a clearer word or fix a tense"
-    },
-    {
-      "topicId": "mt_pis4novXWQ",
-      "prerequisiteId": "mt_HWYAspz-LK",
-      "strength": "soft",
-      "reason": "Evaluating and editing writing with teacher/peer support is enriched when the child can already independently notice where meaning is unclear — the self-critical reading skill makes the evaluation process more productive"
     },
     {
       "topicId": "mt_pis4novXWQ",
@@ -16739,12 +16555,6 @@
     },
     {
       "topicId": "mt_QwCjG9Pexc",
-      "prerequisiteId": "mt_0wUwxyBs5y",
-      "strength": "soft",
-      "reason": "'Commas After Introductory Elements' supports 'Apostrophes for shared ownership'"
-    },
-    {
-      "topicId": "mt_QwCjG9Pexc",
       "prerequisiteId": "mt_HdI1y5KsBl",
       "strength": "hard",
       "reason": "'Apostrophes for shared ownership' builds on 'Apostrophes for possession (age 7+)'"
@@ -16787,12 +16597,6 @@
     },
     {
       "topicId": "mt_QxsoqVUt6u",
-      "prerequisiteId": "mt_Ag9NSWJu-X",
-      "strength": "soft",
-      "reason": "Working effectively in groups draws on vocabulary like 'cooperate', 'compromise', and 'conflict'"
-    },
-    {
-      "topicId": "mt_QxsoqVUt6u",
       "prerequisiteId": "mt_FwI7q7DSIx",
       "strength": "hard",
       "reason": "Effective group work builds on turn-taking and sharing"
@@ -16817,12 +16621,6 @@
     },
     {
       "topicId": "mt_Qxyikkkzam",
-      "prerequisiteId": "mt_cB7hV8sw7X",
-      "strength": "hard",
-      "reason": "Writing extended arguments with acknowledged counterclaims and formal style requires the prior ability to produce coherent, organised writing appropriate to the task, purpose, and audience"
-    },
-    {
-      "topicId": "mt_Qxyikkkzam",
       "prerequisiteId": "mt_gMSFymQlrW",
       "strength": "soft",
       "reason": "Writing arguments benefits from reading skill of evaluating arguments and claims"
@@ -16844,12 +16642,6 @@
       "prerequisiteId": "mt_tn1rY9GbEZ",
       "strength": "hard",
       "reason": "Writing arguments with logically organised reasons, acknowledged counterclaims, and a formal concluding statement requires command of varied transitions, cohesive devices, and paragraph-linking strategies"
-    },
-    {
-      "topicId": "mt_Qxyikkkzam",
-      "prerequisiteId": "mt_v5DyOEpbbr",
-      "strength": "hard",
-      "reason": "Argument writing extends KS2 identifying audience and purpose"
     },
     {
       "topicId": "mt_-QY08-88rw",
@@ -17279,18 +17071,6 @@
     },
     {
       "topicId": "mt_RhntJz7p_6",
-      "prerequisiteId": "mt_h-z88yf9Pn",
-      "strength": "soft",
-      "reason": "Decision-making process applies vocabulary of 'ethical', 'consequence', and 'responsibility'"
-    },
-    {
-      "topicId": "mt_RhntJz7p_6",
-      "prerequisiteId": "mt_q7zxOloj_L",
-      "strength": "soft",
-      "reason": "PSD decision-making skills underpin strategy selection in Learning-to-Learn"
-    },
-    {
-      "topicId": "mt_RhntJz7p_6",
       "prerequisiteId": "mt_QR3vxbN1o4",
       "strength": "soft",
       "reason": "PSD decision-making processes transfer directly to Learning-to-Learn planning frameworks"
@@ -17300,12 +17080,6 @@
       "prerequisiteId": "mt_UHQfb-n-w3",
       "strength": "hard",
       "reason": "Decision-making process builds on understanding consequences"
-    },
-    {
-      "topicId": "mt_RioBUxHz1X",
-      "prerequisiteId": "mt_yBJyCfhtem",
-      "strength": "hard",
-      "reason": "Must know what nouns are before learning words that precede them"
     },
     {
       "topicId": "mt_r_ja_V9Q70",
@@ -17716,12 +17490,6 @@
       "reason": "Recalling bonds within 20 builds on fluency within 5"
     },
     {
-      "topicId": "mt_S3XMQOYt_D",
-      "prerequisiteId": "mt_k-V37x3zsF",
-      "strength": "hard",
-      "reason": "Evaluating author evidence builds on explaining author's evidence"
-    },
-    {
       "topicId": "mt_s6-6FYb5UQ",
       "prerequisiteId": "mt_9lN0SpKlEH",
       "strength": "hard",
@@ -17870,12 +17638,6 @@
       "prerequisiteId": "mt_SrmHaJXKrX",
       "strength": "hard",
       "reason": "Basic ice and snow knowledge is prerequisite to understanding states of matter and ice types"
-    },
-    {
-      "topicId": "mt_scBgiMKhG_",
-      "prerequisiteId": "mt_klyw-tdlhP",
-      "strength": "soft",
-      "reason": "Understanding that reading means making meaning is the English-domain grounding of the universal habit of noticing when you don't understand"
     },
     {
       "topicId": "mt_Sc_SorJhXW",
@@ -18044,12 +17806,6 @@
       "prerequisiteId": "mt_rQ2YJJi4uh",
       "strength": "soft",
       "reason": "Retrieving and summarising main ideas from multi-paragraph texts requires active self-monitoring comprehension — noticing when something doesn't make sense and re-reading to fix it"
-    },
-    {
-      "topicId": "mt_sMAcZW6vWM",
-      "prerequisiteId": "mt_VEwM7ClYYE",
-      "strength": "hard",
-      "reason": "Identifying main ideas from multiple paragraphs and summarising builds on the prior skill of discussing sequence of events and how information items are related in shorter texts"
     },
     {
       "topicId": "mt_sMAcZW6vWM",
@@ -18305,12 +18061,6 @@
     },
     {
       "topicId": "mt_sXRHr7tfS5",
-      "prerequisiteId": "mt_6eTZUwKQZr",
-      "strength": "soft",
-      "reason": "Building on others' contributions in discussion requires being able to articulate your own thinking — the self-explanation habit applied in a social context"
-    },
-    {
-      "topicId": "mt_sXRHr7tfS5",
       "prerequisiteId": "mt_S0hzjAeLSK",
       "strength": "hard",
       "reason": "Engaging listeners requires ability to articulate opinions"
@@ -18320,12 +18070,6 @@
       "prerequisiteId": "mt_wwdRhPyz6s",
       "strength": "soft",
       "reason": "Conversational skills provide foundation for evaluating viewpoints"
-    },
-    {
-      "topicId": "mt_sXRHr7tfS5",
-      "prerequisiteId": "mt_ZBMcX2oRor",
-      "strength": "soft",
-      "reason": "Reciting/presenting skills support engaging an audience"
     },
     {
       "topicId": "mt_sYpKWbq5ra",
@@ -18452,12 +18196,6 @@
       "prerequisiteId": "mt_EqXlZfB4jp",
       "strength": "hard",
       "reason": "Spelling with a range of prefixes requires 'prefix' and 'root word' vocabulary"
-    },
-    {
-      "topicId": "mt_T6nrrf2K43",
-      "prerequisiteId": "mt_FYK8m6eHQm",
-      "strength": "soft",
-      "reason": "Understanding suffix rules supports understanding affix patterns generally"
     },
     {
       "topicId": "mt_T6nrrf2K43",
@@ -18953,12 +18691,6 @@
     },
     {
       "topicId": "mt_tqgZH11cP5",
-      "prerequisiteId": "mt_0Rx1ISxXFE",
-      "strength": "soft",
-      "reason": "Cross-domain: global trade (Money & Finance) provides context for supply chains"
-    },
-    {
-      "topicId": "mt_tqgZH11cP5",
       "prerequisiteId": "mt_9gpUHWVKMR",
       "strength": "hard",
       "reason": "Must understand costs before seeing how supply chain stages add cost"
@@ -19031,9 +18763,8 @@
     },
     {
       "topicId": "mt_TU3BcLOgiV",
-      "prerequisiteId": "mt_69hFD2NgGe",
-      "strength": "hard",
-      "reason": "Understanding that feelings and actions are separate requires first being able to name and identify what you are feeling"
+      "prerequisiteId": "mt_LhkP_KKIRS",
+      "strength": "hard"
     },
     {
       "topicId": "mt_TU3BcLOgiV",
@@ -19166,12 +18897,6 @@
       "prerequisiteId": "mt_qeZYF6HZ4o",
       "strength": "soft",
       "reason": "Horizontal/vertical builds on positional vocabulary"
-    },
-    {
-      "topicId": "mt_u3OuIXqmAo",
-      "prerequisiteId": "mt_37QCuGOxFe",
-      "strength": "hard",
-      "reason": "Y5-6 homophones (affect/effect, practice/practise) build on the Y3-4 homophone programme"
     },
     {
       "topicId": "mt_u3Y3Tb-G_n",
@@ -19414,18 +19139,6 @@
       "reason": "Inferring and justifying inferences with text evidence requires the metacognitive habit of checking that the text makes sense as you read — a reader who doesn't self-monitor will miss the cues on which inference depends"
     },
     {
-      "topicId": "mt_ukLvUD8DFA",
-      "prerequisiteId": "mt_VEwM7ClYYE",
-      "strength": "soft",
-      "reason": "Drawing inferences about motivations is enriched by the prior ability to understand and discuss the sequence of events and connections between them — inference relies on understanding what happened and in what order"
-    },
-    {
-      "topicId": "mt_ukLvUD8DFA",
-      "prerequisiteId": "mt_WzOyJFKDIu",
-      "strength": "soft",
-      "reason": "Drawing inferences from complex texts requires academic vocabulary for reasoning about evidence and argument"
-    },
-    {
       "topicId": "mt_UKmtuAsSLN",
       "prerequisiteId": "mt_ahSqW_kK1b",
       "strength": "soft",
@@ -19624,12 +19337,6 @@
       "reason": "Constructing and interpreting food webs requires the food web diagram representation"
     },
     {
-      "topicId": "mt_urxvHF8Vds",
-      "prerequisiteId": "mt_2oswCNuapH",
-      "strength": "hard",
-      "reason": "'How stereotypes shape choices' builds on 'Stereotypes and Individual Differences'"
-    },
-    {
       "topicId": "mt_uSUqTjOl8m",
       "prerequisiteId": "mt_FNSeo9_T2Z",
       "strength": "soft",
@@ -19715,12 +19422,6 @@
     },
     {
       "topicId": "mt_UXMNnis3v3",
-      "prerequisiteId": "mt_iEXqN48w3x",
-      "strength": "soft",
-      "reason": "simple-interest calculation is a later optional extension, not required to explain a rate"
-    },
-    {
-      "topicId": "mt_UXMNnis3v3",
       "prerequisiteId": "mt_K8_RYIvrTV",
       "strength": "soft",
       "reason": "payment and account context"
@@ -19793,21 +19494,9 @@
     },
     {
       "topicId": "mt_v5DyOEpbbr",
-      "prerequisiteId": "mt_82KKv0Fca3",
-      "strength": "soft",
-      "reason": "Writing-craft vocabulary supports explaining form and tone choices; identifying audience and purpose, choosing an appropriate form and adjusting vocabulary, sentence length and formality do not require the complete rhetoric, voice, cohesion and style terminology inventory."
-    },
-    {
-      "topicId": "mt_v5DyOEpbbr",
       "prerequisiteId": "mt_86DyHo9zO3",
       "strength": "soft",
       "reason": "Formal/informal register awareness supports matching tone to audience and purpose"
-    },
-    {
-      "topicId": "mt_v5DyOEpbbr",
-      "prerequisiteId": "mt_9P9o6d0Qm3",
-      "strength": "hard",
-      "reason": "Identifying audience and purpose before writing builds on general planning skills; the step up is from planning content to strategically matching form and tone to audience"
     },
     {
       "topicId": "mt_v5DyOEpbbr",
@@ -19955,12 +19644,6 @@
     },
     {
       "topicId": "mt_vauULTecMH",
-      "prerequisiteId": "mt_82KKv0Fca3",
-      "strength": "soft",
-      "reason": "Developed narrative requires craft vocabulary including 'structure', 'voice', 'technique', and 'style'"
-    },
-    {
-      "topicId": "mt_vauULTecMH",
       "prerequisiteId": "mt_nDAcXoPa0c",
       "strength": "hard",
       "reason": "Developed narrative with settings/characters/plot builds on simple sequential narrative writing"
@@ -19994,36 +19677,6 @@
       "prerequisiteId": "mt_ZL9qVVnpwN",
       "strength": "soft",
       "reason": "Designing and testing a light/sound communication device offers an application of vibration knowledge; explaining vibrating sources and demonstrating that sound makes separate matter vibrate does not require the complete device design/build/test/improve operation."
-    },
-    {
-      "topicId": "mt_VEwM7ClYYE",
-      "prerequisiteId": "mt_aFvsj35QzC",
-      "strength": "soft",
-      "reason": "Understanding main topic and key details of informational texts supports discussing how items of information are related"
-    },
-    {
-      "topicId": "mt_VEwM7ClYYE",
-      "prerequisiteId": "mt_E5KC4AnRLW",
-      "strength": "hard",
-      "reason": "Retelling key details builds on Y1 key details and inference"
-    },
-    {
-      "topicId": "mt_VEwM7ClYYE",
-      "prerequisiteId": "mt_mLPEMpYb_R",
-      "strength": "soft",
-      "reason": "Listening comprehension supports understanding text structure"
-    },
-    {
-      "topicId": "mt_VEwM7ClYYE",
-      "prerequisiteId": "mt_sSQlLOnAow",
-      "strength": "hard",
-      "reason": "Sequence and central message build on Y1 story elements"
-    },
-    {
-      "topicId": "mt_VEwM7ClYYE",
-      "prerequisiteId": "mt_V-ldQp56bF",
-      "strength": "soft",
-      "reason": "Expressive reading supports comprehension of sequence and meaning"
     },
     {
       "topicId": "mt_VFsuftfvYM",
@@ -20333,7 +19986,7 @@
     },
     {
       "topicId": "mt_VtqvUORa8K",
-      "prerequisiteId": "mt_ZBMcX2oRor",
+      "prerequisiteId": "mt_w2_oralvis1",
       "strength": "soft",
       "reason": "Multimedia presentations builds on visual displays"
     },
@@ -20540,12 +20193,6 @@
       "prerequisiteId": "mt_QCWWmDMYZR",
       "strength": "hard",
       "reason": "Identifying logical connections between paragraphs builds on multi-paragraph main idea work"
-    },
-    {
-      "topicId": "mt_w4wKFP3jud",
-      "prerequisiteId": "mt_r8XnXwRA6g",
-      "strength": "soft",
-      "reason": "Cross-subject: understanding informational text connections (e.g. texts with charts/graphs) benefits from data representation literacy in maths"
     },
     {
       "topicId": "mt_W5euSyU2sO",
@@ -21164,12 +20811,6 @@
       "prerequisiteId": "mt_f_dMmvzxwo",
       "strength": "soft",
       "reason": "Defining academic words requires the ability to define words by category and attribute"
-    },
-    {
-      "topicId": "mt_wzUzVEBqJb",
-      "prerequisiteId": "mt_wRlf0g2MbB",
-      "strength": "hard",
-      "reason": "Understanding that others have perspectives and feelings requires the vocabulary of empathy and perspective"
     },
     {
       "topicId": "mt_x08z0N0HX8",
@@ -21926,12 +21567,6 @@
       "prerequisiteId": "mt_6eTZUwKQZr",
       "strength": "hard",
       "reason": "Asking 'why does this work?' requires first being able to explain what you know — interrogation builds on explanation"
-    },
-    {
-      "topicId": "mt_y8sicbhMci",
-      "prerequisiteId": "mt_tHtjfjjFrl",
-      "strength": "hard",
-      "reason": "Etymological spelling patterns extend the suffix and sound-spelling work from Y3"
     },
     {
       "topicId": "mt_y8-x0P5P9R",
@@ -22745,21 +22380,9 @@
     },
     {
       "topicId": "mt_zCUIJLdK_s",
-      "prerequisiteId": "mt_cB7hV8sw7X",
-      "strength": "hard",
-      "reason": "Writing well-structured informative/explanatory texts that examine a topic clearly requires the foundational ability to produce coherent, task/purpose-appropriate writing"
-    },
-    {
-      "topicId": "mt_zCUIJLdK_s",
       "prerequisiteId": "mt_tn1rY9GbEZ",
       "strength": "hard",
       "reason": "Writing informative/explanatory texts with logical organisation and clear development of ideas across sections requires the ability to use cohesive devices and transitions to create coherence at whole-text level"
-    },
-    {
-      "topicId": "mt_zCUIJLdK_s",
-      "prerequisiteId": "mt_v5DyOEpbbr",
-      "strength": "hard",
-      "reason": "Writing to explain requires understanding audience and purpose from KS2"
     },
     {
       "topicId": "mt_zd0YkB3xNj",
@@ -23363,6 +22986,56 @@
     {
       "topicId": "mt_qUGMyMYn9m",
       "prerequisiteId": "mt_h0CVtqI2xo",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w2_authreas",
+      "prerequisiteId": "mt_aFvsj35QzC",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w2_oralvis1",
+      "prerequisiteId": "mt_4A7FYmvVhA",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_sMAcZW6vWM",
+      "prerequisiteId": "mt_QCWWmDMYZR",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_ukLvUD8DFA",
+      "prerequisiteId": "mt_zlSoIKPyId",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_rKwE6w2V6G",
+      "prerequisiteId": "mt_UcmVDMgFGX",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_vauULTecMH",
+      "prerequisiteId": "mt_o8ciHks8t2",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt__KHQttMde3",
+      "prerequisiteId": "mt_xIoQJbQ0yP",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_4A7FYmvVhA",
+      "prerequisiteId": "mt_mB7DVai-Uf",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_ylFTYS80d1",
+      "prerequisiteId": "mt_ZBMcX2oRor",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_y8sicbhMci",
+      "prerequisiteId": "mt_p_jxNLdus4",
       "strength": "hard"
     }
   ]

@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -36,7 +37,7 @@ function verifyCulture(r){
 function verifyComplete(designs,alignments){
  const prefix=`${culture.source.catalogue}:ON-FSL-2013-G4-CORE-`,expectedKeys=catalogue.topics.map(t=>t.key).filter(k=>k.startsWith(prefix)).sort();assert.equal(expectedKeys.length,44,'retained Core4 catalogue identity');
  const rows=designs.flatMap(d=>d.records);assert.deepEqual(rows.map(x=>x.key).sort(),expectedKeys,'exact complete Core4 source set with no duplicates');
- const pairs=new Set();for(const d of designs)for(const row of d.records){assert.equal(row.disposition,'Full');assert.deepEqual(row.remainingConditions,[]);const ids=row.topicIds??row.contributions.map(x=>x.topicId);for(const id of ids)pairs.add(JSON.stringify([id,row.key]));for(const id of row.protocolIds??row.assessmentProtocols)assert.ok(Array.isArray(d.protocols)?d.protocols.some(p=>p.id===id):d.protocols[id],'real source protocol');}
+ const pairs=new Set();for(const d of designs)for(const row of d.records){assert.equal(row.disposition,'Full');assert.deepEqual(row.remainingConditions,[]);const ids=row.topicIds??row.contributions.map(x=>x.topicId);for(const id of ids)pairs.add(JSON.stringify([resolveTopic(id),row.key]));for(const id of row.protocolIds??row.assessmentProtocols)assert.ok(Array.isArray(d.protocols)?d.protocols.some(p=>p.id===id):d.protocols[id],'real source protocol');}
  const actual=new Set();for(const c of alignments)for(const k of c.standards.filter(k=>k.startsWith(prefix))){assert.deepEqual([c.scope,c.country,c.region,c.ageRangeStart,c.ageRangeEnd],['jurisdiction','CA','Ontario',9,10]);actual.add(JSON.stringify([c.topicId,k]));}assert.deepEqual(actual,pairs,'every Core4 association matches a reviewed contribution');
 }
 test('twelve French culture sources retain channel, own/other communities, outward contribution and whole-claim bindings',()=>verifyCulture(culture));

@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {resolveTopic} from './retired-topics.mjs';
 const read = n => JSON.parse(readFileSync(new URL(`../${n}`,import.meta.url),'utf8'));
 const report=read('reports/ncert-health-safety-alignment-2026-11-10.json');
 const protocols=read('reports/ncert-health-safety-protocols-2026-11-10.json');
@@ -620,10 +621,9 @@ function check(r,p,a,d) {
   for(const f of ['ageBand','printedGradeBand','sourceStageScope','selectedGradeView']) assert.deepEqual(row[f],b[f==='ageBand'?'age':f],`source metadata mismatch: ${f}`);
   for(const id of row.assessmentProtocols) assert.ok(p.protocols.some(x=>x.id===id));
   const l=ledger.records.find(x=>x.key===row.key);assert.equal(l.disposition,row.disposition);assert.equal(l.reviewReport,'ncert-health-safety-alignment-2026-11-10.json');
-  const w1Merges=read('reports/wave1-mathematics-retirements-2026-11-28.json').merges;
   for(const c of row.contributions) {
-   const tid=w1Merges[c.topicId]??c.topicId;
-   assert.equal(c.role,'component');if(tid===c.topicId)assert.equal(topics.get(tid)?.name,c.topicName);else assert.ok(topics.has(tid));
+   const tid=resolveTopic(c.topicId);
+   assert.equal(c.role,'component');assert.ok(topics.has(tid));
    expected.add(JSON.stringify([tid,...row.ageBand,row.key]));
   }
  }
@@ -643,7 +643,9 @@ function check(r,p,a,d) {
   assert.equal(c.after.topicId,c.before.topicId,'correction edge identity changed');
   assert.equal(c.after.prerequisiteId,c.before.prerequisiteId,'correction edge identity changed');
   assert.equal(c.before.strength,'hard');assert.equal(c.after.strength,'soft');
-  assert.deepEqual(d.dependencies.find(x=>x.topicId===c.after.topicId&&x.prerequisiteId===c.after.prerequisiteId),c.after,'registered dependency correction mismatch');
+  const edge = d.dependencies.find(x=>x.topicId===c.after.topicId&&x.prerequisiteId===c.after.prerequisiteId);
+  if (c.after.topicId==='mt_FwI7q7DSIx'&&c.after.prerequisiteId==='mt_NS5t-Jzlh8') assert.equal(edge,undefined,'Wave 2 removed over-late soft prereq');
+  else assert.deepEqual(edge,c.after,'registered dependency correction mismatch');
  }
  // Hygiene and the actual cooperative behaviors remain necessary.
  for(const [t,q] of [['mt_F62VTeHB4-','mt_EWiY8-opdd'],['mt_EWiY8-opdd','mt_vbbxnY7ZDT'],['mt_QxsoqVUt6u','mt_FwI7q7DSIx'],['mt_QxsoqVUt6u','mt_YbX3LD0Eca']]) assert.equal(d.dependencies.find(x=>x.topicId===t&&x.prerequisiteId===q)?.strength,'hard','kept safety/behavior path changed');

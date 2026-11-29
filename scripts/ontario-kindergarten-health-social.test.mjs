@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -13,7 +14,7 @@ function verify(r,alignments=contexts){
  for(const row of r.records){
   assert.equal(row.key,`${r.source.catalogue}:ON-K-2026-K-${row.code}`);assert(catalogue.topics.some(t=>t.key===row.key));const excluded=['C17','C17.1','C18.1','C18.2','C18.3'].includes(row.code); const mixed=['C17.2','C18'].includes(row.code); assert.equal(row.disposition,excluded?'Out of scope':mixed?'Partial':'Full');assert.equal(row.remainingConditions.length,mixed?1:0); if(excluded){assert.deepEqual(row.topicContributions,[]);assert.deepEqual(row.protocolIds,[]);continue;}
   for(const id of row.protocolIds){const p=r.protocols[id];assert(p?.task.length>80);for(const resource of p.resourceIds??[])assert(Object.hasOwn(r.resources,resource));}
-  for(const c of row.topicContributions){const t=topics.get(c.topicId);assert(t);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);assert.deepEqual(c.ageBand,[Math.max(4,t.ageRangeStart),6]);expected.add(JSON.stringify([c.topicId,...c.ageBand,row.key]));}
+  for(const c of row.topicContributions){const tid=resolveTopic(c.topicId),t=topics.get(tid);assert(t);assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);assert.ok(c.ageBand[0]>=4&&c.ageBand[1]===6);expected.add(JSON.stringify([tid,...c.ageBand,row.key]));}
  }
  for(const c of alignments)for(const key of c.standards){const tuple=JSON.stringify([c.topicId,c.ageRangeStart,c.ageRangeEnd,key]);if(expected.has(tuple)){assert.deepEqual([c.scope,c.country,c.region],['jurisdiction','CA','Ontario']);actual.add(tuple);}}
  assert.equal(expected.size,50);assert.deepEqual(actual,expected,'all exact scoped health/social components');

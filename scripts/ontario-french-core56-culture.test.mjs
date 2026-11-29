@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
@@ -41,7 +42,7 @@ function verify(r){
 function verifyComplete(designs,alignments){
  const selectedKeys=source.topics.map(x=>x.key).filter(k=>/ON-FSL-2013-G[456]-CORE-/.test(k)).sort();assert.equal(selectedKeys.length,132);
  const rows=designs.flatMap(x=>x.records);assert.deepEqual(rows.map(x=>x.key).sort(),selectedKeys,'exact complete Core source set');const keys=new Set(selectedKeys),pairs=new Set();
- for(const d of designs)for(const row of d.records){assert.equal(row.disposition,'Full');assert.deepEqual(row.remainingConditions,[]);for(const id of row.topicIds??row.contributions.map(c=>c.topicId))pairs.add(JSON.stringify([id,row.key]));for(const id of row.protocolIds??row.assessmentProtocols??row.performanceProtocolIds){assert.ok(Array.isArray(d.protocols)?d.protocols.some(x=>x.id===id):d.protocols[id],'actual source protocol');}}
+ for(const d of designs)for(const row of d.records){assert.equal(row.disposition,'Full');assert.deepEqual(row.remainingConditions,[]);for(const id of row.topicIds??row.contributions.map(c=>c.topicId))pairs.add(JSON.stringify([resolveTopic(id),row.key]));for(const id of row.protocolIds??row.assessmentProtocols??row.performanceProtocolIds){assert.ok(Array.isArray(d.protocols)?d.protocols.some(x=>x.id===id):d.protocols[id],'actual source protocol');}}
  const actual=new Set();for(const c of alignments)for(const k of c.standards){if(!keys.has(k))continue;const grade=Number(k.match(/-G([456])-CORE-/)[1]);assert.deepEqual([c.scope,c.country,c.region,c.ageRangeStart,c.ageRangeEnd],['jurisdiction','CA','Ontario',grade+5,grade+6]);actual.add(JSON.stringify([c.topicId,k]));}assert.deepEqual(actual,pairs,'all scoped Core contributions');
 }
 test('Core5–6 culture binds24 sources,54 whole contributions and actual regional French channels',()=>verify(report));

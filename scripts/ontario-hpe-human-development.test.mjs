@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -34,7 +35,7 @@ test('all19 human-development records retain exact source-specific tasks and con
   const alignments = read('data/curriculum-alignments.json').alignments;
   for (const row of rows) for (const c of row.topicContributions) {
     assert.equal(c.role, 'component');
-    assert.ok(alignments.some(a => a.topicId === c.topicId && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === row.grade + 5 && a.ageRangeEnd === row.grade + 6 && a.standards.includes(row.sourceKey)));
+    assert.ok(alignments.some(a => a.topicId === resolveTopic(c.topicId) && a.country === 'CA' && a.region === 'Ontario' && a.ageRangeStart === row.grade + 5 && a.ageRangeEnd === row.grade + 6 && a.standards.includes(row.sourceKey)));
   }
 });
 test('a valid puberty task cannot replace the actual Grade5 processes and whole-fit task', () => {

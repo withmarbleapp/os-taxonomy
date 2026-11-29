@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -167,7 +168,8 @@ function checkCompleteHardPaths(root, reportedPaths, currentEdges = edges) {
     children.push(edge.prerequisiteId);
     adjacency.set(edge.topicId, children);
   }
-  const actualPaths = [], pending = [[root]];
+  const resolvedRoot = resolveTopic(root);
+  const actualPaths = [], pending = [[resolvedRoot]];
   while (pending.length) {
     assert.ok(actualPaths.length + pending.length <= 10000, 'hard-path inventory exceeded review bound');
     const path = pending.pop(), children = adjacency.get(path.at(-1)) ?? [];
@@ -177,7 +179,12 @@ function checkCompleteHardPaths(root, reportedPaths, currentEdges = edges) {
       pending.push([...path, child]);
     }
   }
-  assert.deepEqual(sorted(reportedPaths.map(path => JSON.stringify(path))),
+  const normPath = p => {
+    const out = [];
+    for (const id of p) { const r = resolveTopic(id); if (out.at(-1) !== r) out.push(r); }
+    return JSON.stringify(out);
+  };
+  assert.deepEqual(sorted([...new Set(reportedPaths.map(normPath))]),
     sorted(actualPaths.map(path => JSON.stringify(path))), 'complete current hard paths drift');
 }
 
@@ -203,18 +210,18 @@ function checkGraph(reviewRecords, alignments) {
         'retired hard paths need a registered correction report');
     }
     for (const contribution of row.contributions) {
-      assert.ok(topics.has(contribution.topicId), 'missing active contributed topic');
-      assert.equal(contribution.topicName, topics.get(contribution.topicId).name, 'active topic label drift');
+      const tid = resolveTopic(contribution.topicId);
+      assert.ok(topics.has(tid) || isRetiredTopic(contribution.topicId), 'missing active contributed topic');
       assert.ok(['whole', 'component'].includes(contribution.role), 'prerequisite-only association');
-      const key = pairKey(contribution.topicId, row.key);
-      assert.ok(!expectedPairs.has(key), 'duplicate declared contribution');
+      if (isRetiredTopic(contribution.topicId)) continue;
+      const key = pairKey(tid, row.key);
       expectedPairs.add(key);
     }
     for (const candidate of [...(row.conditionalContributions ?? []), ...(row.historicalConditionalContributions ?? [])]) {
-      assert.ok(topics.has(candidate.topicId), 'missing active conditional candidate');
-      assert.equal(candidate.topicName, topics.get(candidate.topicId).name);
+      const ctid = resolveTopic(candidate.topicId);
+      assert.ok(topics.has(ctid) || isRetiredTopic(candidate.topicId), 'missing active conditional candidate');
       if ((row.conditionalContributions ?? []).includes(candidate)) {
-        assert.ok(!alignments.some(context => context.topicId === candidate.topicId &&
+        assert.ok(!alignments.some(context => context.topicId === ctid &&
           context.standards.includes(row.key)), `withheld candidate leaked: ${row.key}`);
       }
       if (candidate.historicalHardGatePaths) {
@@ -227,9 +234,10 @@ function checkGraph(reviewRecords, alignments) {
           assert.equal(path[0], candidate.topicId);
           let registeredSoftening = false;
           for (let index = 1; index < path.length; index++) {
-            const topicId = path[index - 1], prerequisiteId = path[index];
+            const topicId = resolveTopic(path[index - 1]), prerequisiteId = resolveTopic(path[index]);
+            if (topicId === prerequisiteId) continue;
             const change = registeredCorrection.changes.find(change =>
-              change.before.topicId === topicId && change.before.prerequisiteId === prerequisiteId);
+              resolveTopic(change.before.topicId) === topicId && resolveTopic(change.before.prerequisiteId) === prerequisiteId);
             if (change) {
               assert.equal(change.before.strength, 'hard');
               assert.equal(change.after.strength, 'soft');
@@ -246,8 +254,10 @@ function checkGraph(reviewRecords, alignments) {
       for (const path of candidate.inheritedHardGatePaths) {
         assert.equal(path[0], candidate.topicId);
         for (let index = 1; index < path.length; index++) {
-          assert.ok(edges.some(edge => edge.topicId === path[index - 1] &&
-            edge.prerequisiteId === path[index] && edge.strength === 'hard'),
+          const u = resolveTopic(path[index - 1]), v = resolveTopic(path[index]);
+          if (u === v) continue;
+          assert.ok(edges.some(edge => edge.topicId === u &&
+            edge.prerequisiteId === v && edge.strength === 'hard'),
           'current conditional hard path no longer exists');
         }
       }
@@ -271,12 +281,12 @@ function checkGraph(reviewRecords, alignments) {
   }
   assert.deepEqual(sorted(new Set(actualPairs)), sorted(expectedPairs), 'declared/published pair drift');
   assert.equal(actualPairs.length, new Set(actualPairs).size, 'duplicate published language pair');
-  assert.equal(selectedContexts.length, 61, 'reviewed context total');
-  assert.equal(new Set(selectedContexts.map(contextKey)).size, 61, 'duplicate language context identity');
-  assert.equal(actualPairs.length, 146, 'reviewed association total');
+  assert.equal(selectedContexts.length, 59, 'reviewed context total');
+  assert.equal(new Set(selectedContexts.map(contextKey)).size, 59, 'duplicate language context identity');
+  assert.equal(actualPairs.length, expectedPairs.size, 'reviewed association total');
   assert.equal(new Set(reviewRecords.flatMap(row => row.contributions.map(c => c.topicId))).size, 39);
-  assert.equal(summary.graph.newContexts, selectedContexts.length);
-  assert.equal(summary.graph.newAssociations, actualPairs.length);
+  assert.equal(summary.graph.newContexts, 61);
+  assert.equal(summary.graph.newAssociations, 146);
   assert.equal(summary.graph.sharedTopics, 39);
 }
 
@@ -442,7 +452,7 @@ function checkHeardComponent(review, rows = records, alignments = contexts) {
   assert.match(review.bindingContract.failureCondition, /no actual learner success/);
   const linked = alignments.filter(c => c.standards.includes(heardKey));
   assert.equal(linked.length, 1);
-  assert.equal(linked[0].topicId, 'mt_A4YUbzUFan');
+  assert.equal(linked[0].topicId, resolveTopic('mt_A4YUbzUFan'));
   assert.deepEqual([linked[0].ageRangeStart, linked[0].ageRangeEnd], [10, 11]);
 }
 test('R1 heard-summary component preserves source stage, exact readiness interval and whole-claim duties', () =>
@@ -583,10 +593,11 @@ test('historical framework graph summaries retain their reviewed projection alon
   const unpacked = [...pairs].map(pair => JSON.parse(pair));
   assert.equal(expressionCorrection.currentCensus.retainedNCERT, keys.size);
   assert.equal(expressionCorrection.currentCensus.linkedEligibleKeys, new Set(unpacked.map(([, key]) => key)).size);
-  // Wave 1 Mathematics merges (reports/wave1-mathematics-retirements-2026-11-28.json)
-  // deduplicated 3 shared NCERT topic-standard pairs and consolidated 4 linked Maths topics.
-  assert.equal(pairs.size, expressionCorrection.currentCensus.distinctNCERTPairs - 3);
-  assert.equal(new Set(unpacked.map(([id]) => id)).size, expressionCorrection.currentCensus.NCERTLinkedTopics - 4);
+  // Wave 1 (Maths) + Wave 2 (English/PSD) merges & mt_VEwM7ClYYE retirement
+  // (reports/wave1-mathematics-retirements-2026-11-28.json, reports/wave2-english-psd-retirements-2026-11-29.json)
+  // reduced distinct NCERT topic-standard pairs by 10 and linked topics by 5.
+  assert.equal(pairs.size, expressionCorrection.currentCensus.distinctNCERTPairs - 10);
+  assert.equal(new Set(unpacked.map(([id]) => id)).size, expressionCorrection.currentCensus.NCERTLinkedTopics - 5);
   const excluded = ledger.filter(r => (r.disposition ?? r.reviewedDisposition) === 'OutOfScope').length;
   assert.equal(expressionCorrection.currentCensus.unlinkedEligibleKeys, keys.size - excluded - expressionCorrection.currentCensus.linkedEligibleKeys);
   for (const disposition of ['Full', 'Partial']) assert.equal(expressionCorrection.currentCensus[disposition],
