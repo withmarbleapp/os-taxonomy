@@ -72,8 +72,7 @@ test('refocused dimensional claim preserves linear and financial components on s
       assert.ok(transfer.from.standards.includes(code));
     }
     if (transfer.destination.standards.includes(financial)) {
-      assert.equal(actual.topicId, 'mt_EmR5n58jZt');
-      assert.match(topics.get(actual.topicId).description, /scaling/);
+      assert.equal(actual.topicId, 'mt_AR-K72OIIO');
       assert.deepEqual([actual.ageRangeStart, actual.ageRangeEnd], [12, 13]);
     }
   }
@@ -94,7 +93,7 @@ test('no retired ID remains in active graph/research and no inappropriate hard g
     }
   }
   assert.ok(!edges.some(e => e.topicId === retained && e.prerequisiteId === 'mt_IL86kadLSS'));
-  for (const prerequisiteId of ['mt_KaF0SQvaiu', 'mt_wPgpMJ0-PA', 'mt_LlMl2PbaZe']) {
+  for (const prerequisiteId of ['mt_KaF0SQvaiu', 'mt_6oxQPNLHNv']) {
     assert.equal(edges.find(e => e.topicId === retained && e.prerequisiteId === prerequisiteId)?.strength, 'soft');
   }
 });

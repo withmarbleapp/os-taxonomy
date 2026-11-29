@@ -27,7 +27,23 @@
           "centrality": { "type": ["number", "null"] },
           "evidence": { "type": "array", "items": { "type": "string" } },
           "assessmentPrompt": { "type": ["string", "null"] },
-          "standards": { "type": "array", "items": { "type": "string" } }
+          "standards": { "type": "array", "items": { "type": "string" } },
+          "progression": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "object",
+              "required": ["id", "ageRangeStart", "ageRangeEnd", "scope"],
+              "properties": {
+                "id": { "type": "string", "minLength": 1 },
+                "ageRangeStart": { "type": "integer" },
+                "ageRangeEnd": { "type": "integer" },
+                "scope": { "type": "string", "minLength": 1 },
+                "evidence": { "type": "array", "items": { "type": "string" } }
+              },
+              "additionalProperties": false
+            }
+          }
         },
         "additionalProperties": false
       }

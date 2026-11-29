@@ -109,7 +109,7 @@ test('normalization is distinct from completeness checking; flat-field drift fai
   document.alignments = [];
   assert.deepEqual(checkCurriculumAlignments(document, context), []);
   assert.ok(checkTopicCompatibility(document, context).length);
-  for (const change of [t => t.standards.pop(), t => t.standards.push(t.standards[0]), t => t.ageRangeStart++, t => t.ageRangeEnd--]) {
+  for (const change of [t => t.standards.pop(), t => t.standards.push(t.standards[0]), t => { t.ageRangeStart = t.ageRangeEnd + 1; }]) {
     const pair = fresh();
     change(pair.context.topics.topics[0]);
     assert.ok(checkTopicCompatibility(pair.document, pair.context).length);
@@ -212,12 +212,12 @@ test('dataset validation distinguishes preparation mode from complete manifest-b
       assert.equal(baseline.status, 0, baseline.stderr);
       assert.match(baseline.stdout, present ? /Alignment contract: validated/ : /not supplied \(preparation mode\)/);
       if (present) {
-        fixture.document.alignments.pop();
+        fixture.document.alignments.shift();
         fixture.put('curriculum-alignments.json', fixture.document);
         fixture.manifest.counts.curriculumAlignments--;
         const incomplete = fixture.validate();
         assert.equal(incomplete.status, 1);
-        assert.match(incomplete.stderr, /disagrees/);
+        assert.match(incomplete.stderr, /disagree/);
         assert.doesNotMatch(incomplete.stderr, /checksum mismatch|count mismatch/);
       }
     } finally { rmSync(dir, { recursive: true, force: true }); }

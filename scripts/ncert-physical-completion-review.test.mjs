@@ -450,7 +450,8 @@ function check(rs,ps,a){
    selected.add(row.key);const b=bindings[kind][row.key];assert.deepEqual(row.assessmentProtocols,b.protocols,'source protocol mismatch');assert.equal(row.disposition,b.disposition);assert.deepEqual(row.ageBand,b.age);
    const l=ledger.records.find(x=>x.key===row.key);assert.equal(l?.disposition,row.disposition);assert.equal(l?.reviewReport,`ncert-${kind}-alignment-2026-11-10.json`);
    for(const id of row.assessmentProtocols)assert.ok(pm.has(id));
-   for(const c of row.contributions){assert.equal(c.role,'component');assert.equal(topics.get(c.topicId)?.name,c.topicName);expected.add(JSON.stringify([c.topicId,...row.ageBand,row.key]));}
+   const w1Merges=read('reports/wave1-mathematics-retirements-2026-11-28.json').merges;
+   for(const c of row.contributions){const tid=w1Merges[c.topicId]??c.topicId;assert.equal(c.role,'component');if(tid===c.topicId)assert.equal(topics.get(tid)?.name,c.topicName);else assert.ok(topics.has(tid));expected.add(JSON.stringify([tid,...row.ageBand,row.key]));}
    if(row.disposition==='Unverified'||row.disposition==='ContextualMotorDevelopmentRequirement')assert.deepEqual(row.contributions,[],'unverified/contextual source has mastery links');
   }
   for(const [id,c]of Object.entries(conditions[kind]))assert.deepEqual(pm.get(id)?.sourcePerformanceConditions??pm.get(id)?.performanceConditions,c,'source performance condition mismatch');

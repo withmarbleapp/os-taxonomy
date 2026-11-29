@@ -7,6 +7,8 @@ const root=path.resolve(import.meta.dirname,'..'), prefix='india-ncert-2017-evs-
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const report=JSON.parse(read(`reports/${prefix}-review.json`));
 const contexts=JSON.parse(read('data/curriculum-alignments.json')).alignments;
+const w1Merges=JSON.parse(read('reports/wave1-mathematics-retirements-2026-11-28.json')).merges;
+const resolveTopic=id=>w1Merges[id]??id;
 function check(r,cs,get=read){
  assert.equal(r.records.length,43);assert.deepEqual([3,4,5].map(g=>r.records.filter(x=>x.grade===g).length),[15,15,13]);
  assert.equal(r.sourceParentRollup,false);assert.equal(r.actualLearnerOrFieldworkPerformanceClaimed,false);
@@ -24,7 +26,7 @@ function check(r,cs,get=read){
   for(const ref of row.additionalPanels){const [file,anchor]=ref.split('#');assert.ok(get('reports/'+file).includes(`<a id="${anchor}"></a>`),'bounded actual additional panel resolves');}
   for(const c of row.contributions){
    assert.equal(c.role,'component');assert.ok(c.positiveOperation.length>60);assert.ok(c.ageRangeStart>=c.wholePathMinimum);assert.ok(c.ageRangeStart>=row.grade+5&&c.ageRangeEnd<=row.grade+6);
-   assert.ok(cs.some(x=>x.topicId===c.topicId&&x.country==='IN'&&x.scope==='jurisdiction'&&!x.region&&x.ageRangeStart===c.ageRangeStart&&x.ageRangeEnd===c.ageRangeEnd&&x.standards.includes(row.key)),'exact source component context');all.push([c.topicId,row.key,c.ageRangeStart,c.ageRangeEnd]);
+   assert.ok(cs.some(x=>x.topicId===resolveTopic(c.topicId)&&x.country==='IN'&&x.scope==='jurisdiction'&&!x.region&&x.ageRangeStart===c.ageRangeStart&&x.ageRangeEnd===c.ageRangeEnd&&x.standards.includes(row.key)),'exact source component context');all.push([c.topicId,row.key,c.ageRangeStart,c.ageRangeEnd]);
   }
  }
  assert.equal(all.length,93);assert.equal(crypto.createHash('sha256').update(JSON.stringify(all.sort())).digest('hex'),'9f305c30a6bc22b1145cec5b02ef7b8a6982b60deeb6f3dacd6be76dddc5a37c');
