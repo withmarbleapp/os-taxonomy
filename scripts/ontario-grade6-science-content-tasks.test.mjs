@@ -1,3 +1,4 @@
+import { resolveTopic, resolveSplit } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -65,7 +66,7 @@ function check(rows = ledger.expectations, electricalReport = programme, associa
     const protocol = report.protocols?.[row.protocolReference.slice('/protocols/'.length)];
     assert.ok(protocol?.codes?.includes(row.code), 'Missing source-bound Grade6 protocol');
     assert.deepEqual([...protocol.contributorIds].sort(), [...row.contributingTopicIds].sort(), 'Grade6 contributor mismatch');
-    for (const id of row.contributingTopicIds) assert.ok(associations.some(context => context.topicId === id && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 11 && context.ageRangeEnd === 12 && context.standards.includes(row.key)), 'Missing actual Grade6 source association');
+    for (const id of row.contributingTopicIds) assert.ok(associations.some(context => context.topicId === resolveSplit(id, row.key) && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 11 && context.ageRangeEnd === 12 && context.standards.includes(row.key)), 'Missing actual Grade6 source association');
     assert.deepEqual(protocol.remainingConditions, [], 'Unresolved Full protocol condition');
     if (Object.hasOwn(report, 'remainingConditions')) assert.deepEqual(report.remainingConditions, [], 'Unresolved Full report condition');
     assert.ok(protocol.actions?.length >= 4 && protocol.actions.every(value => typeof value === 'string' && value.trim()), 'Missing Grade6 task actions');
@@ -135,7 +136,7 @@ test('Grade6 electrical closures cannot lose an actual programme, protocol or co
   const report = structuredClone(programme); delete report.protocols['C2.4'];
   assert.throws(() => check(ledger.expectations, report), /Missing source-bound Grade6 protocol/);
   const associations = structuredClone(contexts);
-  associations.find(row => row.topicId === original.contributingTopicIds[0] && row.ageRangeStart === 11 && row.standards.includes(original.key)).standards = [];
+  associations.find(row => row.topicId === resolveTopic(original.contributingTopicIds[0]) && row.ageRangeStart === 11 && row.standards.includes(original.key)).standards = [];
   assert.throws(() => check(ledger.expectations, programme, associations), /Missing actual Grade6 source association/);
 });
 test('review membership cannot be removed by relabelling a reviewed closure historical', () => {

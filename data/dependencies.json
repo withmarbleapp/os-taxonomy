@@ -1,7 +1,7 @@
 {
   "version": "v1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 3843,
+  "edgeCount": 3805,
   "dependencies": [
     {
       "topicId": "mt__00ZSLnB7p",
@@ -142,12 +142,6 @@
       "reason": "Knight knowledge enriches understanding of King Arthur legends"
     },
     {
-      "topicId": "mt_0_K-GrKQpd",
-      "prerequisiteId": "mt_wUSbRt3-qw",
-      "strength": "soft",
-      "reason": "Interpreting cross-section diagrams of Earth builds on the skill of identifying 3-D shapes from 2-D representations"
-    },
-    {
       "topicId": "mt_0MfpLj0Uhb",
       "prerequisiteId": "mt_mLPEMpYb_R",
       "strength": "soft",
@@ -212,12 +206,6 @@
       "prerequisiteId": "mt_udgPy5oAvR",
       "strength": "hard",
       "reason": "Must understand basic economics (supply/demand, producers/consumers) before exploring international trade"
-    },
-    {
-      "topicId": "mt_0sELh0MYWb",
-      "prerequisiteId": "mt_6aJUzBYGNs",
-      "strength": "hard",
-      "reason": "DNA structure and replication depends on chromosomes and Mendelian inheritance"
     },
     {
       "topicId": "mt_0sR1xhrn7W",
@@ -887,7 +875,7 @@
     },
     {
       "topicId": "mt_2b6CB0w3Yx",
-      "prerequisiteId": "mt_ahSqW_kK1b",
+      "prerequisiteId": "mt_w3_dissovoc",
       "strength": "hard",
       "reason": "Separating mixtures by filtering, sieving, and evaporating requires all three separation process terms"
     },
@@ -905,13 +893,13 @@
     },
     {
       "topicId": "mt_2bnXrfS4Iq",
-      "prerequisiteId": "mt_NzCNuABT3E",
+      "prerequisiteId": "mt_w3_elecvoc1",
       "strength": "hard",
       "reason": "Understanding current as charge flow and voltage as energy per charge requires these exact technical terms"
     },
     {
       "topicId": "mt_2bnXrfS4Iq",
-      "prerequisiteId": "mt_NzNLYDb9CZ",
+      "prerequisiteId": "mt_loYPGHJ8lm",
       "strength": "hard",
       "reason": "Understanding current and voltage as quantities requires the ability to read circuit diagrams with standard symbols, established at KS2"
     },
@@ -1163,7 +1151,7 @@
     },
     {
       "topicId": "mt_2R3xRpYhMa",
-      "prerequisiteId": "mt_2x-EwdBsgl",
+      "prerequisiteId": "mt_4k3HGahK2k",
       "strength": "hard",
       "reason": "KS3 recreational drugs (mechanisms, categories) extends KS2 recognition that drugs and lifestyle affect health"
     },
@@ -1192,10 +1180,9 @@
       "reason": "Must understand forces change motion before relating speed to energy"
     },
     {
-      "topicId": "mt_-2VNlwAR5z",
+      "topicId": "mt_FVERuBoCD1",
       "prerequisiteId": "mt_4MFUAsbx_6",
-      "strength": "hard",
-      "reason": "Drawing ray diagrams requires measuring angles accurately with a protractor — the core skill in mt_4MFUAsbx_6"
+      "strength": "hard"
     },
     {
       "topicId": "mt_2VR963szuk",
@@ -1216,19 +1203,13 @@
       "reason": "Measuring time helps illustrate unit relations; operating a timer is not necessary to understand 60 minutes per hour and 24 hours per day."
     },
     {
-      "topicId": "mt_2x-EwdBsgl",
-      "prerequisiteId": "mt_4k3HGahK2k",
-      "strength": "soft",
-      "reason": "Enrichment knowledge of lifestyle choices and health supports formal curriculum study of diet/exercise/lifestyle impact"
-    },
-    {
-      "topicId": "mt_2x-EwdBsgl",
+      "topicId": "mt_4k3HGahK2k",
       "prerequisiteId": "mt_BX4D8cCFtQ",
-      "strength": "hard",
-      "reason": "Must know circulatory system before understanding how diet and exercise affect it"
+      "strength": "soft",
+      "reason": "Must know circulatory system before understanding how diet and exercise affect it (Softened in Wave 3 so younger learners are not blocked by a later-starting prerequisite.)"
     },
     {
-      "topicId": "mt_2x-EwdBsgl",
+      "topicId": "mt_4k3HGahK2k",
       "prerequisiteId": "mt_E1wR8IfCV6",
       "strength": "hard",
       "reason": "Must understand nutrition before evaluating impact of diet on health"
@@ -1642,10 +1623,9 @@
       "reason": "Plotting linear graphs requires understanding what y = mx + c represents"
     },
     {
-      "topicId": "mt_3v0VNkwquK",
+      "topicId": "mt_lutxvMlkwS",
       "prerequisiteId": "mt_L1469gt34A",
-      "strength": "hard",
-      "reason": "Must know basic survival needs before investigating specific plant growth conditions"
+      "strength": "hard"
     },
     {
       "topicId": "mt_3VmBdlAeOZ",
@@ -1865,7 +1845,7 @@
     },
     {
       "topicId": "mt_4IVWRAZoNC",
-      "prerequisiteId": "mt_1J5fwxNDxL",
+      "prerequisiteId": "mt_w3_lifecycl",
       "strength": "hard",
       "reason": "Describing unique and diverse life cycles requires metamorphosis, gestation, larva, pupa vocabulary"
     },
@@ -2039,7 +2019,7 @@
     },
     {
       "topicId": "mt_4V-vYhFUcm",
-      "prerequisiteId": "mt_LQt4vnKeB4",
+      "prerequisiteId": "mt_w3_astrovoc",
       "strength": "hard",
       "reason": "Explaining moon phases requires 'lunar phases', 'waxing', 'waning', and 'eclipse' vocabulary"
     },
@@ -2218,19 +2198,13 @@
       "reason": "Trade records were kept by scribes — literacy supports economic understanding"
     },
     {
-      "topicId": "mt_5PgQB0QkWi",
+      "topicId": "mt_ArVBEpMAPk",
       "prerequisiteId": "mt_7VrR1GzhrN",
       "strength": "hard",
       "reason": "Must draw conclusions and make predictions before using results to set up further tests"
     },
     {
-      "topicId": "mt_5PgQB0QkWi",
-      "prerequisiteId": "mt_ArVBEpMAPk",
-      "strength": "hard",
-      "reason": "Must plan enquiries independently before designing follow-up investigations from predictions"
-    },
-    {
-      "topicId": "mt_5PgQB0QkWi",
+      "topicId": "mt_ArVBEpMAPk",
       "prerequisiteId": "mt_hbe_kdE_7C",
       "strength": "soft",
       "reason": "Using test results to make predictions and set up further tests is the science form of the universal generalisation habit — describing a pattern as a rule and testing it further"
@@ -2489,7 +2463,7 @@
     },
     {
       "topicId": "mt_6N-4TqCleR",
-      "prerequisiteId": "mt_SdIWVjzopp",
+      "prerequisiteId": "mt_g4YSiOCS8g",
       "strength": "hard",
       "reason": "Understanding muscle pairs builds on knowing muscles attached to bones allow movement"
     },
@@ -2638,31 +2612,24 @@
       "reason": "Must know basic plant structure before learning about function of each part"
     },
     {
-      "topicId": "mt_6Z42wJaKYG",
+      "topicId": "mt_gTDqxYkLs9",
       "prerequisiteId": "mt_fKwgN61ttR",
       "strength": "soft",
       "reason": "Enrichment knowledge of fossils revealing ancient environments supports formal analysis of fossil data"
     },
     {
-      "topicId": "mt_6Z42wJaKYG",
+      "topicId": "mt_gTDqxYkLs9",
       "prerequisiteId": "mt_lWqmKn5Jvr",
-      "strength": "soft",
-      "reason": "Interpreting fossil data as evidence of past organisms benefits from fossil record and extinction vocabulary"
-    },
-    {
-      "topicId": "mt_6Z42wJaKYG",
-      "prerequisiteId": "mt_mwirOvigWD",
       "strength": "hard",
-      "reason": "Must understand fossil formation in rocks before interpreting fossil data for evidence of past life"
+      "reason": "Recognising that living things have changed over time and fossils provide evidence requires evolution and fossil record vocabulary"
     },
     {
-      "topicId": "mt_6Z42wJaKYG",
-      "prerequisiteId": "mt_r8XnXwRA6g",
-      "strength": "soft",
-      "reason": "Analysing fossil record data using bar charts depends on scaled bar graph construction skills from Math"
+      "topicId": "mt_gTDqxYkLs9",
+      "prerequisiteId": "mt_iycQEai3dK",
+      "strength": "hard"
     },
     {
-      "topicId": "mt_6Z42wJaKYG",
+      "topicId": "mt_gTDqxYkLs9",
       "prerequisiteId": "mt_Sa48W7KXB5",
       "strength": "soft",
       "reason": "Understanding living vs dead supports interpreting fossil evidence"
@@ -2777,7 +2744,7 @@
     },
     {
       "topicId": "mt_7hB8s5eOP1",
-      "prerequisiteId": "mt_fhqBH9scsU",
+      "prerequisiteId": "mt_bABr-c2DfV",
       "strength": "hard",
       "reason": "The cell-to-organism hierarchy builds on understanding that different cell types exist"
     },
@@ -3730,7 +3697,7 @@
     },
     {
       "topicId": "mt_A1Xfu5p5KT",
-      "prerequisiteId": "mt_1J5fwxNDxL",
+      "prerequisiteId": "mt_w3_lifecycl",
       "strength": "hard",
       "reason": "Comparing life cycles of mammals, amphibians, insects, and birds requires metamorphosis vocabulary"
     },
@@ -3880,7 +3847,7 @@
     },
     {
       "topicId": "mt_AB-TEMXSGJ",
-      "prerequisiteId": "mt_fI-8iqf_Id",
+      "prerequisiteId": "mt_go5i87u2b9",
       "strength": "soft",
       "reason": "Climate as long-term patterns benefits from knowing seasonal patterns"
     },
@@ -4143,16 +4110,16 @@
       "reason": "Composing multimodal texts draws on knowing how images add meaning (re-pointed)"
     },
     {
-      "topicId": "mt_AigeWFgWIo",
+      "topicId": "mt_HveO1bOXpJ",
       "prerequisiteId": "mt_YB0qF5KX9C",
       "strength": "soft",
       "reason": "'Human impact on environments' supports 'Sustainability as a design criterion'"
     },
     {
-      "topicId": "mt_AigeWFgWIo",
+      "topicId": "mt_HveO1bOXpJ",
       "prerequisiteId": "mt_Z5-fSCOBep",
       "strength": "hard",
-      "reason": "'Sustainability as a design criterion' builds on 'Simple Design Problems'"
+      "reason": "Must define a design problem before generating and comparing multiple solutions"
     },
     {
       "topicId": "mt_aivrWs6jrS",
@@ -4321,12 +4288,6 @@
       "prerequisiteId": "mt_KA5j5OeGvw",
       "strength": "soft",
       "reason": "Resilience benefits from understanding emotions influence decisions"
-    },
-    {
-      "topicId": "mt_AN2kJE6I0s",
-      "prerequisiteId": "mt_EXO1bJ3G_v",
-      "strength": "soft",
-      "reason": "KS3 acids/pH and carbonic acid chemistry underpins the ocean acidification mechanism that dissolves coral skeletons"
     },
     {
       "topicId": "mt_AN2kJE6I0s",
@@ -4504,15 +4465,8 @@
     },
     {
       "topicId": "mt_auVZZEuXjs",
-      "prerequisiteId": "mt_1JFUNQDwAJ",
-      "strength": "soft",
-      "reason": "Describing physical properties of materials uses solid/liquid/gas vocabulary introduced in the states of matter LANGUAGE node"
-    },
-    {
-      "topicId": "mt_auVZZEuXjs",
-      "prerequisiteId": "mt_ZAJvTcroFO",
-      "strength": "hard",
-      "reason": "Must name materials before describing their properties"
+      "prerequisiteId": "mt_5r47Pvstyn",
+      "strength": "hard"
     },
     {
       "topicId": "mt_AvJMWQbDsr",
@@ -4552,7 +4506,7 @@
     },
     {
       "topicId": "mt_AvrQauS_zX",
-      "prerequisiteId": "mt_GBY8enpzO0",
+      "prerequisiteId": "mt_w3_namforce",
       "strength": "hard",
       "reason": "Explaining gravity requires the force vocabulary: gravity, weight, non-contact force"
     },
@@ -4893,16 +4847,10 @@
       "reason": "Understanding subordination needed for clause/subordinate clause terms"
     },
     {
-      "topicId": "mt_B8lX8OCzGu",
+      "topicId": "mt_IY3KwGLZgk",
       "prerequisiteId": "mt_8VA40Tumth",
       "strength": "soft",
       "reason": "Understanding structures supporting survival helps justify classification by specific characteristics"
-    },
-    {
-      "topicId": "mt_B8lX8OCzGu",
-      "prerequisiteId": "mt_IY3KwGLZgk",
-      "strength": "hard",
-      "reason": "Must know the broad classification groups before giving reasoned justifications for classification"
     },
     {
       "topicId": "mt_bABr-c2DfV",
@@ -5458,12 +5406,6 @@
     },
     {
       "topicId": "mt_BX4D8cCFtQ",
-      "prerequisiteId": "mt_g_M4Vh_pK7",
-      "strength": "soft",
-      "reason": "Enrichment knowledge of 4-chamber heart and double loop supports formal curriculum study of circulatory system"
-    },
-    {
-      "topicId": "mt_BX4D8cCFtQ",
       "prerequisiteId": "mt_K8DJzqbksM",
       "strength": "hard",
       "reason": "Identifying and naming parts of the circulatory system requires circulatory system vocabulary: artery, vein, capillary, blood vessel"
@@ -5685,7 +5627,7 @@
     },
     {
       "topicId": "mt_CBXBu5e4Iv",
-      "prerequisiteId": "mt_NzNLYDb9CZ",
+      "prerequisiteId": "mt_loYPGHJ8lm",
       "strength": "soft",
       "reason": "'Drawing circuits with proper symbols' supports 'Communicating design processes'"
     },
@@ -5808,12 +5750,6 @@
       "prerequisiteId": "mt_nIl1kKZHsk",
       "strength": "soft",
       "reason": "Reflection on patterns benefits from understanding cultural context"
-    },
-    {
-      "topicId": "mt_cEzX5r7kp0",
-      "prerequisiteId": "mt_1wxwg782yX",
-      "strength": "hard",
-      "reason": "Must observe parent-offspring resemblance before analysing inherited traits with data"
     },
     {
       "topicId": "mt_cEzX5r7kp0",
@@ -6038,19 +5974,13 @@
       "reason": "Exploratory micro-habitats knowledge enriches curriculum habitats topic"
     },
     {
-      "topicId": "mt_cMmG8VLbAp",
-      "prerequisiteId": "mt_5_kErPeeNu",
-      "strength": "hard",
-      "reason": "Must understand glaciers and ice sheets before the broader cryosphere concept"
-    },
-    {
-      "topicId": "mt_cMmG8VLbAp",
+      "topicId": "mt_5_kErPeeNu",
       "prerequisiteId": "mt_fhqVdj4BYr",
       "strength": "soft",
       "reason": "Water cycle understanding enriches the cryosphere-water system topic (Weather 7-9 -> Polar 9-11)"
     },
     {
-      "topicId": "mt_cMmG8VLbAp",
+      "topicId": "mt_5_kErPeeNu",
       "prerequisiteId": "mt_g1qgxmlJQ2",
       "strength": "soft",
       "reason": "Ocean connections enrich the water system perspective"
@@ -6362,18 +6292,6 @@
       "reason": "Identifying similarities, differences, and changes in scientific data is the science form of the universal pattern-and-structure recognition habit"
     },
     {
-      "topicId": "mt_cxJRc15osy",
-      "prerequisiteId": "mt_lp1eTsQen7",
-      "strength": "soft",
-      "reason": "Basic needs (exercise keeps heart strong) connects to knowing the heart pumps blood"
-    },
-    {
-      "topicId": "mt_cxJRc15osy",
-      "prerequisiteId": "mt_tiPyEkm4cU",
-      "strength": "soft",
-      "reason": "Basic needs (body needs air) connects to knowing about breathing and lungs"
-    },
-    {
       "topicId": "mt_CyV7crZ8hl",
       "prerequisiteId": "mt_b6kZgqolEd",
       "strength": "hard",
@@ -6392,37 +6310,37 @@
       "reason": "KS3 heating/cooling curves and particle-level explanation extends KS2 observation that materials change state at specific temperatures"
     },
     {
-      "topicId": "mt_D4lyx0iYyB",
+      "topicId": "mt_kDKo4lxRKi",
       "prerequisiteId": "mt_0zqOTjjW2k",
       "strength": "soft",
       "reason": "Arctic and desert are contrasting extreme environments, each enriches understanding of the other"
     },
     {
-      "topicId": "mt_D4lyx0iYyB",
+      "topicId": "mt_kDKo4lxRKi",
       "prerequisiteId": "mt_7OJjLOl0fz",
-      "strength": "soft",
-      "reason": "Animals of the World polar topic builds on knowing specific polar animals (Polar Regions 5-7 -> Animals 7-9)"
+      "strength": "hard",
+      "reason": "Must know polar animals before learning how they are adapted"
     },
     {
-      "topicId": "mt_D4lyx0iYyB",
+      "topicId": "mt_kDKo4lxRKi",
       "prerequisiteId": "mt_9EoS35vaYB",
       "strength": "soft",
       "reason": "Polar animals share adaptation concepts with ocean animal adaptations (blubber, streamlining)"
     },
     {
-      "topicId": "mt_D4lyx0iYyB",
+      "topicId": "mt_kDKo4lxRKi",
       "prerequisiteId": "mt_aO018DkCun",
       "strength": "soft",
       "reason": "Arctic vs Antarctic distinction enriches Animals of the World polar topic"
     },
     {
-      "topicId": "mt_D4lyx0iYyB",
+      "topicId": "mt_kDKo4lxRKi",
       "prerequisiteId": "mt_pwo81ls_J-",
       "strength": "hard",
       "reason": "Arctic camouflage (white coats) builds on understanding of camouflage"
     },
     {
-      "topicId": "mt_D4lyx0iYyB",
+      "topicId": "mt_kDKo4lxRKi",
       "prerequisiteId": "mt_v3Vz_Pgjjv",
       "strength": "hard",
       "reason": "Polar animals builds on knowing animals live everywhere including cold places"
@@ -6518,22 +6436,15 @@
       "reason": "Climate change understanding benefits from knowing Sun drives weather"
     },
     {
-      "topicId": "mt_DbXWivdJFB",
+      "topicId": "mt_I047mKeeaq",
       "prerequisiteId": "mt_13CtLTcWUB",
-      "strength": "soft",
-      "reason": "Carnivore/herbivore classification helps understand why animals have different teeth"
+      "strength": "soft"
     },
     {
-      "topicId": "mt_DbXWivdJFB",
-      "prerequisiteId": "mt_I047mKeeaq",
-      "strength": "soft",
-      "reason": "Enrichment knowledge of four tooth types supports formal curriculum study of teeth and their functions"
-    },
-    {
-      "topicId": "mt_DbXWivdJFB",
+      "topicId": "mt_I047mKeeaq",
       "prerequisiteId": "mt_Ruk2-lyGPZ",
-      "strength": "hard",
-      "reason": "Must know digestive system before studying teeth as the first stage of digestion"
+      "strength": "soft",
+      "reason": "Must know digestive system before studying teeth as the first stage of digestion (Softened in Wave 3 so younger learners are not blocked by a later-starting prerequisite.)"
     },
     {
       "topicId": "mt_DCelLx_H1A",
@@ -6594,12 +6505,6 @@
       "prerequisiteId": "mt_uM6q_KBWKy",
       "strength": "soft",
       "reason": "Capitalising proper names helps explain why a derived adjective keeps the capital"
-    },
-    {
-      "topicId": "mt_deexfCHU9m",
-      "prerequisiteId": "mt_e6PP4ip39V",
-      "strength": "soft",
-      "reason": "Understanding organism-habitat relationships supports understanding human impact on environments"
     },
     {
       "topicId": "mt_d-EKO-pKkP",
@@ -7082,12 +6987,6 @@
       "reason": "Synonym and antonym work builds on shades of meaning; learners must distinguish intensity gradations before systematically relating words through synonym/antonym relationships"
     },
     {
-      "topicId": "mt_e6PP4ip39V",
-      "prerequisiteId": "mt_L1469gt34A",
-      "strength": "hard",
-      "reason": "Must understand organism needs before modelling needs-habitat relationships"
-    },
-    {
       "topicId": "mt_E7avIa-tcE",
       "prerequisiteId": "mt_szw1Ln490b",
       "strength": "hard",
@@ -7158,18 +7057,6 @@
       "prerequisiteId": "mt_Bztatrv-_v",
       "strength": "hard",
       "reason": "Predator-prey adaptations are formalized in the adaptation framework"
-    },
-    {
-      "topicId": "mt_EaWjCyn8W2",
-      "prerequisiteId": "mt_D4lyx0iYyB",
-      "strength": "hard",
-      "reason": "Polar adaptations are key examples for understanding adaptation categories"
-    },
-    {
-      "topicId": "mt_EaWjCyn8W2",
-      "prerequisiteId": "mt_LRzjbo1Fn6",
-      "strength": "soft",
-      "reason": "Animal adaptations topic parallels and enriches curriculum adaptation/evolution concept"
     },
     {
       "topicId": "mt_EaWjCyn8W2",
@@ -7346,12 +7233,6 @@
       "reason": "Evaluating Mars mission challenges depends on knowing key milestones in human space exploration"
     },
     {
-      "topicId": "mt_EIbltgXRWR",
-      "prerequisiteId": "mt_v9uYnIY5-B",
-      "strength": "soft",
-      "reason": "Mars/SETI/Fermi paradox analysis depends on understanding the scale of the universe"
-    },
-    {
       "topicId": "mt_EiI2PPWPHJ",
       "prerequisiteId": "mt_e3-_toGuWf",
       "strength": "soft",
@@ -7521,12 +7402,6 @@
     },
     {
       "topicId": "mt_EQQWKz03P8",
-      "prerequisiteId": "mt_iYOcfzFqMw",
-      "strength": "hard",
-      "reason": "Greenhouse radiation physics provides the energy imbalance context that drives differential heating and global circulation"
-    },
-    {
-      "topicId": "mt_EQQWKz03P8",
       "prerequisiteId": "mt_-YYnLLIZh5",
       "strength": "hard",
       "reason": "Greenhouse radiation physics depends on sun as driver of weather"
@@ -7584,12 +7459,6 @@
       "prerequisiteId": "mt_Mp_CpVK6e-",
       "strength": "hard",
       "reason": "Coral reef bleaching and ocean acidification depends on understanding thermohaline circulation and ocean heat dynamics"
-    },
-    {
-      "topicId": "mt_EXO1bJ3G_v",
-      "prerequisiteId": "mt_NPTjGJIyb3",
-      "strength": "hard",
-      "reason": "Coral reef crisis as a case study in ecosystem collapse connects to broader trophic cascade and food web disruption"
     },
     {
       "topicId": "mt_EXO1bJ3G_v",
@@ -7868,12 +7737,6 @@
       "reason": "Recognising factor pairs at Y4 is prerequisite to systematically finding all factor pairs"
     },
     {
-      "topicId": "mt_fhqBH9scsU",
-      "prerequisiteId": "mt_bABr-c2DfV",
-      "strength": "hard",
-      "reason": "Comparing plant and animal cells requires knowing the components found in each"
-    },
-    {
       "topicId": "mt_fhqVdj4BYr",
       "prerequisiteId": "mt_IhWzO4sQPg",
       "strength": "hard",
@@ -7910,13 +7773,7 @@
       "reason": "'Childhood then and now' builds on 'My family and our places'"
     },
     {
-      "topicId": "mt_fI-8iqf_Id",
-      "prerequisiteId": "mt_go5i87u2b9",
-      "strength": "soft",
-      "reason": "Seasons/weather patterns parallels curriculum four seasons topic"
-    },
-    {
-      "topicId": "mt_fI-8iqf_Id",
+      "topicId": "mt_go5i87u2b9",
       "prerequisiteId": "mt_jc9k_HJQGd",
       "strength": "soft",
       "reason": "Seasons benefit from weather vocabulary"
@@ -7965,9 +7822,8 @@
     },
     {
       "topicId": "mt_fk33IEGP-T",
-      "prerequisiteId": "mt_K0mZxY2AM8",
-      "strength": "soft",
-      "reason": "Prior comparison of sunrise and sunset at different times of year supplies an additional Sun-pattern case for comparison; completing the annual daylight / seasonal relationship is not required for daily sky or Moon-pattern observations."
+      "prerequisiteId": "mt_go5i87u2b9",
+      "strength": "soft"
     },
     {
       "topicId": "mt_fkcxpeYP85",
@@ -8253,27 +8109,9 @@
     },
     {
       "topicId": "mt_FuVEZ1Ac9s",
-      "prerequisiteId": "mt_mKNmXqz_Oo",
-      "strength": "soft",
-      "reason": "KS3 natural selection provides the mechanism that drives both sides of an evolutionary arms race"
-    },
-    {
-      "topicId": "mt_FuVEZ1Ac9s",
-      "prerequisiteId": "mt_mqQ-DtH5m-",
-      "strength": "soft",
-      "reason": "Advanced biomechanical analysis depends on understanding what fossil evidence can and cannot preserve"
-    },
-    {
-      "topicId": "mt_FuVEZ1Ac9s",
       "prerequisiteId": "mt_rOqo-8GeKt",
       "strength": "hard",
       "reason": "Mutation is the ultimate source of heritable variation — understanding this grounds the mechanism of natural selection"
-    },
-    {
-      "topicId": "mt_FuVEZ1Ac9s",
-      "prerequisiteId": "mt_YNrrNE23dZ",
-      "strength": "soft",
-      "reason": "KS3 natural selection underpins kin selection, sexual selection, and behavioural game theory as extensions of the same mechanism"
     },
     {
       "topicId": "mt_WsM4EmdOLe",
@@ -8438,20 +8276,8 @@
       "reason": "Must compare animal body structures before learning about skeleton/muscle system specifically"
     },
     {
-      "topicId": "mt_g4YSiOCS8g",
-      "prerequisiteId": "mt_SdIWVjzopp",
-      "strength": "soft",
-      "reason": "Enrichment knowledge of skeleton and muscles supports formal curriculum study of skeletons for support, protection, movement"
-    },
-    {
       "topicId": "mt_-G6erQvLig",
-      "prerequisiteId": "mt_0_K-GrKQpd",
-      "strength": "soft",
-      "reason": "Interpreting maps of Earth surface features is enriched by understanding cross-section views of geological strata and layers"
-    },
-    {
-      "topicId": "mt_-G6erQvLig",
-      "prerequisiteId": "mt_bqL8DD1SbV",
+      "prerequisiteId": "mt_NYA50DFcOO",
       "strength": "hard",
       "reason": "Interpreting patterns of Earth's geological features requires rock type and erosion vocabulary"
     },
@@ -8697,15 +8523,14 @@
     },
     {
       "topicId": "mt_GheLsWvrJ4",
-      "prerequisiteId": "mt_bqL8DD1SbV",
+      "prerequisiteId": "mt_NYA50DFcOO",
       "strength": "hard",
       "reason": "Identifying evidence in rock formations and fossil layers requires sediment, strata, and fossil vocabulary"
     },
     {
       "topicId": "mt_GheLsWvrJ4",
-      "prerequisiteId": "mt_mwirOvigWD",
-      "strength": "hard",
-      "reason": "Must understand fossil formation before interpreting fossil patterns in rock layers"
+      "prerequisiteId": "mt_iycQEai3dK",
+      "strength": "hard"
     },
     {
       "topicId": "mt_GheLsWvrJ4",
@@ -8798,31 +8623,25 @@
       "reason": "Noticing that light is reflected from surfaces requires 'reflect' vocabulary"
     },
     {
-      "topicId": "mt_Gm12BzcCfX",
-      "prerequisiteId": "mt_AB-TEMXSGJ",
-      "strength": "soft",
-      "reason": "Weather vs climate parallels curriculum distinguishing weather from climate"
-    },
-    {
-      "topicId": "mt_Gm12BzcCfX",
+      "topicId": "mt_AB-TEMXSGJ",
       "prerequisiteId": "mt_NYsz6QgaaE",
-      "strength": "hard",
-      "reason": "Must understand seasonal weather patterns before distinguishing weather from climate across regions"
+      "strength": "soft",
+      "reason": "Must understand seasonal weather patterns before distinguishing weather from climate across regions (Softened in Wave 3 so younger learners are not blocked by a later-starting prerequisite.)"
     },
     {
-      "topicId": "mt_Gm12BzcCfX",
-      "prerequisiteId": "mt_zCGwH1OQZa",
+      "topicId": "mt_AB-TEMXSGJ",
+      "prerequisiteId": "mt_fhqVdj4BYr",
       "strength": "soft",
       "reason": "Distinguishing weather from climate and describing regional climates draws on water cycle vocabulary"
     },
     {
-      "topicId": "mt_g_M4Vh_pK7",
+      "topicId": "mt_BX4D8cCFtQ",
       "prerequisiteId": "mt_C7FNeIDGc6",
       "strength": "hard",
       "reason": "Understanding 4-chamber heart requires knowing organs work within organ systems"
     },
     {
-      "topicId": "mt_g_M4Vh_pK7",
+      "topicId": "mt_BX4D8cCFtQ",
       "prerequisiteId": "mt_lp1eTsQen7",
       "strength": "hard",
       "reason": "Detailed circulatory system builds on knowing the heart pumps blood through blood vessels"
@@ -8948,18 +8767,6 @@
       "reason": "Understanding life cycles supports understanding how species change across generations"
     },
     {
-      "topicId": "mt_gTDqxYkLs9",
-      "prerequisiteId": "mt_6Z42wJaKYG",
-      "strength": "hard",
-      "reason": "Must analyse fossil evidence before drawing the broader conclusion that life has changed over time"
-    },
-    {
-      "topicId": "mt_gTDqxYkLs9",
-      "prerequisiteId": "mt_lWqmKn5Jvr",
-      "strength": "hard",
-      "reason": "Recognising that living things have changed over time and fossils provide evidence requires evolution and fossil record vocabulary"
-    },
-    {
       "topicId": "mt_gTI7MuS-y8",
       "prerequisiteId": "mt_1VSfm9yiLn",
       "strength": "soft",
@@ -9051,7 +8858,7 @@
     },
     {
       "topicId": "mt_gv_uoHkdjR",
-      "prerequisiteId": "mt_rML9unnd9x",
+      "prerequisiteId": "mt_w3_pangaea1",
       "strength": "hard",
       "reason": "Advanced plate tectonics depends on famous eruptions and Pangaea context"
     },
@@ -9507,7 +9314,7 @@
     },
     {
       "topicId": "mt_hjJkBWruO6",
-      "prerequisiteId": "mt_fI-8iqf_Id",
+      "prerequisiteId": "mt_go5i87u2b9",
       "strength": "hard",
       "reason": "Understanding global weather differences requires knowing seasons"
     },
@@ -9794,12 +9601,6 @@
       "reason": "Finding a half requires equal sharing into 2 groups — a division concept"
     },
     {
-      "topicId": "mt_HveO1bOXpJ",
-      "prerequisiteId": "mt_Z5-fSCOBep",
-      "strength": "hard",
-      "reason": "Must define a design problem before generating and comparing multiple solutions"
-    },
-    {
       "topicId": "mt_hvmqr1qcTU",
       "prerequisiteId": "mt_furAIwoO9t",
       "strength": "soft",
@@ -9966,12 +9767,6 @@
       "prerequisiteId": "mt_vFYFvgrPgD",
       "strength": "soft",
       "reason": "Egypt's end under Cleopatra connects to Roman Republic-to-Empire transition (Octavian/Augustus)"
-    },
-    {
-      "topicId": "mt_I047mKeeaq",
-      "prerequisiteId": "mt_JpQUM1129q",
-      "strength": "soft",
-      "reason": "Understanding tooth types enriches understanding of digestion starting in the mouth"
     },
     {
       "topicId": "mt_i2F1nWxJjv",
@@ -10310,19 +10105,13 @@
       "reason": "KS3 text structure analysis extends KS2 identifying how language choices and text structure contribute to meaning"
     },
     {
-      "topicId": "mt_iiUdDUEEGY",
+      "topicId": "mt_JmMtZCifJB",
       "prerequisiteId": "mt_6EfevRyeFW",
-      "strength": "hard",
-      "reason": "Engineering for extreme weather requires understanding the hazards"
-    },
-    {
-      "topicId": "mt_iiUdDUEEGY",
-      "prerequisiteId": "mt_JmMtZCifJB",
       "strength": "soft",
-      "reason": "Designing for extreme weather parallels curriculum weather-hazard design solutions"
+      "reason": "Engineering for extreme weather requires understanding the hazards (Softened in Wave 3 so younger learners are not blocked by a later-starting prerequisite.)"
     },
     {
-      "topicId": "mt_iiUdDUEEGY",
+      "topicId": "mt_JmMtZCifJB",
       "prerequisiteId": "mt_-YYnLLIZh5",
       "strength": "soft",
       "reason": "Engineering solutions benefit from understanding weather systems"
@@ -10745,18 +10534,6 @@
       "prerequisiteId": "mt_bKlnc7dyVK",
       "strength": "hard",
       "reason": "Must understand what fossils are before learning how they form in detail"
-    },
-    {
-      "topicId": "mt_iycQEai3dK",
-      "prerequisiteId": "mt_JednrdYqpt",
-      "strength": "soft",
-      "reason": "Understanding how fossils form (and that fossil evidence is the basis of dinosaur science) is enriched by the prior understanding that dinosaurs are real animals distinct from fictional or commonly-confused creatures — scientific reasoning starts from accurate categorisation"
-    },
-    {
-      "topicId": "mt_iycQEai3dK",
-      "prerequisiteId": "mt_mwirOvigWD",
-      "strength": "soft",
-      "reason": "Curriculum fossil formation topic (GB Y3) directly underpins detailed dinosaur fossil formation understanding"
     },
     {
       "topicId": "mt_iykH2P5oFq",
@@ -11282,7 +11059,7 @@
     },
     {
       "topicId": "mt_JmMtZCifJB",
-      "prerequisiteId": "mt_Gm12BzcCfX",
+      "prerequisiteId": "mt_AB-TEMXSGJ",
       "strength": "soft",
       "reason": "Climate knowledge supports understanding weather-related hazards"
     },
@@ -11322,7 +11099,7 @@
       "strength": "soft"
     },
     {
-      "topicId": "mt_JpQUM1129q",
+      "topicId": "mt_Ruk2-lyGPZ",
       "prerequisiteId": "mt_cxJRc15osy",
       "strength": "hard",
       "reason": "Tracing the digestive journey builds on knowing the body needs food for energy"
@@ -11533,12 +11310,6 @@
     },
     {
       "topicId": "mt_JyfLtl_nhw",
-      "prerequisiteId": "mt_AiWlJfvC3O",
-      "strength": "soft",
-      "reason": "Work done = force × distance links energy to mechanics — understanding forces as vectors provides the context"
-    },
-    {
-      "topicId": "mt_JyfLtl_nhw",
       "prerequisiteId": "mt_PNSyfH56eQ",
       "strength": "soft",
       "reason": "Calculating energy efficiency as a percentage requires percentage calculation skills from Math"
@@ -11560,18 +11331,6 @@
       "prerequisiteId": "mt_sXRHr7tfS5",
       "strength": "soft",
       "reason": "'Engaging Listeners and Valuing Viewpoints' supports 'Language that builds relationships'"
-    },
-    {
-      "topicId": "mt_K0mZxY2AM8",
-      "prerequisiteId": "mt_EHuU1ZeUFA",
-      "strength": "soft",
-      "reason": "Relating daylight length to time of year draws on orbit and solar system vocabulary"
-    },
-    {
-      "topicId": "mt_K0mZxY2AM8",
-      "prerequisiteId": "mt_go5i87u2b9",
-      "strength": "soft",
-      "reason": "Seasonal changes observation supports daylight pattern recognition"
     },
     {
       "topicId": "mt_K0Y15w48SY",
@@ -11683,7 +11442,7 @@
     },
     {
       "topicId": "mt_k7GOtslF-x",
-      "prerequisiteId": "mt_GBY8enpzO0",
+      "prerequisiteId": "mt_w3_namforce",
       "strength": "soft",
       "reason": "Force diagrams use labelled arrows, so learners need the names of forces (gravity, friction, air resistance, upthrust, contact/non-contact) to label them correctly"
     },
@@ -11788,12 +11547,6 @@
       "prerequisiteId": "mt_OzdI2-ZoXX",
       "strength": "hard",
       "reason": "'Australia's democracy and elections' builds on 'Rules and laws'"
-    },
-    {
-      "topicId": "mt_kDKo4lxRKi",
-      "prerequisiteId": "mt_7OJjLOl0fz",
-      "strength": "hard",
-      "reason": "Must know polar animals before learning how they are adapted"
     },
     {
       "topicId": "mt_kDKo4lxRKi",
@@ -11944,12 +11697,6 @@
       "prerequisiteId": "mt_1m5ItPiwUK",
       "strength": "hard",
       "reason": "Frontier deep ocean exploration technologies depends on ocean exploration tools overview"
-    },
-    {
-      "topicId": "mt_kKxbPHi5Db",
-      "prerequisiteId": "mt_NPTjGJIyb3",
-      "strength": "hard",
-      "reason": "Frontier deep ocean exploration depends on knowledge of trophic cascades and why deep marine environments matter"
     },
     {
       "topicId": "mt_kLQOzZYrd5",
@@ -12391,7 +12138,7 @@
     },
     {
       "topicId": "mt_lFiDFPkVmH",
-      "prerequisiteId": "mt_LQt4vnKeB4",
+      "prerequisiteId": "mt_w3_astrovoc",
       "strength": "hard",
       "reason": "Explaining seasons through axial tilt requires 'axis', 'tilt', 'orbit', 'solstice', and 'equinox' vocabulary"
     },
@@ -12487,7 +12234,7 @@
     },
     {
       "topicId": "mt_LKagN9GJPX",
-      "prerequisiteId": "mt_bqL8DD1SbV",
+      "prerequisiteId": "mt_NYA50DFcOO",
       "strength": "soft",
       "reason": "Modelling geosphere, biosphere, hydrosphere interactions draws on geological vocabulary"
     },
@@ -12499,7 +12246,7 @@
     },
     {
       "topicId": "mt_LKagN9GJPX",
-      "prerequisiteId": "mt_Gm12BzcCfX",
+      "prerequisiteId": "mt_AB-TEMXSGJ",
       "strength": "hard",
       "reason": "Must understand climate before modelling atmosphere interactions with other systems"
     },
@@ -12517,19 +12264,13 @@
     },
     {
       "topicId": "mt_LKagN9GJPX",
-      "prerequisiteId": "mt_Qkewo5M3_c",
-      "strength": "soft",
-      "reason": "Water cycle knowledge supports understanding atmosphere-hydrosphere interactions"
-    },
-    {
-      "topicId": "mt_LKagN9GJPX",
       "prerequisiteId": "mt_rML9unnd9x",
       "strength": "soft",
       "reason": "Global effects of eruptions benefits from understanding geosphere/atmosphere interaction"
     },
     {
       "topicId": "mt_LKagN9GJPX",
-      "prerequisiteId": "mt_zCGwH1OQZa",
+      "prerequisiteId": "mt_fhqVdj4BYr",
       "strength": "soft",
       "reason": "Modelling Earth systems interactions draws on water cycle vocabulary for the hydrosphere component"
     },
@@ -12556,12 +12297,6 @@
       "prerequisiteId": "mt_yefw2CQT4x",
       "strength": "hard",
       "reason": "Antagonistic muscles only make sense in the context of how muscles attach to bones via joints"
-    },
-    {
-      "topicId": "mt_lMLeNLDRO8",
-      "prerequisiteId": "mt_VfA4xo4kUv",
-      "strength": "hard",
-      "reason": "Microscope technique is learned in the context of observing cells"
     },
     {
       "topicId": "mt_LMX-nZETLM",
@@ -12637,7 +12372,7 @@
     },
     {
       "topicId": "mt_loEMaQ8kFA",
-      "prerequisiteId": "mt_NzCNuABT3E",
+      "prerequisiteId": "mt_w3_elecvoc1",
       "strength": "hard",
       "reason": "Applying rules for current, voltage, and resistance in series and parallel circuits requires all this vocabulary"
     },
@@ -12832,12 +12567,6 @@
       "prerequisiteId": "mt_ZxdfRbwkKM",
       "strength": "soft",
       "reason": "Distinguishing historical evidence from interpretation requires careful reading of informational sources — a skill developed through English non-fiction comprehension"
-    },
-    {
-      "topicId": "mt_lutxvMlkwS",
-      "prerequisiteId": "mt_3v0VNkwquK",
-      "strength": "hard",
-      "reason": "Must know basic plant needs before exploring how needs vary between plants"
     },
     {
       "topicId": "mt_LuwHnQItF_",
@@ -13177,7 +12906,7 @@
     },
     {
       "topicId": "mt_Mf-T-fYRLX",
-      "prerequisiteId": "mt_ahSqW_kK1b",
+      "prerequisiteId": "mt_w3_dissovoc",
       "strength": "hard",
       "reason": "Understanding dissolving and solutions requires 'dissolve', 'solution', 'soluble', 'insoluble' from the process vocabulary node"
     },
@@ -13537,12 +13266,6 @@
     },
     {
       "topicId": "mt_MRQcEvyPJv",
-      "prerequisiteId": "mt_HZvTriQWTh",
-      "strength": "soft",
-      "reason": "'Local weather patterns' supports 'Did it happen as predicted?'"
-    },
-    {
-      "topicId": "mt_MRQcEvyPJv",
       "prerequisiteId": "mt_vJO5Bxk4z-",
       "strength": "hard",
       "reason": "'Did it happen as predicted?' builds on 'Observing with simple equipment'"
@@ -13644,13 +13367,13 @@
       "reason": "Understanding sentence types supports writing dialogue"
     },
     {
-      "topicId": "mt_mwirOvigWD",
+      "topicId": "mt_iycQEai3dK",
       "prerequisiteId": "mt_R6YoRXkRxS",
       "strength": "hard",
       "reason": "Must examine rocks before understanding how fossils form within rock"
     },
     {
-      "topicId": "mt_mwirOvigWD",
+      "topicId": "mt_iycQEai3dK",
       "prerequisiteId": "mt_Sa48W7KXB5",
       "strength": "soft",
       "reason": "Understanding living vs dead supports understanding what gets fossilised"
@@ -14328,12 +14051,6 @@
       "reason": "Must know basic punctuation before learning comma usage"
     },
     {
-      "topicId": "mt_ntxlccnYzB",
-      "prerequisiteId": "mt_FZ_ixwU1p1",
-      "strength": "hard",
-      "reason": "Must know what a rainforest is before describing sensory experience"
-    },
-    {
       "topicId": "mt_nUnowllzaN",
       "prerequisiteId": "mt_NtJYlJdUe9",
       "strength": "soft",
@@ -14419,7 +14136,7 @@
     },
     {
       "topicId": "mt_nyPMkeHlVJ",
-      "prerequisiteId": "mt_5PgQB0QkWi",
+      "prerequisiteId": "mt_ArVBEpMAPk",
       "strength": "soft",
       "reason": "Making predictions supports presenting findings with explanations"
     },
@@ -14473,7 +14190,7 @@
     },
     {
       "topicId": "mt_NYsz6QgaaE",
-      "prerequisiteId": "mt_zCGwH1OQZa",
+      "prerequisiteId": "mt_fhqVdj4BYr",
       "strength": "soft",
       "reason": "Representing seasonal weather data draws on precipitation and evaporation vocabulary"
     },
@@ -14532,18 +14249,6 @@
       "reason": "Using commutativity in factor pairs draws on properties understanding"
     },
     {
-      "topicId": "mt_NzNLYDb9CZ",
-      "prerequisiteId": "mt_-QY08-88rw",
-      "strength": "soft",
-      "reason": "Understanding component variations supports interpreting and drawing circuit diagrams"
-    },
-    {
-      "topicId": "mt_NzNLYDb9CZ",
-      "prerequisiteId": "mt_vFT_GbkP9m",
-      "strength": "hard",
-      "reason": "Must understand circuit behaviour before representing circuits with formal symbols"
-    },
-    {
       "topicId": "mt_o0vTMl8vj5",
       "prerequisiteId": "mt_SZrMv3YAky",
       "strength": "hard",
@@ -14572,12 +14277,6 @@
       "prerequisiteId": "mt_vFYFvgrPgD",
       "strength": "hard",
       "reason": "Must understand Republic-to-Empire transition before analysing its causes in depth"
-    },
-    {
-      "topicId": "mt_o7FJPDsHiW",
-      "prerequisiteId": "mt_0sELh0MYWb",
-      "strength": "soft",
-      "reason": "DNA structure depends on Punnett squares and inheritance patterns"
     },
     {
       "topicId": "mt_o7FJPDsHiW",
@@ -14620,12 +14319,6 @@
       "prerequisiteId": "mt_MRQcEvyPJv",
       "strength": "soft",
       "reason": "'Did it happen as predicted?' supports 'Changing Your Mind with Evidence'"
-    },
-    {
-      "topicId": "mt_obF-6VYRya",
-      "prerequisiteId": "mt_TDUpy57QVM",
-      "strength": "soft",
-      "reason": "Changing your mind when evidence contradicts your prediction is the science form of the universal error-analysis habit — treating surprises as information rather than failures"
     },
     {
       "topicId": "mt_oB-L8EVdIP",
@@ -14881,7 +14574,7 @@
     },
     {
       "topicId": "mt_OMmiuv9ZLH",
-      "prerequisiteId": "mt_SdIWVjzopp",
+      "prerequisiteId": "mt_g4YSiOCS8g",
       "strength": "hard",
       "reason": "Naming specific bones builds on knowing the body has a skeleton that supports and protects"
     },
@@ -15036,18 +14729,6 @@
       "reason": "Describing stages of the human life cycle draws on organ system vocabulary"
     },
     {
-      "topicId": "mt_ot9rcUwBtK",
-      "prerequisiteId": "mt_D4lyx0iYyB",
-      "strength": "hard",
-      "reason": "Physiological mechanisms of extreme environment survival depends on polar animal adaptations"
-    },
-    {
-      "topicId": "mt_ot9rcUwBtK",
-      "prerequisiteId": "mt_H8OgKZbgGe",
-      "strength": "hard",
-      "reason": "Deep-sea extreme environment survival depends on symbiosis and mutualistic relationships"
-    },
-    {
       "topicId": "mt_OTFABm2xdf",
       "prerequisiteId": "mt_4GiE83rJF_",
       "strength": "soft",
@@ -15112,12 +14793,6 @@
       "prerequisiteId": "mt_WkKkb7W9Qd",
       "strength": "hard",
       "reason": "Age 6-7 problem-solving builds directly on age 5-6 problem-sense-making"
-    },
-    {
-      "topicId": "mt_OUv-QXmW7_",
-      "prerequisiteId": "mt_kLQOzZYrd5",
-      "strength": "soft",
-      "reason": "Interpreting distance–time graphs requires understanding compound units such as metres per second or km/h"
     },
     {
       "topicId": "mt_oVnNR1lVv6",
@@ -15469,12 +15144,6 @@
     },
     {
       "topicId": "mt_PifbJOuXrG",
-      "prerequisiteId": "mt_-2VNlwAR5z",
-      "strength": "hard",
-      "reason": "The law of reflection is described and verified using ray diagrams for reflection"
-    },
-    {
-      "topicId": "mt_PifbJOuXrG",
       "prerequisiteId": "mt_gLy3ZgZWiN",
       "strength": "soft",
       "reason": "Earlier work on light reflecting from surfaces provides the experiential grounding for formal reflection laws"
@@ -15514,12 +15183,6 @@
       "prerequisiteId": "mt_lzCcQzPJZi",
       "strength": "soft",
       "reason": "Cross-domain: Roman architecture (arches, domes) provides contrast with Gothic architecture (pointed arches, flying buttresses)"
-    },
-    {
-      "topicId": "mt_PiWZA8Z0ZJ",
-      "prerequisiteId": "mt_K0mZxY2AM8",
-      "strength": "soft",
-      "reason": "Curriculum daylight/seasons observation supports exploratory Sun/Moon/stars identification"
     },
     {
       "topicId": "mt_pjfmCMMPjO",
@@ -15961,12 +15624,6 @@
     },
     {
       "topicId": "mt_q15w--Fb5H",
-      "prerequisiteId": "mt_K0mZxY2AM8",
-      "strength": "hard",
-      "reason": "Must observe daylight patterns before explaining them with Earth's rotation"
-    },
-    {
-      "topicId": "mt_q15w--Fb5H",
       "prerequisiteId": "mt_LQt4vnKeB4",
       "strength": "hard",
       "reason": "Explaining day and night using Earth's rotation requires 'rotation' and 'axis' vocabulary"
@@ -15976,18 +15633,6 @@
       "prerequisiteId": "mt_w2xiMNkyyX",
       "strength": "soft",
       "reason": "Enrichment knowledge of Earth's rotation and orbit supports formal explanation of day/night cycle"
-    },
-    {
-      "topicId": "mt_q-1a86ydgU",
-      "prerequisiteId": "mt_kLQOzZYrd5",
-      "strength": "soft",
-      "reason": "Calculating speed as distance ÷ time applies compound-unit thinking from Math"
-    },
-    {
-      "topicId": "mt_q-1a86ydgU",
-      "prerequisiteId": "mt_OUv-QXmW7_",
-      "strength": "hard",
-      "reason": "Calculating speed and representing journeys on distance-time graphs requires being able to plot and read these graphs"
     },
     {
       "topicId": "mt_Q2Eud_PPz6",
@@ -16363,7 +16008,7 @@
     },
     {
       "topicId": "mt_QK-ZZb7UUN",
-      "prerequisiteId": "mt_g_M4Vh_pK7",
+      "prerequisiteId": "mt_BX4D8cCFtQ",
       "strength": "hard",
       "reason": "System interaction requires detailed knowledge of the circulatory system"
     },
@@ -17143,12 +16788,6 @@
     },
     {
       "topicId": "mt_rML9unnd9x",
-      "prerequisiteId": "mt_-JnOhdei6F",
-      "strength": "hard",
-      "reason": "Understanding global effects requires knowing plate tectonics mechanism"
-    },
-    {
-      "topicId": "mt_rML9unnd9x",
       "prerequisiteId": "mt_W4j7T_PnGH",
       "strength": "soft",
       "reason": "Famous eruptions benefit from understanding eruption types"
@@ -17158,12 +16797,6 @@
       "prerequisiteId": "mt_XG4RqUIXm8",
       "strength": "hard",
       "reason": "Famous eruptions builds on Pompeii as first historical eruption case study"
-    },
-    {
-      "topicId": "mt_rML9unnd9x",
-      "prerequisiteId": "mt_XrvPx5kUfO",
-      "strength": "soft",
-      "reason": "Continental drift (Pangaea) builds on plate concept"
     },
     {
       "topicId": "mt_RNeEF1JU4J",
@@ -17227,7 +16860,7 @@
     },
     {
       "topicId": "mt_roinupb_7L",
-      "prerequisiteId": "mt_0sELh0MYWb",
+      "prerequisiteId": "mt_6aJUzBYGNs",
       "strength": "hard",
       "reason": "Advanced gene expression and genetic disease mechanisms depends on DNA structure and replication"
     },
@@ -17350,12 +16983,6 @@
       "prerequisiteId": "mt_E1wR8IfCV6",
       "strength": "hard",
       "reason": "Must understand nutrition before learning how the digestive system processes food"
-    },
-    {
-      "topicId": "mt_Ruk2-lyGPZ",
-      "prerequisiteId": "mt_JpQUM1129q",
-      "strength": "soft",
-      "reason": "Enrichment knowledge tracing the digestive journey supports formal curriculum study of digestive system parts"
     },
     {
       "topicId": "mt_RVK655t391",
@@ -18217,12 +17844,6 @@
     },
     {
       "topicId": "mt_T8JGTJ-oNI",
-      "prerequisiteId": "mt_LRzjbo1Fn6",
-      "strength": "soft",
-      "reason": "Curriculum adaptation/evolution concept underpins understanding of dinosaur-to-bird evolution"
-    },
-    {
-      "topicId": "mt_T8JGTJ-oNI",
       "prerequisiteId": "mt_yrSdVrXrsF",
       "strength": "hard",
       "reason": "Must understand theropods as a group before learning birds evolved from them"
@@ -18544,30 +18165,6 @@
       "prerequisiteId": "mt_mquPi2IP-J",
       "strength": "hard",
       "reason": "Anaerobic respiration is defined in contrast to aerobic — it is the fallback when oxygen supply is insufficient"
-    },
-    {
-      "topicId": "mt_tlfSqLFm_Y",
-      "prerequisiteId": "mt_AghN5YcCHX",
-      "strength": "soft",
-      "reason": "'Weather Forecasting' supports 'How data builds explanations'"
-    },
-    {
-      "topicId": "mt_tlfSqLFm_Y",
-      "prerequisiteId": "mt_CVywzrjT_c",
-      "strength": "hard",
-      "reason": "'How data builds explanations' builds on 'Using evidence to answer questions'"
-    },
-    {
-      "topicId": "mt_TlGhXAqC4p",
-      "prerequisiteId": "mt_aulwq39aj8",
-      "strength": "soft",
-      "reason": "Understanding cosmic scale motivates building scale models to grasp distances"
-    },
-    {
-      "topicId": "mt_TlGhXAqC4p",
-      "prerequisiteId": "mt_AVk2EmSULC",
-      "strength": "hard",
-      "reason": "Must know the planets before building scale models of the solar system"
     },
     {
       "topicId": "mt_TlLE4cZgOr",
@@ -19140,7 +18737,7 @@
     },
     {
       "topicId": "mt_UKmtuAsSLN",
-      "prerequisiteId": "mt_ahSqW_kK1b",
+      "prerequisiteId": "mt_w3_dissovoc",
       "strength": "soft",
       "reason": "Describing dissolving and changes of state as reversible requires the vocabulary from the process terms node"
     },
@@ -19397,12 +18994,6 @@
       "reason": "Risk planning supports applying drilling safety controls"
     },
     {
-      "topicId": "mt_uVaS12lN1i",
-      "prerequisiteId": "mt_loYPGHJ8lm",
-      "strength": "soft",
-      "reason": "Reading food web arrows requires the same diagram-reading conventions as circuit diagrams — both are directed-graph notations"
-    },
-    {
       "topicId": "mt_uvILgZq9HN",
       "prerequisiteId": "mt_0QJoKWABdC",
       "strength": "soft",
@@ -19596,7 +19187,7 @@
     },
     {
       "topicId": "mt_v9uYnIY5-B",
-      "prerequisiteId": "mt_LQt4vnKeB4",
+      "prerequisiteId": "mt_w3_astrovoc",
       "strength": "soft",
       "reason": "Describing the scale of the universe using light years and galaxies draws on this vocabulary"
     },
@@ -19608,9 +19199,8 @@
     },
     {
       "topicId": "mt_v9uYnIY5-B",
-      "prerequisiteId": "mt_ZhKuYCbXz1",
-      "strength": "hard",
-      "reason": "Understanding the wider universe (galaxies, light years) extends the KS2 concept that the Sun is a nearby star and brightness varies with distance"
+      "prerequisiteId": "mt_ae-cHHFR76",
+      "strength": "hard"
     },
     {
       "topicId": "mt_VA126P6Wp5",
@@ -19626,7 +19216,7 @@
     },
     {
       "topicId": "mt_vAP_A986IQ",
-      "prerequisiteId": "mt_bqL8DD1SbV",
+      "prerequisiteId": "mt_NYA50DFcOO",
       "strength": "hard",
       "reason": "Measuring weathering and erosion rates requires 'weathering', 'erosion', and 'deposition' vocabulary"
     },
@@ -19671,12 +19261,6 @@
       "prerequisiteId": "mt_YPSx5pbpVl",
       "strength": "hard",
       "reason": "Understanding vibrating materials and sound requires 'vibration' vocabulary"
-    },
-    {
-      "topicId": "mt_VBl1T1sFCM",
-      "prerequisiteId": "mt_ZL9qVVnpwN",
-      "strength": "soft",
-      "reason": "Designing and testing a light/sound communication device offers an application of vibration knowledge; explaining vibrating sources and demonstrating that sound makes separate matter vibrate does not require the complete device design/build/test/improve operation."
     },
     {
       "topicId": "mt_VFsuftfvYM",
@@ -19845,12 +19429,6 @@
       "prerequisiteId": "mt_gx6KQK5-Kx",
       "strength": "soft",
       "reason": "Interpreting fraction multiplication as scaling is enriched by the prior area-model experience of tiling fractional rectangles, which makes the resizing effect concrete"
-    },
-    {
-      "topicId": "mt_VLBf624ElK",
-      "prerequisiteId": "mt_AigeWFgWIo",
-      "strength": "hard",
-      "reason": "'Negotiating design criteria' builds on 'Sustainability as a design criterion'"
     },
     {
       "topicId": "mt_VLBf624ElK",
@@ -20100,7 +19678,7 @@
     },
     {
       "topicId": "mt_w2xiMNkyyX",
-      "prerequisiteId": "mt_fI-8iqf_Id",
+      "prerequisiteId": "mt_go5i87u2b9",
       "strength": "soft",
       "reason": "Seasons concept benefits from knowing Earth orbits Sun"
     },
@@ -20663,12 +20241,6 @@
       "reason": "Mechanistic explanation of hurricanes and tornadoes depends on global atmospheric circulation patterns"
     },
     {
-      "topicId": "mt__wWHVvqMWb",
-      "prerequisiteId": "mt_olFzbawexJ",
-      "strength": "hard",
-      "reason": "Extreme weather attribution science requires understanding climate models, connecting to broader climate science methodology"
-    },
-    {
       "topicId": "mt_wWlZoLQBR6",
       "prerequisiteId": "mt_2GDBmKCJxs",
       "strength": "soft",
@@ -20778,7 +20350,7 @@
     },
     {
       "topicId": "mt_Wzj1RETm9A",
-      "prerequisiteId": "mt_olFzbawexJ",
+      "prerequisiteId": "mt_w3_climmods",
       "strength": "hard",
       "reason": "Evaluating decarbonisation pathways and geoengineering depends on climate science methodology and proxy evidence"
     },
@@ -21096,18 +20668,6 @@
     },
     {
       "topicId": "mt_XirhnAB6Ye",
-      "prerequisiteId": "mt_Hw70LI5xza",
-      "strength": "soft",
-      "reason": "Asking good scientific questions requires noticing the distinction between observation and interpretation — a question like 'why did this happen?' only makes sense once you've separated what you saw from what you inferred"
-    },
-    {
-      "topicId": "mt_XirhnAB6Ye",
-      "prerequisiteId": "mt_klyw-tdlhP",
-      "strength": "soft",
-      "reason": "Asking scientific questions is the science-domain expression of the universal comprehension-monitoring habit: noticing what you don't yet understand"
-    },
-    {
-      "topicId": "mt_XirhnAB6Ye",
       "prerequisiteId": "mt_S4G6GLKr1-",
       "strength": "soft",
       "reason": "Scientific enquiry requires persistence through uncertainty — the universal persistence habit underpins willingness to keep investigating"
@@ -21156,7 +20716,7 @@
     },
     {
       "topicId": "mt_xkn2sf93WJ",
-      "prerequisiteId": "mt_vuNjYx3qOy",
+      "prerequisiteId": "mt_w3_hookelaw",
       "strength": "hard",
       "reason": "The Hooke's Law investigation requires knowing the law before planning the experiment"
     },
@@ -21582,7 +21142,7 @@
     },
     {
       "topicId": "mt_Y9k86G8BBT",
-      "prerequisiteId": "mt_GBY8enpzO0",
+      "prerequisiteId": "mt_w3_namforce",
       "strength": "hard",
       "reason": "Identifying air resistance, water resistance, and friction requires these force terms"
     },
@@ -21909,12 +21469,6 @@
       "prerequisiteId": "mt_ZhUuT__i2H",
       "strength": "soft",
       "reason": "Using tomb paintings, papyri, and artefacts as evidence draws on the non-fiction reading skills for understanding how documents and visual texts are organised"
-    },
-    {
-      "topicId": "mt_YNrrNE23dZ",
-      "prerequisiteId": "mt_fpPLWFIRVo",
-      "strength": "hard",
-      "reason": "Sexual selection and game theory depends on animal intelligence and complex behaviour"
     },
     {
       "topicId": "mt_YNrrNE23dZ",
@@ -22319,12 +21873,6 @@
       "reason": "Detailed comparison builds on basic Arctic vs Antarctic distinction"
     },
     {
-      "topicId": "mt_ZAJvTcroFO",
-      "prerequisiteId": "mt_5r47Pvstyn",
-      "strength": "hard",
-      "reason": "Must distinguish objects from materials before naming specific materials"
-    },
-    {
       "topicId": "mt_ZanQuV90qi",
       "prerequisiteId": "mt_fL1Xz8ostr",
       "strength": "hard",
@@ -22439,22 +21987,9 @@
       "reason": "Skip counting in tens supports recognising decade numbers"
     },
     {
-      "topicId": "mt_ZhKuYCbXz1",
+      "topicId": "mt_ae-cHHFR76",
       "prerequisiteId": "mt_5l7iGkf1Tp",
-      "strength": "hard",
-      "reason": "Must know the sun is a star and planets orbit it before arguing about star brightness and distance"
-    },
-    {
-      "topicId": "mt_ZhKuYCbXz1",
-      "prerequisiteId": "mt_ae-cHHFR76",
-      "strength": "soft",
-      "reason": "Enrichment knowledge of star brightness vs distance supports formal argument about apparent brightness"
-    },
-    {
-      "topicId": "mt_zHnOGwHIEz",
-      "prerequisiteId": "mt_SwaNNdm_Ks",
-      "strength": "hard",
-      "reason": "Must be able to group materials before conducting investigation to classify by properties"
+      "strength": "hard"
     },
     {
       "topicId": "mt_zh_RyesCgZ",
@@ -22590,13 +22125,7 @@
     },
     {
       "topicId": "mt_zM5vu31jgl",
-      "prerequisiteId": "mt_6Wx--Du8j3",
-      "strength": "soft",
-      "reason": "KS3 photosynthesis provides the contrast needed to understand chemosynthesis as an alternative energy pathway"
-    },
-    {
-      "topicId": "mt_zM5vu31jgl",
-      "prerequisiteId": "mt_fhqBH9scsU",
+      "prerequisiteId": "mt_bABr-c2DfV",
       "strength": "hard",
       "reason": "Photosynthesis requires knowing about chloroplasts, which are unique to plant cells"
     },
@@ -23036,6 +22565,201 @@
     {
       "topicId": "mt_y8sicbhMci",
       "prerequisiteId": "mt_p_jxNLdus4",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_cogethol",
+      "prerequisiteId": "mt_fpPLWFIRVo",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_elecvoc1",
+      "prerequisiteId": "mt_NzCNuABT3E",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_workdone",
+      "prerequisiteId": "mt_AiWlJfvC3O",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_workdone",
+      "prerequisiteId": "mt_Jvg_r4yWaY",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_namforce",
+      "prerequisiteId": "mt_GBY8enpzO0",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_hookelaw",
+      "prerequisiteId": "mt_AiWlJfvC3O",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w3_dissovoc",
+      "prerequisiteId": "mt_ahSqW_kK1b",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w3_setiferm",
+      "prerequisiteId": "mt_v9uYnIY5-B",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w3_setiferm",
+      "prerequisiteId": "mt_UjuriPLVgT",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_astrovoc",
+      "prerequisiteId": "mt_LQt4vnKeB4",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_pangaea1",
+      "prerequisiteId": "mt_XrvPx5kUfO",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_pangaea1",
+      "prerequisiteId": "mt_-JnOhdei6F",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w3_climmods",
+      "prerequisiteId": "mt_DbI1kNg_0R",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w3_climmods",
+      "prerequisiteId": "mt_olFzbawexJ",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_ot9rcUwBtK",
+      "prerequisiteId": "mt_EaWjCyn8W2",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_ot9rcUwBtK",
+      "prerequisiteId": "mt_6Wx--Du8j3",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_0_K-GrKQpd",
+      "prerequisiteId": "mt_NYA50DFcOO",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_0_K-GrKQpd",
+      "prerequisiteId": "mt_iycQEai3dK",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_uVaS12lN1i",
+      "prerequisiteId": "mt_EygMHKs8Ed",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_uVaS12lN1i",
+      "prerequisiteId": "mt_oB-L8EVdIP",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_YNrrNE23dZ",
+      "prerequisiteId": "mt_FuVEZ1Ac9s",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_mKNmXqz_Oo",
+      "prerequisiteId": "mt_FuVEZ1Ac9s",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_mqQ-DtH5m-",
+      "prerequisiteId": "mt_FuVEZ1Ac9s",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_loYPGHJ8lm",
+      "prerequisiteId": "mt_Hah24nbToi",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_NzCNuABT3E",
+      "prerequisiteId": "mt_DA7-JYRvtP",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_EXO1bJ3G_v",
+      "prerequisiteId": "mt_AN2kJE6I0s",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_htAYR-iCFF",
+      "prerequisiteId": "mt_1JFUNQDwAJ",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_EXO1bJ3G_v",
+      "prerequisiteId": "mt_AxGPeVRm__",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_EXO1bJ3G_v",
+      "prerequisiteId": "mt_J6uccv2Bo4",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_1wxwg782yX",
+      "prerequisiteId": "mt_cEzX5r7kp0",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_EaWjCyn8W2",
+      "prerequisiteId": "mt_UR5LvBeyF1",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_T8JGTJ-oNI",
+      "prerequisiteId": "mt_UR5LvBeyF1",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_6Wx--Du8j3",
+      "prerequisiteId": "mt_zM5vu31jgl",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_5l7iGkf1Tp",
+      "prerequisiteId": "mt_LQt4vnKeB4",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_Am_iTzHjoe",
+      "prerequisiteId": "mt_rML9unnd9x",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_PifbJOuXrG",
+      "prerequisiteId": "mt_4MFUAsbx_6",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_ZL9qVVnpwN",
+      "prerequisiteId": "mt_VBl1T1sFCM",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_EQQWKz03P8",
+      "prerequisiteId": "mt_DbI1kNg_0R",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_EQQWKz03P8",
+      "prerequisiteId": "mt_fkcxpeYP85",
       "strength": "hard"
     }
   ]

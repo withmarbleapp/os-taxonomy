@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -41,7 +42,7 @@ function check(r = report) {
   assert.match(r.originalStockResource.purposeCards.changed, /occupied.*needs suitable warmth/);
   for (const pair of r.newComponentPairs) {
     assert.equal(pair.role, 'component');
-    assert.ok(contexts.some(c => c.topicId === pair.topicId && c.country === 'CA' && c.region === 'Ontario' && c.ageRangeStart === 6 && c.ageRangeEnd === 7 && c.standards.includes(`the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G1-${pair.code}`)));
+    assert.ok(contexts.some(c => c.topicId === resolveTopic(pair.topicId) && c.country === 'CA' && c.region === 'Ontario' && c.ageRangeStart === 6 && c.ageRangeEnd === 7 && c.standards.includes(`the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G1-${pair.code}`)));
   }
 }
 test('complete useful-resource claim and independent C2 synthesis retain exact source bindings', () => check());

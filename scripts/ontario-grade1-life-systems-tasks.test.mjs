@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -52,9 +53,9 @@ function check(rows = ledger.expectations, report = programme, associations = co
     assert.ok(protocol.actions?.length >= 4 && protocol.actions.every(value => typeof value === 'string' && value.trim()));
     assert.ok(protocol.contributorIds.length, 'Missing actual G1 contributor');
     for (const id of row.contributingTopicIds) {
-      const card = topics.get(id);
+      const tid = resolveTopic(id); const card = topics.get(tid);
       assert.ok(card && card.ageRangeStart <= 8, 'Unreviewed later whole-claim age boundary');
-      assert.ok(associations.some(context => context.topicId === id && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 6 && context.ageRangeEnd === 7 && context.standards.includes(row.key)), 'Missing actual G1 source pair');
+      assert.ok(associations.some(context => context.topicId === tid && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 6 && context.ageRangeEnd === 7 && context.standards.includes(row.key)), 'Missing actual G1 source pair');
     }
     const boundRoles = protocol.caseRefs?.map(ref => report.preparedCases?.[ref]?.role) ?? [];
     for (const role of roles[row.code]) assert.ok(boundRoles.includes(role), 'Missing actual G1 task role');

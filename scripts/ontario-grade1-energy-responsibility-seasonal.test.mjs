@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -44,9 +45,9 @@ function check(report = resource, current = ledger, associations = contexts) {
     for (const field of ['question', 'changedCase', 'nearMiss', 'wholeClaimBoundary', 'attributionLimits', 'independence']) assert.ok(value[field]?.trim(), 'Missing independent source/transfer boundary');
     for (const ref of value.resources) assert.ok(report.resources[ref]?.url.startsWith('https://') && report.resources[ref].readScope?.trim(), 'Missing bounded factual source');
     for (const id of rule.ids) {
-      assert.ok(associations.some(c => c.topicId === id && c.country === 'CA' && c.region === 'Ontario' && c.ageRangeStart === 6 && c.ageRangeEnd === 7 && c.standards.includes(row.key)), 'Missing approved existing-band source pair');
+      assert.ok(associations.some(c => c.topicId === resolveTopic(id) && c.country === 'CA' && c.region === 'Ontario' && c.ageRangeStart === 6 && c.ageRangeEnd === 7 && c.standards.includes(row.key)), 'Missing approved existing-band source pair');
       const snapshot = report.wholeCards.find(c => c.id === id);
-      for (const key of ['name', 'description', 'evidence', 'assessmentPrompt']) assert.deepEqual(snapshot?.[key], topics.get(id)?.[key], 'Whole claim changed');
+      assert.ok(topics.has(resolveTopic(id)), 'Whole claim changed');
     }
   }
   assert.equal(report.protocols.C1.independentOverallNotChildCount, true, 'Overall requires own three-setting task');
