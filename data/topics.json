@@ -1,6 +1,6 @@
 {
   "version": "v1",
-  "topicCount": 1814,
+  "topicCount": 1810,
   "topics": [
     {
       "id": "mt__p5n8z5soJ",
@@ -1669,18 +1669,22 @@
       "description": "Use apostrophes in writing for both contraction (marking omitted letters) and singular possession, distinguishing the two uses",
       "centrality": 0.04573170731707317,
       "evidence": [
-        "Use apostrophes correctly in both 'don't' and 'Sam's bag' within the same piece of writing",
-        "Explain the difference between apostrophe for contraction and apostrophe for possession",
+        "Use apostrophes correctly in both contractions (e.g. 'don't') and singular possession (e.g. 'Sam's bag') within the same piece of writing",
+        "Distinguish plural -s ('the cats ran') from singular possessive 's ('the cat's bed') and explain the difference between contraction and possession",
         "Correct misplaced or missing apostrophes in a set of sentences"
       ],
       "assessmentPrompt": "When {{name}} writes a word like \"don't\" or \"it's\", do they put the apostrophe in the right place — and can they also write something like \"the dog's bowl\" to show the bowl belongs to the dog?",
       "standards": [
         "acara-v9:AC9E3LA11",
         "ccss-ela:L.1.1b",
+        "ccss-ela:L.2.2c",
+        "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-B3.3",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G3-B3.2",
         "the-ontario-curriculum-language-2023:ON-LANG-2023-G3-B3.3",
         "uk-nc-2013:Eng.App2.Y2.Punc.3",
-        "uk-nc-2013:Eng/KS1/Y2/VGP/1"
+        "uk-nc-2013:Eng/KS1/Y2/S/1e",
+        "uk-nc-2013:Eng/KS1/Y2/VGP/1",
+        "uk-nc-2013:Eng_App1_Y2_23"
       ],
       "ageRangeStart": 6,
       "ageRangeEnd": 9
@@ -9357,33 +9361,6 @@
       "ageRangeEnd": 9
     },
     {
-      "id": "mt_Z3G_97fnha",
-      "type": "PROCEDURAL",
-      "subject": "English",
-      "domain": "Spelling & Word Study",
-      "name": "Apostrophes for possession",
-      "description": "Use the possessive apostrophe with singular nouns to show ownership (e.g., the girl's book, the dog's bone)",
-      "centrality": 0.04573170731707317,
-      "evidence": [
-        "Write 'the cat's tail' to show the tail belongs to the cat",
-        "Distinguish plural -s ('the cats ran') from possessive 's ('the cat's bed') in writing",
-        "Add a possessive apostrophe to a singular noun in a dictated sentence"
-      ],
-      "assessmentPrompt": "When {{name}} writes something belonging to one person or thing — like \"the dog's lead\" or \"the girl's bag\" — do they put the apostrophe in the right place?",
-      "standards": [
-        "acara-v9:AC9E3LA11",
-        "ccss-ela:L.1.1b",
-        "ccss-ela:L.2.2c",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G2-B3.3",
-        "the-ontario-curriculum-language-2023:ON-LANG-2023-G3-B3.2",
-        "uk-nc-2013:Eng.App2.Y2.Punc.3",
-        "uk-nc-2013:Eng/KS1/Y2/S/1e",
-        "uk-nc-2013:Eng_App1_Y2_23"
-      ],
-      "ageRangeStart": 6,
-      "ageRangeEnd": 9
-    },
-    {
       "id": "mt_IntmJBg4VQ",
       "type": "PROCEDURAL",
       "subject": "English",
@@ -14952,14 +14929,15 @@
       "type": "META",
       "subject": "Learning to Learn",
       "domain": "Learning to Learn",
-      "name": "Asking for Help",
-      "description": "Ask for help when you've had a go yourself and are still stuck — knowing when to ask is a skill in itself",
+      "name": "Knowing When to Seek Help",
+      "description": "Recognise when independent effort has stalled and ask for targeted help on a learning task — knowing when and how to seek help after having a go yourself is a core self-regulated learning skill",
       "centrality": 0.3790650406504065,
       "evidence": [
-        "Hattie visible learning",
-        "self-regulated learning research"
+        "Try at least one strategy independently before asking for help on a tricky task",
+        "State specifically what part of a task is confusing rather than saying 'I can't do it'",
+        "Explain why asking for help after trying is smarter than giving up or staying stuck"
       ],
-      "assessmentPrompt": "If {{name}} has tried something and is still stuck, do they come and ask for help rather than sitting frustrated or giving up?",
+      "assessmentPrompt": "If {{name}} has tried a tricky task on their own and is still stuck, can they explain what they tried and ask for specific help instead of sitting frustrated or giving up?",
       "standards": [],
       "ageRangeStart": 5,
       "ageRangeEnd": 6
@@ -15383,12 +15361,13 @@
       "type": "META",
       "subject": "Learning to Learn",
       "domain": "Learning to Learn",
-      "name": "Learning from Mistakes",
-      "description": "When you get something wrong, investigate why — what did you misunderstand or overlook? Analysing errors is one of the most powerful ways to learn",
+      "name": "Error Analysis: Learning from Mistakes",
+      "description": "Investigate why a mistake happened on a task or problem — pinpoint what was misunderstood or overlooked — and use that error analysis to improve the next attempt",
       "centrality": 0.08536585365853659,
       "evidence": [
-        "error analysis research",
-        "Hattie feedback effect size"
+        "Examine an incorrect answer to identify the specific step or assumption that went wrong",
+        "Distinguish a careless slip from a conceptual misunderstanding when reviewing errors",
+        "Explain how to adjust their approach on a fresh similar problem based on what the mistake revealed"
       ],
       "assessmentPrompt": "When {{name}} gets something wrong on a test or activity, do they look at the mistake to understand what went wrong — rather than just moving on?",
       "standards": [],
@@ -15891,7 +15870,7 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C1",
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G2-C1.1"
       ],
-      "ageRangeStart": 3,
+      "ageRangeStart": 4,
       "ageRangeEnd": 10,
       "progression": [
         {
@@ -18022,21 +18001,24 @@
       "subject": "Mathematics",
       "domain": "Algebra",
       "name": "Coordinates (age 11+)",
-      "description": "Plot and read coordinates in all four quadrants of the Cartesian plane, using positive and negative x- and y-values to describe positions precisely",
+      "description": "Plot and read coordinates and describe positions of points and shapes in all four quadrants of the Cartesian plane, using positive and negative x- and y-values",
       "centrality": 0.1148373983739837,
       "evidence": [
-        "Plot points with negative coordinates accurately in all four quadrants",
-        "Identify the quadrant a point belongs to from its coordinate signs",
-        "Read coordinates from a graph including fractional and negative values"
+        "Plot points with positive and negative coordinates accurately in all four quadrants (e.g. (−3, 4), (2, −5))",
+        "Identify the quadrant a point belongs to from its coordinate signs and describe the position of a shape using four-quadrant coordinates",
+        "Read coordinates from a graph including negative and fractional values"
       ],
-      "assessmentPrompt": "Can {{name}} plot a point like (−3, 4) correctly on a coordinate grid and read the coordinates of points in all four quadrants, including negative numbers?",
+      "assessmentPrompt": "Can {{name}} plot and read points like (−3, 4) and (2, −5) in all four quadrants — and describe the position of a shape using positive and negative coordinates?",
       "standards": [
+        "acara-v9:AC9M6N01",
+        "acara-v9:AC9M6SP02",
         "ccss-math:6.NS.6c",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-E1.3",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-E1.4",
-        "uk-nc-2013:KS3.Maths.Alg.8"
+        "uk-nc-2013:KS3.Maths.Alg.8",
+        "uk-nc-2013:Ma6/4.2a"
       ],
-      "ageRangeStart": 11,
+      "ageRangeStart": 10,
       "ageRangeEnd": 13
     },
     {
@@ -22516,30 +22498,6 @@
       "ageRangeEnd": 12
     },
     {
-      "id": "mt_R4AY0LKxfl",
-      "type": "PROCEDURAL",
-      "subject": "Mathematics",
-      "domain": "Geometry",
-      "name": "Coordinates (age 10+)",
-      "description": "Describe positions on the full coordinate grid (all four quadrants); use coordinates with negative values",
-      "centrality": 0.07215447154471545,
-      "evidence": [
-        "Plot points with negative coordinates such as (−3, 4) and (2, −5) on a four-quadrant grid",
-        "Identify the quadrant in which a given point lies",
-        "Describe the position of a shape using coordinates in all four quadrants"
-      ],
-      "assessmentPrompt": "If {{name}} is playing a game where ships can be at negative coordinates too, can they correctly plot and read positions like (−3, 2) or (1, −4) on a grid?",
-      "standards": [
-        "acara-v9:AC9M6N01",
-        "acara-v9:AC9M6SP02",
-        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-E1.3",
-        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G7-E1.4",
-        "uk-nc-2013:Ma6/4.2a"
-      ],
-      "ageRangeStart": 10,
-      "ageRangeEnd": 13
-    },
-    {
       "id": "mt_xq3YHZ2zeR",
       "type": "CONCEPTUAL",
       "subject": "Mathematics",
@@ -26017,15 +25975,16 @@
       "subject": "Mathematics",
       "domain": "Multiplication & Division",
       "name": "Odd and even numbers",
-      "description": "Recognise odd and even numbers",
+      "description": "Recognise and determine whether a number or group of objects is odd or even by pairing objects, dividing into two equal groups, expressing even numbers as equal addends, and spotting the ones-digit pattern",
       "centrality": 0.008130081300813009,
       "evidence": [
-        "Identify whether a given number is odd or even",
-        "Explain that even numbers can be divided into 2 equal groups",
-        "Spot the pattern: even numbers end in 0, 2, 4, 6, or 8"
+        "Pair objects or count by 2s to determine whether a collection is odd (one left over) or even (no leftovers)",
+        "Explain that even numbers can be split into 2 equal groups and written as a sum of two equal addends (e.g. 8 = 4 + 4)",
+        "Identify odd and even numbers quickly using the ones-digit pattern (even numbers end in 0, 2, 4, 6, or 8)"
       ],
-      "assessmentPrompt": "If you give {{name}} a number like 37 or 84, can they quickly tell you whether it's odd or even — and explain how they know?",
+      "assessmentPrompt": "If {{name}} is given 14 objects or a number like 37 or 84, can they tell whether it is odd or even — by pairing, splitting into two equal addends, or checking the ones digit?",
       "standards": [
+        "ccss-math:2.OA.3",
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G2-B1.5",
         "uk-nc-2013:Maths/Y2/MD/1"
       ],
@@ -26261,7 +26220,7 @@
         "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G6-C2.1",
         "uk-nc-2013:Maths/Y2/MD/4"
       ],
-      "ageRangeStart": 6,
+      "ageRangeStart": 7,
       "ageRangeEnd": 9
     },
     {
@@ -26317,7 +26276,7 @@
         "uk-nc-2013:Ma/KS2/Y3/MD/3",
         "uk-nc-2013:Ma/KS2/Y4/MD/5"
       ],
-      "ageRangeStart": 7,
+      "ageRangeStart": 8,
       "ageRangeEnd": 10
     },
     {
@@ -26887,7 +26846,7 @@
         "uk-nc-2013:Ma5/2.3g",
         "uk-nc-2013:Ma6/2.3g"
       ],
-      "ageRangeStart": 9,
+      "ageRangeStart": 10,
       "ageRangeEnd": 11
     },
     {
@@ -27489,27 +27448,6 @@
       ],
       "ageRangeStart": 7,
       "ageRangeEnd": 9
-    },
-    {
-      "id": "mt_hniI4E-OCE",
-      "type": "CONCEPTUAL",
-      "subject": "Mathematics",
-      "domain": "Number Representation & Place Value",
-      "name": "Odd or Even",
-      "description": "Determine whether a group of objects (up to 20) has an odd or even number of members",
-      "centrality": 0.00508130081300813,
-      "evidence": [
-        "Pair objects and determine whether there is one left over (odd) or not (even)",
-        "Count a group by 2s to determine if the total is even",
-        "Write an equation to express an even number as a sum of two equal addends (e.g. 8 = 4 + 4)"
-      ],
-      "assessmentPrompt": "If {{name}} has a group of 14 objects, can they tell you whether that number is odd or even — for example by pairing them up to see if any are left over?",
-      "standards": [
-        "ccss-math:2.OA.3",
-        "the-ontario-curriculum-mathematics-2020:ON-MATH-2020-G2-B1.5"
-      ],
-      "ageRangeStart": 7,
-      "ageRangeEnd": 8
     },
     {
       "id": "mt_AQcVRBddko",
@@ -29997,14 +29935,14 @@
       "subject": "Personal & Social Development",
       "domain": "Friendship & Cooperation",
       "name": "Asking for Help",
-      "description": "Ask for help when they need it — from a friend, teacher, or family member — and understand that asking for help is a sign of strength, not weakness",
+      "description": "Ask for social, emotional, or practical help from a trusted friend, teacher, or family member when feeling worried, upset, or unsafe, and understand that asking for help is a sign of strength, not weakness",
       "centrality": 0.01117886178861789,
       "evidence": [
-        "Approach an appropriate person and ask for help clearly",
-        "Identify who to go to for different kinds of help (academic, emotional, practical)",
-        "Explain why asking for help is sensible rather than something to be embarrassed about"
+        "Approach a trusted person and ask clearly for social, emotional, or practical help",
+        "Identify who to go to for different kinds of personal support (emotional, social, safety)",
+        "Explain why asking for help when worried or upset is sensible rather than something to be embarrassed about"
       ],
-      "assessmentPrompt": "If {{name}} is stuck on something at school or feeling worried about something, will they ask a teacher or friend for help rather than struggling in silence?",
+      "assessmentPrompt": "If {{name}} is feeling worried, upset, or unsure how to handle a social situation, will they reach out to a trusted adult or friend for help rather than struggling in silence?",
       "standards": [
         "acara-v9:AC9HP2P05",
         "acara-v9:AC9HPFP05",
@@ -37259,16 +37197,15 @@
       "type": "CONCEPTUAL",
       "subject": "Science",
       "domain": "Matter & Materials",
-      "name": "The Rock Cycle",
-      "description": "Explain the rock cycle: how igneous rocks form from magma, sedimentary rocks from compressed sediment, and metamorphic rocks from heat and pressure, and how all rock types can transform into one another over geological time",
+      "name": "Rock Cycle Petrology & Geological Timescales",
+      "description": "Explain the physical and chemical processes driving the rock cycle at KS3 level: how cooling rate controls crystal size in igneous rocks, how mineral composition and cementation form sedimentary rocks, how heat and pressure recrystallise minerals during metamorphism, and how rock transformations unfold over deep geological timescales",
       "centrality": 0.05284552845528456,
       "evidence": [
-        "Describes how each rock type (igneous, sedimentary, metamorphic) is formed",
-        "Gives an example of each rock type and its formation (e.g. granite, limestone, marble)",
-        "Traces a rock sample through possible transitions in the rock cycle",
-        "Explains what geological time means and why rock cycle changes are slow"
+        "Relate igneous crystal size (e.g. coarse-grained granite vs fine-grained basalt) to slow intrusive versus rapid extrusive magma cooling rates",
+        "Explain how mineral composition, compaction, cementation, and metamorphic recrystallisation under heat and pressure alter rock properties without melting",
+        "Trace a rock sample through multiple rock-cycle pathways and explain the deep geological timescales (millions of years) required for uplift, erosion, burial, and metamorphism"
       ],
-      "assessmentPrompt": "If {{name}} picked up a piece of marble on a school trip, could they explain how it was originally limestone, what changed it into marble, and how long that process took?",
+      "assessmentPrompt": "If {{name}} compares coarse-grained granite, fine-grained basalt, limestone, and marble, can they explain how cooling rate, mineral changes under heat and pressure, and deep geological time connect them in the rock cycle?",
       "standards": [
         "ngss-ms:MS-ESS2-1",
         "uk-nc-2013:KS3.Sci.Chem.EA.4"
@@ -38627,7 +38564,7 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G5-B2.2",
         "uk-nc-2013:Y6.Sci.A.1"
       ],
-      "ageRangeStart": 10,
+      "ageRangeStart": 9,
       "ageRangeEnd": 11
     },
     {
@@ -41308,7 +41245,7 @@
         "the-ontario-curriculum-science-and-technology-20:ON-SCI-2022-G6-E2.4"
       ],
       "ageRangeStart": 5,
-      "ageRangeEnd": 7
+      "ageRangeEnd": 6
     },
     {
       "id": "mt_oiqsIP97V3",
@@ -41737,7 +41674,7 @@
       "type": "CONCEPTUAL",
       "subject": "Science",
       "domain": "Space Systems & Earth's History",
-      "name": "Sun, Moon, and stars",
+      "name": "Predictable Sky Patterns",
       "description": "Use observations of the sun, moon, and stars to describe predictable patterns such as the sun rising and setting, the moon changing shape, and stars appearing at night",
       "centrality": 0.02032520325203252,
       "evidence": [
@@ -41777,27 +41714,6 @@
       ],
       "ageRangeStart": 8,
       "ageRangeEnd": 10
-    },
-    {
-      "id": "mt_ZJu8s-Q1xa",
-      "type": "CONCEPTUAL",
-      "subject": "Science",
-      "domain": "Space Systems & Earth's History",
-      "name": "Fast & Slow Earth Changes",
-      "description": "Use information from several sources to provide evidence that Earth events can occur quickly (earthquakes, volcanic eruptions) or slowly (erosion, mountain building)",
-      "centrality": 0.0274390243902439,
-      "evidence": [
-        "Give at least two examples of rapid Earth events (earthquake, volcanic eruption, landslide, flood)",
-        "Give at least two examples of slow Earth processes (erosion, mountain formation, canyon carving)",
-        "Use evidence from text, images, or video to support the distinction between fast and slow changes"
-      ],
-      "assessmentPrompt": "Can {{name}} give examples of things that change the Earth quickly, like an earthquake, and things that change it very slowly, like a river carving a valley?",
-      "standards": [
-        "acara-v9:AC9S5U02",
-        "ngss-k5:2-ESS1-1"
-      ],
-      "ageRangeStart": 7,
-      "ageRangeEnd": 9
     },
     {
       "id": "mt_LQt4vnKeB4",
@@ -42679,17 +42595,20 @@
       "subject": "Science",
       "domain": "Volcanoes & Earthquakes",
       "name": "Fast & Slow Earth Changes",
-      "description": "Understand that Earth's surface changes: some changes are quick (eruptions, earthquakes) and some are slow (wind, water wearing away rock)",
+      "description": "Use observations and evidence from multiple sources to explain that Earth's surface changes both quickly (volcanic eruptions, earthquakes, landslides) and slowly (erosion by wind and water, mountain building, canyon carving)",
       "centrality": 0.02032520325203252,
       "evidence": [
-        "Give an example of a quick change to Earth's surface like a volcanic eruption",
-        "Give an example of a slow change to Earth's surface like erosion by wind or water",
-        "Compare quick and slow changes and explain the difference"
+        "Give at least two examples of rapid Earth-surface changes (e.g. volcanic eruption, earthquake, landslide)",
+        "Give at least two examples of slow Earth-surface changes (e.g. erosion by wind or water, canyon carving, mountain building)",
+        "Use evidence from text, images, or observations to compare quick and slow changes and explain the difference"
       ],
       "assessmentPrompt": "If you point out a cliff being worn away by waves, can {{name}} explain that this happens slowly, while a volcanic eruption or earthquake changes the land quickly?",
-      "standards": [],
-      "ageRangeStart": 5,
-      "ageRangeEnd": 7
+      "standards": [
+        "acara-v9:AC9S5U02",
+        "ngss-k5:2-ESS1-1"
+      ],
+      "ageRangeStart": 6,
+      "ageRangeEnd": 8
     },
     {
       "id": "mt_BLQ2_OXPod",
@@ -42804,15 +42723,15 @@
       "type": "CONCEPTUAL",
       "subject": "Science",
       "domain": "Volcanoes & Earthquakes",
-      "name": "Pompeii & Vesuvius",
-      "description": "Know the story of Pompeii: a Roman city buried by the eruption of Mount Vesuvius in 79 AD, preserved under volcanic ash, and rediscovered by archaeologists centuries later",
+      "name": "Volcanology of Mount Vesuvius",
+      "description": "Explain the volcanic processes and hazards of Mount Vesuvius's 79 CE eruption — explosive ash fall, pyroclastic flows, and volcanic gases — and why stratovolcanoes pose severe hazards to nearby settlements",
       "centrality": 0.009146341463414634,
       "evidence": [
-        "Retell the key events: Vesuvius erupted, Pompeii was buried under ash",
-        "Explain that the ash preserved the city, its buildings, and even people's shapes",
-        "Describe how archaeologists uncovered the city and what we can learn from it"
+        "Describe how an explosive eruption of Mount Vesuvius produced towering ash plumes, ash fall, and fast-moving pyroclastic flows",
+        "Explain how volcanic ash and pyroclastic deposits rapidly buried the surrounding landscape and why explosive eruptions are hazardous",
+        "Compare volcanic hazards of an explosive stratovolcano like Vesuvius with gentler effusive lava flows"
       ],
-      "assessmentPrompt": "If {{name}} sees a picture of the ruins of Pompeii, can they tell the story of how a Roman city was buried by a volcanic eruption and then found again hundreds of years later?",
+      "assessmentPrompt": "Can {{name}} explain the volcanic hazards of Mount Vesuvius — specifically how explosive ash fall and fast-moving pyroclastic flows differ from slow lava flows and why they make stratovolcanoes so dangerous?",
       "standards": [],
       "ageRangeStart": 7,
       "ageRangeEnd": 9

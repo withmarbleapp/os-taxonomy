@@ -1,13 +1,13 @@
 {
   "schemaVersion": 2,
   "version": "v1",
-  "topicFileSha256": "04883b61bb0cafc09f2f127b9b1e105db60821d195e5979465cdfdd503bd2dd1",
+  "topicFileSha256": "b38396ec24606b69254782a986d6fab66b280efb2b937adb303416ecd07a438a",
   "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
   "digestContract": "authored-research-json-v1",
-  "recordCount": 1794,
+  "recordCount": 1790,
   "coverage": {
-    "topicCount": 1814,
-    "withResearch": 1794,
+    "topicCount": 1810,
+    "withResearch": 1790,
     "withoutResearch": 20,
     "bySubject": {
       "Computing": {
@@ -16,8 +16,8 @@
         "withoutResearch": 0
       },
       "English": {
-        "topics": 328,
-        "withResearch": 326,
+        "topics": 327,
+        "withResearch": 325,
         "withoutResearch": 2
       },
       "Geography": {
@@ -41,8 +41,8 @@
         "withoutResearch": 0
       },
       "Mathematics": {
-        "topics": 516,
-        "withResearch": 513,
+        "topics": 514,
+        "withResearch": 511,
         "withoutResearch": 3
       },
       "Personal & Social Development": {
@@ -51,8 +51,8 @@
         "withoutResearch": 0
       },
       "Science": {
-        "topics": 561,
-        "withResearch": 550,
+        "topics": 560,
+        "withResearch": 549,
         "withoutResearch": 11
       },
       "Art & Design": {
@@ -55629,7 +55629,7 @@
             "nextMove": "Hazards can't be eliminated, only their impacts reduced; discuss residual risk.",
             "distractor": null,
             "revealedBy": "Expects total elimination rather than reduced impact.",
-            "reteachPrerequisiteId": "mt_ZJu8s-Q1xa",
+            "reteachPrerequisiteId": "mt_adpdEaKEBC",
             "id": "diagnostic_ab4d1c74fffdbe393171c7fb"
           }
         ],
@@ -87578,197 +87578,6 @@
     {
       "schemaVersion": 2,
       "namespace": "v1",
-      "topicId": "mt_hniI4E-OCE",
-      "pedagogy": {
-        "summary": "• Age/Topic — Ages 7-8. Determine whether a quantity (initially up to 20) is odd or even by pairing objects: even = every object has a partner (no leftover); odd = one left over. Even numbers can be written as two equal addends (8 = 4 + 4).\n• Standards — UK (DfE NC Mathematics): counting in 2s and recognising odd/even patterns support number-structure work (KS1→Y3).\n• Standards — US (CCSS-M): 2.OA.3 'determine whether a group of objects (up to 20) has an odd or even number of members, e.g. by pairing objects or counting them by 2s; write an equation to express an even number as a sum of two equal addends'.\n• Operational details — Build odd/even from the concrete pairing action (line up objects in twos; is there a lone one?), link to skip-counting in 2s, and connect to the doubles fact (even = double of something). Later generalise the digit rule (look at the ones/last digit) but ground it first in the pairing structure so the rule is understood, not memorised.\n• Checkpoint — Tier A (age 7, emerging): pairs objects to decide odd/even up to ~10. Tier B (age 7-8, secure): decides odd/even to 20 by pairing or counting in 2s and writes an even number as n + n. Tier C (age 8, extending): states and justifies the last-digit rule (0,2,4,6,8) and predicts odd/even for larger numbers.",
-        "bestPractices": [
-          "Anchor in the pairing action first: arrange in twos and check for a leftover — the definition, not a memorised list.",
-          "Link to counting in 2s and to doubles (even numbers are doubles), connecting three ideas.",
-          "Have children write even numbers as equal addends (8 = 4 + 4) to formalise 'made of pairs'.",
-          "Introduce the last-digit shortcut only AFTER the pairing meaning is secure, and justify it via the pairs in the ones.",
-          "Use two-column / ten-frame arrangements so 'paired vs one sticking out' is visually obvious."
-        ],
-        "keyRepresentations": [
-          "Objects arranged in two rows / pairs (leftover = odd)",
-          "Ten-frame (pairs in columns; a lone counter shows odd)",
-          "Number track coloured by odd/even (alternating pattern)",
-          "Counting-in-2s hops on a number line",
-          "Doubles facts (n + n) linked to even numbers"
-        ],
-        "commonMisconceptions": [
-          "Thinking odd/even is about being 'big/small' or arbitrary, not about pairing.",
-          "Confusing odd/even with the count of digits or with multiples of other numbers.",
-          "Believing 0 is odd, or being unsure whether 0/2 are even.",
-          "Memorising the last-digit rule with no grasp of why (can't justify).",
-          "Miscounting pairs and so misclassifying near-boundary numbers."
-        ]
-      },
-      "learn": {
-        "summary": "For ages 7-8: build the meaning of odd/even from the pairing action — line up objects two-by-two and check for a leftover (even = everything pairs, odd = one left over). Ground the concept in pairing, counting in 2s, and doubles (even = n + n) before introducing the last-digit shortcut, so the rule is understood rather than memorised.",
-        "activities": [
-          {
-            "title": "Pair-them-up frame",
-            "feedback": [
-              "If the learner thinks odd/even depends on the number being big or small, show a small odd number and a large even number side by side so size is decoupled from parity.",
-              "When a counter is stranded, highlight it (e.g. it glows or wobbles alone) and name it 'the leftover with no partner — that's what odd means'.",
-              "When the slider ticks up, prompt: 'Did adding one make a new pair, or leave one stranded? What does that make the number now?'",
-              "When a child writes 8 = 4 + 4, connect it to the frame: 'four pairs, or two equal groups of four — that's why it's even.'"
-            ],
-            "rationale": "Odd/even is defined by the pairing action, so letting the child change the count and watch the parity flip makes the alternating structure and the doubles link concrete. The live recolouring, lone-counter highlight, slider, and equal-addends strip are optional interaction examples that make the pairing mechanism visible; they are not required mechanisms.",
-            "learnerActions": [
-              "Choose a number of counters (start up to 10, then up to 20) and drop them into a two-row frame so they arrange into pairs.",
-              "Look at the result: if one counter is left with no partner the number is ODD; if every counter is matched the number is EVEN.",
-              "Use a slider or counter to add one and remove one, watching whether the lone counter appears or disappears each time.",
-              "Say out loud what changes each step: adding one either strands a single counter (makes it odd) or creates a new pair (makes it even).",
-              "Use an 'equal addends' strip to write each even number as n + n (e.g. 8 = 4 + 4)."
-            ],
-            "intendedInsight": "A number is even when its objects pair with none left over and odd when exactly one is left over; because adding one either completes a pair or strands a single, odd and even alternate, and every even number is a double (n + n).",
-            "id": "activity_fff831d053632d9d26ea2399",
-            "sourceIds": [
-              "citation_9efa6a4de09010671c99ca5d",
-              "citation_c82dd71969dd28fd66506848"
-            ]
-          },
-          {
-            "title": "Predict then check with real counters",
-            "feedback": [
-              "If a child says 13 is even because 'you can split it into 7 and 6', have them line the 7 and 6 up in pairs and show that one is stranded — even means pairs with none left over, so the two groups must be equal.",
-              "If a child answers instantly from size ('even because it's big'), show small and large numbers of each parity so size is clearly not the rule.",
-              "If the reasoning is right ('one left over means odd') but the count slips, slow the one-to-one matching and recount the leftover pile — the concept is intact; support the counting.",
-              "For 0: there is nothing left unpaired, so 0 is even — invite the child to articulate this with the 'none left over' definition."
-            ],
-            "rationale": "A predict-then-check task with a stated reason exposes whether a child treats 'odd' as an unpairable leftover or just as a label, and separates conceptual misunderstanding (unequal-split or size rules) from simple miscounting.",
-            "learnerActions": [
-              "Take a pile of counters (e.g. 13). Before touching them, predict whether they will all get a partner or whether one will be left over, and say why.",
-              "Pair them two-by-two to check your prediction.",
-              "Discuss: why is 13 odd but 12 even — what changes when you add one more?",
-              "Tackle a friend's claim that 'zero is odd because there's nothing to pair', and decide whether 0 is odd or even.",
-              "Try reasoning about a large number (e.g. 100 or 24 or 47): how could you tell odd or even without pairing every one?"
-            ],
-            "intendedInsight": "Parity is about whether everything pairs with nothing left over, not about size or whether the number can be split into any two groups; this reasoning generalises to larger numbers.",
-            "id": "activity_368acec6b471404e6d2ed991",
-            "sourceIds": [
-              "citation_9efa6a4de09010671c99ca5d"
-            ]
-          },
-          {
-            "title": "Counting in 2s and the last-digit rule",
-            "feedback": [
-              "If a child recites the last-digit rule but cannot justify it, pair up a ten to show it makes 5 pairs with none left over, then return to pairing in the ones and ask why those digits leave no leftover.",
-              "If skip-counting and pairing give different answers, recount together — both methods should agree for the same number.",
-              "Link each even result back to a double (n + n) to reinforce that even numbers are made of pairs."
-            ],
-            "rationale": "The last-digit shortcut is introduced only after the pairing meaning is built, so it is understood and justifiable rather than memorised; counting in 2s and the coloured number track connect three representations of the same idea. This activity targets the extending tier (Tier C) where children justify the rule and predict for larger numbers.",
-            "learnerActions": [
-              "Count a group by 2s (hop along a number line in twos) to decide if the total is even, and compare this with the pairing result for the same number.",
-              "Colour a number track by odd and even to reveal the alternating pattern.",
-              "After the pairing meaning is secure, look at the ones digit of several numbers (e.g. 20, 12, 24, 16, 18, 47, 53) and notice which digits (0,2,4,6,8) go with even.",
-              "State and justify the last-digit rule by reasoning that every ten makes 5 pairs with none left over, so whether there is a leftover depends only on the ones; then use it to predict the parity of a larger number."
-            ],
-            "intendedInsight": "Counting in 2s, the alternating number-track pattern, and the last-digit rule all describe the same pairing structure; the digit shortcut is a justified consequence of pairing, not a memorised fact.",
-            "id": "activity_64c5139425dd44bded083cd4",
-            "sourceIds": [
-              "citation_c82dd71969dd28fd66506848",
-              "citation_a9188e6bb5e2a4c3fd35c70c"
-            ]
-          }
-        ],
-        "constraints": [
-          "Anchor the concept in the pairing action first; introduce the last-digit shortcut only after the pairing meaning is secure and have children justify it: every ten splits into 5 pairs with none left over, so only the ones can leave a leftover.",
-          "'Even' means pairs with none left over — equal pairing. Splitting a number into any two groups (e.g. 13 as 7 and 6) does not make it even; the groups must be equal.",
-          "0 is even (nothing is left unpaired); address the 'zero is odd' claim explicitly rather than leaving it ambiguous.",
-          "Decouple parity from size: deliberately show small odd numbers and large even numbers so children do not infer parity from magnitude.",
-          "A sorting/categorising or multiple-choice task (sort into odd/even bins, fill 8 = __ + __, choose and explain) is suitable for consolidation once the pairing meaning is built; such a task can check or reinforce classification but does not by itself elicit the independent pairing construction and explanation.",
-          "A static paired-vs-leftover illustration with tap-to-reveal is a useful reference, but it cannot be manipulated by the child; the alternation insight is stronger when the learner changes the count and watches the parity flip.",
-          "Use two-column / ten-frame arrangements so 'paired vs one sticking out' is visually obvious; these can be physical counters or an on-screen model."
-        ],
-        "reviewNotes": [
-          "This is an agent semantic rewrite of saved teaching research without fresh source verification; sources were NOT re-fetched. Activities are research-informed proposals, not validated interventions.",
-          "Two of the three cited sources (CCSS 2.OA.3 and the NCETM pairing-before-rule claim) are marked verified:false in the source row; the DfE National Curriculum claim is marked verified:true. Do not treat the unverified claims as confirmed.",
-          "The source material frames open dialogue and 3D manipulatives as 'poor' fits for this concept. Those are catalog fit rankings, not evidence of universal inefficacy — discussion is used productively here in the predict-then-check and zero-is-even reasoning, and the planar nature of pairing is a specific reason 3D adds little for this particular task, not a universal law.",
-          "Self-audit: pairing/parity logic checked — adding one to an even number strands a single (odd); adding one to an odd number completes a pair (even); alternation holds. 0 is even. 8 = 4 + 4 is correct. Ones digits of 20/24 are even, 47/53 are odd. The 'split into 7 and 6' example is correctly flagged as a misconception (unequal groups), not taught as valid.",
-          "The source misconception 'confusing odd/even with the count of digits or with multiples of other numbers' is only implicitly addressed; a dedicated probe could be added if desired."
-        ],
-        "schemaVersion": 2
-      },
-      "assess": {
-        "method": "two_tier",
-        "poeTask": "Give the child 13 counters. Before touching them, ask: 'If you pair these two-by-two, will they all get a partner, or will one be left over?' Have them commit to a prediction and say why, THEN pair to check. The pre-observation reason exposes whether 'odd' is understood as an unpairable leftover or just a label.",
-        "probeDeeper": [
-          "Why is 13 odd but 12 even — what changes when you add one more?",
-          "What if it had been 100 counters — how could you tell odd or even without pairing every one?",
-          "A friend says 'zero is odd because there's nothing to pair.' What would you say?",
-          "Show me with these counters what 'one left over' looks like."
-        ],
-        "correctAnswer": "Odd — if you pair the 13 up (two by two), there is one left over that has no partner; a number is even only when everything pairs with nothing left over.",
-        "errorPatterns": [
-          {
-            "kind": "misconception",
-            "pattern": "'It's even because you can make two groups — 7 and 6.' Treats 'can be split into two groups' as the definition of even, ignoring that the groups must be equal.",
-            "nextMove": "Confront with counters: make the two groups, then line them up in pairs — show 7 and 6 do not match and one is stranded. Define even as 'pairs with none left over'.",
-            "distractor": "Even — you can split it into a group of 7 and a group of 6.",
-            "revealedBy": "Child calls 13 (or 7, 9) even and justifies with any two-way split rather than pairing into twos.",
-            "reteachPrerequisiteId": "mt_OvyoRo47K-",
-            "id": "diagnostic_315d564ef1e338224f61a18b"
-          },
-          {
-            "kind": "misconception",
-            "pattern": "Judges odd/even by how big the number is or whether it 'looks like' a counting-by-twos number, e.g. thinks large numbers are even.",
-            "nextMove": "Ground the judgement in the ones digit and in pairing; show small and large numbers of each parity so size is decoupled from parity.",
-            "distractor": "Even — thirteen is a biggish number so it's even.",
-            "revealedBy": "Child answers instantly from the size of 13 with no pairing reasoning, or says 'even because it's big'.",
-            "reteachPrerequisiteId": "mt_nvdpxAJTBG",
-            "id": "diagnostic_b0ddd4a1628d63163e31de06"
-          },
-          {
-            "kind": "performance",
-            "pattern": "Has the pairing idea but miscounts the counters and reports the wrong leftover, e.g. pairs 12 and forgets the 13th.",
-            "nextMove": "Scaffold the count — slow the one-to-one, recount the leftover pile — do not reteach the odd/even concept, which is intact.",
-            "distractor": null,
-            "revealedBy": "Reasoning is correct ('one left over means odd') but the count of counters or of leftovers slips.",
-            "reteachPrerequisiteId": null,
-            "id": "diagnostic_1bba1ff610100aa8ddcf459b"
-          }
-        ],
-        "responseLevels": {
-          "gap": "Answers from size or an unequal-split rule; calls 13 even, or gives 'odd' with no pairing reason.",
-          "full": "States odd because pairing leaves one over, generalises to 'even = pairs with none left / ends in 0,2,4,6,8', and predicts parity of a new number (e.g. 24, 47) by rule.",
-          "partial": "Says odd and can pair counters to show the leftover for 13, but cannot yet state the general rule or predict a new number without laying it out."
-        },
-        "diagnosticPrompt": "Is 13 odd or even? How do you know?",
-        "whatMakesItDiscriminate": "A child with the pairing/grouping idea says 'odd, because one is left over'. A child who only knows a size rule or a 'split into two groups' rule will accept 13 as even (7 and 6 are two groups) or guess from magnitude, so the REASON — not the answer alone — separates them."
-      },
-      "sources": [
-        {
-          "claim": "Determine whether a group of objects (up to 20) is odd or even by pairing or counting by 2s, and write an even number as a sum of two equal addends (2.OA.3).",
-          "source": "Common Core State Standards for Mathematics, Operations & Algebraic Thinking, Grade 2",
-          "url": "https://www.thecorestandards.org/Math/Content/2/OA/",
-          "verified": false,
-          "id": "citation_9efa6a4de09010671c99ca5d"
-        },
-        {
-          "claim": "Counting in 2s and recognising odd/even number patterns are part of the primary number curriculum.",
-          "source": "DfE National Curriculum in England: Mathematics programmes of study (Key Stage 1 / Year 3 Number)",
-          "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study",
-          "verified": true,
-          "id": "citation_a9188e6bb5e2a4c3fd35c70c"
-        },
-        {
-          "claim": "Odd/even should be grounded in the pairing structure and doubles before the last-digit rule is introduced.",
-          "source": "NCETM Primary Mastery PD: Multiplication & Division / Number structure",
-          "url": "https://www.ncetm.org.uk/in-the-classroom/primary-mastery-professional-development/",
-          "verified": false,
-          "id": "citation_c82dd71969dd28fd66506848"
-        }
-      ],
-      "confidence": "high",
-      "authorship": {
-        "attribution": "claude-opus-4-8 (teaching-research plugin)"
-      }
-    },
-    {
-      "schemaVersion": 2,
-      "namespace": "v1",
       "topicId": "mt_HnKbuCliNS",
       "pedagogy": {
         "summary": "Comparing two fractions that share a numerator or a denominator, by reasoning about the SIZE of the parts rather than the size of the digits. Same denominator: the parts are the same size, so more of them is more (5/6 > 2/6). Same numerator: the same COUNT of parts, but a larger denominator makes each part smaller, so the fraction is smaller (3/8 < 3/4). Both fractions must refer to the same whole. Comparisons are recorded with >, =, <.",
@@ -89754,7 +89563,7 @@
             "nextMove": "Reteach the convention against the origin — 'x is the corridor, count that first, then y up or down the stairs' — using the horizontal number line the child already orders.",
             "distractor": null,
             "revealedBy": "Watch the order of counting: A and B land in the wrong quadrants, mirrored across the diagonal from where they belong.",
-            "reteachPrerequisiteId": "mt_R4AY0LKxfl",
+            "reteachPrerequisiteId": null,
             "id": "diagnostic_c4a014c8183e70043a64965a"
           },
           {
@@ -114801,7 +114610,7 @@
             "nextMove": "Rehearse each direction as a signed change on a signed axis — down subtracts from y, left subtracts from x; predict the coordinate before plotting and check against the grid.",
             "distractor": null,
             "revealedBy": "For '2 down' the y-value increases (or for 'left' the x increases); the translated image goes the wrong way on one axis.",
-            "reteachPrerequisiteId": "mt_R4AY0LKxfl",
+            "reteachPrerequisiteId": "mt_hVpGOEz2kG",
             "id": "diagnostic_497e16f03aef208f2fbdf13a"
           },
           {
@@ -114810,7 +114619,7 @@
             "nextMove": "Re-anchor 'x before y, along then up/down'; check one image vertex together against the grid.",
             "distractor": null,
             "revealedBy": "Reports an image vertex as (y, x) though the plotted point is right; e.g. writes (−1,−4) for a point at (−4,−1).",
-            "reteachPrerequisiteId": "mt_R4AY0LKxfl",
+            "reteachPrerequisiteId": "mt_hVpGOEz2kG",
             "id": "diagnostic_ae7faeb5fc7aa2b1e22375ff"
           }
         ],
@@ -146452,228 +146261,6 @@
           "url": "https://www.ncetm.org.uk/",
           "verified": false,
           "id": "citation_3960f5a6d545c5a412f78907"
-        }
-      ],
-      "confidence": "high",
-      "authorship": {
-        "attribution": "claude-opus-4-8 (teaching-research plugin)"
-      }
-    },
-    {
-      "schemaVersion": 2,
-      "namespace": "v1",
-      "topicId": "mt_R4AY0LKxfl",
-      "pedagogy": {
-        "summary": "Children extend coordinate work to the full plane: plotting and reading points such as (−3,4) and (2,−5) across all four quadrants, naming which quadrant a point lies in, and describing positions where either or both coordinates are negative. The new demand is not the (across, up) convention itself — that carries over from the first quadrant — but reading a SIGNED scale on each axis: a negative x means left of the origin, a negative y means below it, and the numbers run symmetrically outward from 0 in both directions. Success rests on secure directed-number sense fused to the ordered-pair rule.",
-        "bestPractices": [
-          "Anchor both axes as signed number lines meeting at the origin: rehearse pointing and chanting positive and negative values on a counting stick held horizontally (x) and vertically (y), forwards and backwards, so left/below map to negatives (NCETM).",
-          "Emphasise the symmetry about 0 — the numbers mirror outward from the origin — so children read −3 as three to the LEFT, not three to the right.",
-          "Keep the reading rule explicit and mnemonic — 'along the corridor and up (or down) the stairs', 'x is a-cross', 'x before y' — to hold off the perennial y-before-x reversal (NCETM).",
-          "Always plot the first coordinate along x from the origin THEN the second along y, treating each sign as a direction, not a decoration on the digit.",
-          "Name the four quadrants by the sign pattern of their points (+,+), (−,+), (−,−), (+,−) so 'which quadrant?' becomes a reading of the two signs, and connect this to reflections in the axes.",
-          "Use problems that force reasoning across quadrants (find the fourth vertex of a square given (3,0), (0,3), (−3,0)) rather than isolated plotting, so signs must be coordinated."
-        ],
-        "keyRepresentations": [
-          "Four-quadrant coordinate grid with the origin and both signed axes labelled",
-          "Counting stick / number line held horizontally and vertically to model signed movement along each axis",
-          "Thermometer or below-ground scale as a familiar signed vertical axis",
-          "Sign-pattern labels for the four quadrants: (+,+), (−,+), (−,−), (+,−)"
-        ],
-        "commonMisconceptions": [
-          "Moving the wrong way for a negative coordinate — counting right for −3 or up for −5 — through weak grasp of order on a signed scale.",
-          "Putting the y-coordinate before the x-coordinate, placing the point in the wrong quadrant.",
-          "Mis-ordering negatives (treating −5 as further out than −3 because 5>3), so points on a negative axis are misplaced.",
-          "Counting from '1' at the origin instead of '0', landing one square off."
-        ]
-      },
-      "learn": {
-        "summary": "Children extend coordinate work to all four quadrants: plotting and reading points such as (−3,4) and (2,−5), naming which quadrant a point lies in, and reasoning about positions where either or both coordinates are negative. The new demand is reading a SIGNED scale on each axis — a negative x means left of the origin, a negative y means below it, with numbers running symmetrically outward from 0 — fused to the ordered-pair (across, then up/down) rule. Live plotting with immediate feedback lets wrong-direction and reversed placements surface and be corrected; discrete practice items and labelled grids can check and clarify but elicit less of the felt signed movement.",
-        "activities": [
-          {
-            "title": "Plot it as a signed journey from the origin",
-            "feedback": [
-              "If (−3,4) lands in the top-right (first) quadrant, the x-move went the wrong way: count the negative as LEFT from 0 and re-plot.",
-              "If the point lands as if it were (4,−3), the pair was reversed — move along x first ('along the corridor, then up or down the stairs').",
-              "Linked feedback that lights each axis's signed count as the marker travels makes the two moves and the landing quadrant visible together.",
-              "Reflecting (−3,4) in the x-axis gives (−3,−4) — the y-sign flips and the point drops to the third quadrant; check which single sign changed."
-            ],
-            "rationale": "Plotting on a signed grid is direct manipulation: the child performs two signed movements and can see a wrong direction or a reversed pair immediately, which is where signed-coordinate errors surface. Reading the quadrant from the sign pattern and linking sign flips to reflection connects the skill to geometry the child already knows.",
-            "learnerActions": [
-              "On a four-quadrant grid with a labelled origin and signed axes, plot (−3,4): move LEFT 3 along the x-axis from the origin, then UP 4 along the y-axis, treating each sign as a direction.",
-              "Name the quadrant from its sign pattern: (−,+) is the second (top-left) quadrant.",
-              "Plot (2,−5) (two right, five down) and (−4,−1) (four left, one down), naming each quadrant from its two signs.",
-              "If a live tool is available, place the marker yourself and watch it replay the two signed moves; if you counted right for the −3 and landed in the (+,+) quadrant, notice the mismatch and re-plot reading the minus as 'left'.",
-              "Where offered, use a reflect-in-axis toggle to flip (−3,4)↔(3,4)↔(3,−4) and watch a single sign change hop the point across an axis."
-            ],
-            "intendedInsight": "A minus sign is a DIRECTION (left of, or below, the origin), not decoration on the digit; the quadrant is read directly from the pair of signs, and flipping one sign reflects the point across an axis.",
-            "id": "activity_cb4b031d02db1340c979d425",
-            "sourceIds": [
-              "citation_3e83cc79641b9538c8c566e8",
-              "citation_5ce0523dc425dcc9be9ac795"
-            ]
-          },
-          {
-            "title": "Anchor each axis as a signed number line",
-            "feedback": [
-              "If the child taps the origin while saying 'one', re-establish the origin as 0 and count moves from there; otherwise every point lands one square off.",
-              "If −5 is placed nearer the origin than −3 because 5>3, count steps out from 0 on the line: −5 is five steps out, −3 is three.",
-              "A counting stick or washing-line chanted in both directions makes the symmetry about 0 audible and visible."
-            ],
-            "rationale": "Secure directed-number sense underpins signed plotting; ordering negatives is genuinely hard because children treat magnitude as value, and number-line / thermometer / depth models address this by foregrounding position on the scale.",
-            "learnerActions": [
-              "Treat the x-axis as a horizontal number line and the y-axis as a vertical one, both meeting at 0 at the origin.",
-              "Point and chant positive and negative values along a counting stick held horizontally, then vertically, forwards and backwards, so left and below map to negatives.",
-              "Use a thermometer or below-ground/depth scale as a familiar signed vertical axis.",
-              "Count the MOVES from the origin (which is 0), not the lines including it, so you do not land one square off.",
-              "Say aloud why −3 goes three to the LEFT: the numbers mirror symmetrically outward from 0."
-            ],
-            "intendedInsight": "Each axis is a signed number line symmetric about 0; reading position (not the bare digit) on that scale is what fixes direction and ordering.",
-            "id": "activity_d6daa559d861fa24a5898e72",
-            "sourceIds": [
-              "citation_d273d7e4e740e4060ae057d7",
-              "citation_5ce0523dc425dcc9be9ac795"
-            ]
-          },
-          {
-            "title": "Reason across quadrants and name the quadrant from the signs",
-            "feedback": [
-              "If a quadrant is named by memorised position rather than sign pattern, re-read the two signs: (−,−) is the third (bottom-left) quadrant.",
-              "If the child says (−3,0) is further from the origin than (−5,0), count steps from 0 along the negative axis.",
-              "For the square, use the symmetry about the origin: the vertex opposite (0,3) completes it, so the fourth vertex is (0,−3)."
-            ],
-            "rationale": "Problems that force coordination of signs across quadrants, and distinguishing distance-from-0 from the digit, reveal whether the child reads signs as direction and can transfer to unplotted points rather than reaching a square by rote.",
-            "learnerActions": [
-              "Without plotting, state which quadrant (−2,−7) lies in and explain how you can tell from the two signs.",
-              "Find the fourth vertex of a square given three vertices such as (3,0), (0,3), (−3,0), coordinating the signs rather than plotting in isolation.",
-              "Compare (−5,0) and (−3,0): decide which is further from the origin and justify it by position on the negative scale (five to the left versus three).",
-              "Label each quadrant by its sign pattern: (+,+), (−,+), (−,−), (+,−), and connect this to reflections in the axes.",
-              "Respond to a counterexample: 'A friend plotted (−3,4) in the top-right — what would you say?' (a negative x must go left)."
-            ],
-            "intendedInsight": "For a point with two non-zero coordinates, quadrant membership is a reading of the two signs; a point with a zero coordinate, such as (3,0), (0,3) or (−5,0), lies on an axis and is in no quadrant. Coordinating signs across quadrants and comparing negatives by distance from the origin transfers the skill beyond single plots.",
-            "id": "activity_38b9b00a4fce014d14ce8961",
-            "sourceIds": [
-              "citation_057cbaa9de0730bac056d28c",
-              "citation_3e83cc79641b9538c8c566e8"
-            ]
-          },
-          {
-            "title": "Check and diagnose with targeted items",
-            "feedback": [
-              "Picking the sign-flipped option signals a sign was read as decoration; return to reading the minus as direction.",
-              "Picking the reversed-pair option signals y-before-x; re-anchor 'x before y'."
-            ],
-            "rationale": "Well-designed items assess cleanly and the pattern of wrong options chosen can pinpoint the misconception, but recognition and single-step plotting elicit less independent, felt signed movement than live plotting, so they complement rather than replace it.",
-            "learnerActions": [
-              "Tap/draw to plot (−3,4); choose which quadrant (2,−5) is in; fill in the coordinates of a plotted point; put −5, −3, 0, 2 in order along an axis.",
-              "For multiple-choice quadrant questions, the wrong options should encode real errors — the reversed point, the same point with one sign flipped, and the point mis-ordered on the negative scale — so a wrong answer shows which misconception is present."
-            ],
-            "intendedInsight": "Discrete items confirm the skill and diagnose which specific error (reversal, sign-as-decoration, or mis-ordered negatives) is present.",
-            "id": "activity_4e87a423743f17f45ea389e3",
-            "sourceIds": [
-              "citation_057cbaa9de0730bac056d28c"
-            ]
-          }
-        ],
-        "constraints": [
-          "The (across, then up/down) ordering convention carries over from the first quadrant; the genuinely new demand is reading the SIGNED scale on each axis, so secure directed-number sense is a prerequisite.",
-          "Recognition-only practice items confirm and diagnose but do not by themselves elicit independent construction of the two signed movements; pair them with actual plotting where possible.",
-          "A static labelled four-quadrant grid can reveal a point's signed path and each quadrant's sign pattern on tap, which clarifies layout, but it does not let the child plot and self-check, which is where signed errors surface — treat it as a scaffold.",
-          "Keep to the 2D plane for this objective; introducing a third axis brings octants and z-values beyond this topic and would obscure the signed 2D reading.",
-          "Reflect-in-axis toggles, axis-lighting counts, and live replay are optional feedback examples that make the mechanism concrete; they are not mandatory.",
-          "Always count MOVES from the origin (0), not the grid lines including it, to avoid the one-square-off error."
-        ],
-        "reviewNotes": [
-          "This is an agent semantic rewrite of saved teaching research without fresh source verification; sources were not re-fetched. Activities are research-informed proposals, not validated interventions.",
-          "The square example (vertices (3,0), (0,3), (−3,0)) has fourth vertex (0,−3) if the intended figure is a square centred on the origin (verified: right angle at (0,3), diagonal length 6); confirm the intended shape before use, as other three-point arrangements could complete different quadrilaterals.",
-          "One cited claim (National Curriculum, all-four-quadrants with negatives) is marked verified:false in the source row; treat its evidential weight accordingly.",
-          "The original source framed the live-plotting tool as uniquely building fluency and a conversation/3D as unable to teach this; softened to scoped affordances/limits without asserting comparative efficacy, which the exact sources do not establish."
-        ],
-        "schemaVersion": 2
-      },
-      "assess": {
-        "method": "performance_task",
-        "poeTask": null,
-        "probeDeeper": [
-          "Point at (2,−5): 'How did you know to go down rather than up for the −5?' (listen for the sign read as direction, not a rule recited).",
-          "'Which quadrant would (−2, −7) be in, without plotting it? How can you tell?' (tests reading the quadrant from the two signs alone).",
-          "Counterexample: 'A friend plotted (−3,4) up here in the top-right. What would you say to them?' (elicits that a negative x must go left, exposing the sign-as-decoration error).",
-          "'If you reflect (−3,4) in the x-axis, what are the new coordinates and which quadrant is it in now?' (links sign change to reflection across an axis)."
-        ],
-        "correctAnswer": "The child moves along x first then y, treating each sign as a direction — (−3,4) three left and four up (second quadrant), (2,−5) two right and five down (fourth quadrant), (−4,−1) four left and one down (third quadrant) — labels each pair as (across, up), names the quadrant from the sign pattern, and reasons that (−5,0) is further from the origin than (−3,0) because −5 is further along the negative scale (five to the left versus three).",
-        "errorPatterns": [
-          {
-            "kind": "misconception",
-            "pattern": "Moves the wrong way for a negative coordinate — counts right for −3 or up for −5 — treating the minus as decoration rather than a direction",
-            "nextMove": "Rehearse the axis as a signed number line with a counting stick — negatives go left/down from 0, symmetric about the origin; re-plot reading the sign as the direction.",
-            "distractor": null,
-            "revealedBy": "(−3,4) lands in the first quadrant instead of the second; the child counts away from 0 in the positive direction regardless of sign.",
-            "reteachPrerequisiteId": "mt_RVK655t391",
-            "id": "diagnostic_9b836fbf84f7c6f141c8dae0"
-          },
-          {
-            "kind": "interference",
-            "pattern": "Puts the y-coordinate before the x-coordinate, so the point lands in the wrong place",
-            "nextMove": "Re-anchor 'along the corridor, then up/down the stairs', 'x before y'; check one point together, moving x first.",
-            "distractor": null,
-            "revealedBy": "(−3,4) plotted as if (4,−3) — wrong quadrant — though the child clearly used both numbers; often surfaces as a swapped quadrant.",
-            "reteachPrerequisiteId": "mt_i5_HnoFOYw",
-            "id": "diagnostic_4cda41a00c7232d6b609910d"
-          },
-          {
-            "kind": "misconception",
-            "pattern": "Mis-orders negatives, treating −5 as nearer the origin than −3 (or vice versa) because 5>3 — magnitude read as value",
-            "nextMove": "Use a number line / thermometer through 0: count steps from the origin, showing −5 is five steps out and −3 is three; contrast distance-from-0 with the digit.",
-            "distractor": null,
-            "revealedBy": "Says (−3,0) is further from the origin than (−5,0), or spaces negative points as if −5 sits between 0 and −3.",
-            "reteachPrerequisiteId": "mt_RVK655t391",
-            "id": "diagnostic_976c5e84b86f697390e3e2f1"
-          },
-          {
-            "kind": "misconception",
-            "pattern": "Counts from '1' at the origin rather than '0', landing one square short or long",
-            "nextMove": "Establish the origin as 0; count the MOVES from the origin, not the lines including it; re-plot one point together.",
-            "distractor": null,
-            "revealedBy": "Every plotted point is consistently one square off along an axis; the child taps the origin as they say 'one'.",
-            "reteachPrerequisiteId": null,
-            "id": "diagnostic_be19581e90138b84b78d1b63"
-          }
-        ],
-        "responseLevels": {
-          "gap": "Cannot reliably place signed points — ignores signs or reverses the pair, so points land in the wrong quadrants — and cannot compare negatives on a scale (thinks −3 is further out than −5).",
-          "full": "Plots points in all four quadrants by reading each sign as a direction (x then y), labels them (across, up), names each quadrant from its sign pattern, orders negatives correctly by distance from the origin, and transfers — e.g. states a point's quadrant without plotting and predicts the effect of reflecting it in an axis.",
-          "partial": "Plots first-quadrant and single-negative points but falters when both coordinates are negative or when asked to justify — e.g. reaches the right square by rule yet cannot explain WHY −3 goes left, or names quadrants by memorised position rather than by sign pattern, and mis-orders negatives on the scale. Executes the steps but cannot connect sign to direction or transfer to an unplotted point."
-        },
-        "diagnosticPrompt": "Put a four-quadrant grid with a labelled origin and signed axes in front of the child. Say: 'Plot these three points and label each with its coordinates: (−3, 4), (2, −5), and (−4, −1). For each one, tell me which quadrant it is in. Then look at (−5, 0) and (−3, 0) — which is further from the origin, and how do you know?' Set the task and WATCH how each point is reached from the origin; do not explain the axes.",
-        "whatMakesItDiscriminate": "Points with mixed signs give a DIFFERENT landing quadrant for a child who reads signs as directions than for one who ignores the sign, reverses the pair, or mis-orders negatives — each error sends the point to a distinct, visible wrong place. Watching the origin-to-point movement (which axis first, which direction) reveals the reasoning directly, and the (−5,0) vs (−3,0) question isolates negative-scale ordering from the plotting itself."
-      },
-      "sources": [
-        {
-          "claim": "For the Year 6 objective 'read and plot coordinates in all four quadrants', two named misconceptions are putting the y-coordinate before the x-coordinate, and misplaced positions due to a lack of understanding of the order of negative numbers on a scale.",
-          "source": "NCETM 'Misconceptions with the Key Objectives'",
-          "url": "https://www.ncetm.org.uk/media/cocnx0it/misconceptions-with-the-key-objectives2.doc",
-          "verified": true,
-          "id": "citation_057cbaa9de0730bac056d28c"
-        },
-        {
-          "claim": "Recommended teaching includes mnemonics ('along the corridor and up the stairs', 'x is a-cross', 'x before y'), chanting positive and negative numbers on a counting stick held both horizontally and vertically for the two axes, and referring to the symmetry of the numbers about 0.",
-          "source": "NCETM 'Misconceptions with the Key Objectives'",
-          "url": "https://www.ncetm.org.uk/media/cocnx0it/misconceptions-with-the-key-objectives2.doc",
-          "verified": true,
-          "id": "citation_5ce0523dc425dcc9be9ac795"
-        },
-        {
-          "claim": "Children find ordering negative integers difficult — numbers less than zero represent 'the non-existent' and the idea that 0 is greater than −1 is hard; the underlying error is treating the magnitude/digit as the value rather than the position on the scale, best addressed with number-line, washing-line, thermometer and swimming-pool (depth) models.",
-          "source": "NCETM 'Misconceptions with the Key Objectives' (Year 5 ordering objective)",
-          "url": "https://www.ncetm.org.uk/media/cocnx0it/misconceptions-with-the-key-objectives2.doc",
-          "verified": true,
-          "id": "citation_d273d7e4e740e4060ae057d7"
-        },
-        {
-          "claim": "Year 6 pupils should describe positions on the full coordinate grid (all four quadrants), including with negative numbers.",
-          "source": "UK National Curriculum, Mathematics KS2 (Year 6 geometry: position and direction)",
-          "url": "https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study",
-          "verified": false,
-          "id": "citation_3e83cc79641b9538c8c566e8"
         }
       ],
       "confidence": "high",
@@ -198721,186 +198308,6 @@
           "url": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/maths-ks-2-3",
           "verified": true,
           "id": "citation_5069281043b19c44ad47470a"
-        }
-      ],
-      "confidence": "high",
-      "authorship": {
-        "attribution": "claude-opus-4-8 (teaching-research plugin)"
-      }
-    },
-    {
-      "schemaVersion": 2,
-      "namespace": "v1",
-      "topicId": "mt_ZJu8s-Q1xa",
-      "pedagogy": {
-        "summary": "At ages 7–8 this topic is about sorting familiar Earth events onto a fast↔slow timescale using evidence — earthquakes and volcanic eruptions happen in seconds to days, while erosion, canyon-carving and mountain-building take an unimaginably long time. It is taught qualitatively (no measured timescales), using dramatic before/after images and time-lapse video to make slow changes visible, and by having children gather evidence from several sources (text, images, video) to justify each classification.",
-        "bestPractices": [
-          "Contrast concrete, familiar examples at each end — an earthquake or eruption (fast) against erosion, a carved canyon or a rising mountain (slow) — rather than defining the categories abstractly.",
-          "Make slow change visible with time-lapse video and before/after image pairs, since children cannot directly observe processes longer than a lifetime.",
-          "Keep it qualitative — sort as fast vs slow, do NOT quantify timescales (matching the assessment boundary).",
-          "Have children cite evidence from several sources to support the distinction, building the practice of an evidence-based account.",
-          "Address the intuition that land is permanent — use paired images showing the same place changing — and that all geological change is gradual.",
-          "Connect to lived experience (a landslide or flood on the news vs a weathered old wall) to anchor the timescale idea."
-        ],
-        "keyRepresentations": [
-          "A fast↔slow timescale line (seconds → millions of years) with events placed along it.",
-          "Before/after image pairs of the same landscape (a cliff collapse; a slowly widening canyon).",
-          "Time-lapse clips compressing slow processes into seconds.",
-          "A two-column sort: rapid events vs slow processes."
-        ],
-        "commonMisconceptions": [
-          "All changes to the land are slow and gradual — or, conversely, that landscapes are permanent and never change.",
-          "Fast events (earthquakes) and slow processes (erosion) are the same kind of thing.",
-          "Mountains, canyons and coastlines have 'always been there' as they are now.",
-          "Slow processes are not really happening because you cannot see them move."
-        ]
-      },
-      "learn": {
-        "summary": "For ages 7–8, help children sort familiar Earth events onto a fast↔slow timescale using evidence, without quantifying the timescales. Fast events (earthquakes, volcanic eruptions) cause big changes within seconds to days that people can watch happen, though some eruptions continue on and off for months or years. Slow processes (erosion, canyon carving, mountain building) take far longer than a lifetime to make big changes, even if small bits of wearing-away can sometimes be seen. Make slow change believable with before/after image pairs and time-lapse, and have children justify each classification from several sources (text, images, video). The target insight is that 'the land changes' and 'the land changes slowly' are both true.",
-        "activities": [
-          {
-            "title": "Drag-and-play fast↔slow timescale line",
-            "feedback": [
-              "If a child places the canyon near the fast end, ask: 'Could you stand and watch the canyon get deeper the way you could watch a volcano erupt? Why not?' and show time-lapse of a river slowly cutting rock.",
-              "If a child says the canyon was cut quickly in one big flood, acknowledge that very big floods can carve some small gorges quickly, but contrast that with a large canyon like the Grand Canyon, cut by river water and floods repeated over and over for an unimaginably long time.",
-              "Praise a correct sort that gives a reason tied to whether the whole change could be watched happening, not just how dramatic it looks."
-            ],
-            "rationale": "An interactive timeline with time-lapse playback is intended to let children feel the contrast of timescales that the standard targets and to classify events with evidence. The dragging, play control and 'millions of years' dial are optional ways to make the slow-vs-fast mechanism concrete; a simpler paper line with cards works too. Because a slow process cannot be shown in real time, present the playback as a compressed time-lapse analogy. Keep it qualitative — sort fast vs slow without stating measured durations.",
-            "learnerActions": [
-              "Place each Earth event (earthquake, volcanic eruption, river carving a canyon, a rising mountain, a cliff slowly worn back by waves) onto a line labelled from 'seconds' at one end to 'millions of years' at the other.",
-              "Play each event: a fast event like an earthquake is shown at about real speed and jolts the ground almost at once, while a slow one like a canyon deepening only becomes visible after you scrub a 'millions of years' control and watch the river do its slow work — this is a sped-up, compressed model of the slow process, not real time.",
-              "Put an earthquake and a canyon side by side on the line and describe, in your own words, how they are at opposite ends.",
-              "For each event you called 'slow', name a piece of evidence (rock layers built up over time, worn stone, a time-lapse made from real photos of a cliff or riverbank) that shows the change happens gradually over a long time; remember the sped-up canyon animation is a model, not evidence by itself."
-            ],
-            "intendedInsight": "Both fast events and slow processes reshape the land, but fast ones make big changes in moments to days while slow ones take far longer than a lifetime; being unable to watch a whole change happen does not mean it is not happening.",
-            "id": "activity_80ff4b972a998469ab3fb441",
-            "sourceIds": [
-              "citation_b3519c2f7de62d8e6f97bcfd",
-              "citation_ca002a6631c6781345fe166d"
-            ]
-          },
-          {
-            "title": "Before/after detective with a tappable landscape",
-            "feedback": [
-              "If a child insists a feature 'has always been there exactly like that', show the before/after pair for that same place and point out what differs.",
-              "When a child notices a difference and links it to how long the change would take, confirm and connect to a real example (a landslide on the news vs a weathered old wall)."
-            ],
-            "rationale": "Tappable before/after pairs are developmentally approachable for this age and are intended to address the intuition that land is permanent. A fixed set of image pairs can introduce the idea, but on its own it does not let a child watch a slow transformation unfold; pair it with time-lapse so slow change is believable.",
-            "learnerActions": [
-              "Explore a landscape and tap features — a volcano erupting, a fault that slipped during an earthquake, a canyon, a cliff slowly worn back by waves — to reveal whether each change was fast or slow along with a before/after image pair (photos for quick changes; drawings or reconstructions for changes too slow to photograph).",
-              "For each feature, say out loud what is different between the 'before' and 'after' pictures.",
-              "Decide whether that change could happen quickly or only over a very long time, and explain how you decided."
-            ],
-            "intendedInsight": "Paired images of the same place show that landscapes are not permanent; some features changed quickly and others changed over a time far longer than a lifetime.",
-            "id": "activity_5061ffef36015914cbbba846",
-            "sourceIds": [
-              "citation_9eb01455391b29e048fd0280"
-            ]
-          },
-          {
-            "title": "Evidence-based sort and sequence",
-            "feedback": [
-              "If a child lists only dramatic events as 'changes' and omits erosion, show worn stone steps and an old gravestone or wall whose carved letters have faded as evidence that slow wearing-away is still change.",
-              "If a child sorts by drama (e.g. calls a canyon fast because it looks big), redirect to the observability test: could you watch the whole change happen from start to finish?",
-              "Reinforce sorts that are justified by cited evidence rather than by guessing."
-            ],
-            "rationale": "Categorising, sequencing and transferring to a new event is intended to check the fast/slow criterion and the practice of an evidence-based account. Sorting plus self-generated examples asks for construction, not only recognition. Keep it qualitative to match the assessment boundary.",
-            "learnerActions": [
-              "Sort a set of events into two columns: rapid events vs slow processes.",
-              "Give at least two examples of your own for each column (e.g. earthquake, volcanic eruption, landslide, flood for fast; erosion, mountain formation, canyon carving for slow).",
-              "Order the events by roughly how long they take, from quickest to slowest, without stating exact times.",
-              "For the slow processes, point to evidence (rock strata, worn rock, a time-lapse made from real photos) that shows the change is real; a sped-up animation is a model, not evidence by itself.",
-              "Apply the rule to a brand-new event you have not seen before: fast or slow, and how do you know?"
-            ],
-            "intendedInsight": "A useful test for 'fast or slow' is whether the whole change could be watched happening from start to finish, not how dramatic it looks; evidence can support a slow process even when you cannot see it move.",
-            "id": "activity_493b3781d964b12fcbbcf5ed",
-            "sourceIds": [
-              "citation_b3519c2f7de62d8e6f97bcfd"
-            ]
-          }
-        ],
-        "constraints": [
-          "Keep the work qualitative: sort as fast vs slow and sequence roughly, but do NOT ask children to quantify timescales with measured numbers (matches the assessment boundary).",
-          "Playback of a slow process is always a compressed time-lapse, not real time; present it as such so children do not infer the simulation runs at literal true speed.",
-          "Before/after image sets and tappable reveals introduce the idea but cannot by themselves show a slow transformation unfolding; combine with time-lapse so a 'slow' change is believable.",
-          "A recognition sort or multiple-choice check assesses classification but does not by itself elicit the child independently generating examples or citing evidence; include tasks where children produce their own examples and reasons.",
-          "Anchor categories in concrete, familiar examples at each end rather than abstract definitions; connect to lived experience (news footage vs a weathered wall).",
-          "Judge fast vs slow by whether the whole change could be watched happening from start to finish, not by how dramatic it looks."
-        ],
-        "reviewNotes": [
-          "This is an agent semantic rewrite of a saved teaching-research row; sources were NOT re-fetched or re-verified. Activities are research-informed proposals, not validated interventions, and efficacy wording is kept conditional (intended/proposed).",
-          "The third listed source (static/permanent landscape misconception) is marked verified:false in the row; treat the 'documented teaching need' framing as unverified.",
-          "The source row rated a 3D morphing landscape as 'possible but not spatially necessary' and dialogue/conversation as a poor fit for this sorting task; these are catalog-fit opinions, not established pedagogical laws. A 3D time-lapse or a brief spoken discussion could still support this topic. These framings were softened or dropped rather than propagated as universal claims.",
-          "The 'true speed' playback in the original recommendation is necessarily a compressed/relative representation — a canyon cannot literally play in real time; the activity now presents it as a time-lapse analogy rather than literal real-time speed."
-        ],
-        "schemaVersion": 2
-      },
-      "assess": {
-        "method": "two_tier",
-        "poeTask": null,
-        "probeDeeper": [
-          "Could you stand and watch the canyon get deeper the way you could watch a volcano erupt? Why not?",
-          "What evidence would show you that this land used to look different?",
-          "My cousin says mountains have always been exactly that shape. What could you tell him?"
-        ],
-        "correctAnswer": "The volcanic eruption is the quick change (you could watch it happen in hours or days); the river carving the canyon is the slow change (it takes far longer than anyone could watch — many thousands or millions of years). The test is whether you could see the change happening.",
-        "errorPatterns": [
-          {
-            "kind": "misconception",
-            "pattern": "'canyons and mountains have always looked like that — the land doesn't really change' (static-Earth, no deep time)",
-            "nextMove": "Show layered or time-lapse evidence that land is always slowly changing — worn steps, a shrinking cliff, canyon strata — change too slow to watch is still change.",
-            "distractor": "The canyon has always been there, exactly as it is now.",
-            "revealedBy": "treats the present landscape as permanent; denies slow processes reshape land",
-            "reteachPrerequisiteId": null,
-            "id": "diagnostic_ff43a405932819dd6b56b68d"
-          },
-          {
-            "kind": "misconception",
-            "pattern": "'the river cut the canyon quickly, in one big flood' (catastrophist single-event thinking)",
-            "nextMove": "Distinguish a one-off fast event from a process repeated over vast time — a little water, over and over, for an unimaginably long time.",
-            "distractor": "A river cut the whole canyon in a single big flood.",
-            "revealedBy": "assigns a slow process to one dramatic fast event",
-            "reteachPrerequisiteId": null,
-            "id": "diagnostic_468d8d06dae2f923cf342998"
-          },
-          {
-            "kind": "misconception",
-            "pattern": "'only earthquakes and volcanoes really change the land — slow wearing-away doesn't count' (dismisses gradual processes)",
-            "nextMove": "A rusting gate and worn stone steps show slow change is still change; gather evidence of gradual wearing over time.",
-            "distractor": null,
-            "revealedBy": "lists only dramatic events as 'changes' and omits erosion/weathering",
-            "reteachPrerequisiteId": null,
-            "id": "diagnostic_e36dcbfcc2338b127f1c47e5"
-          }
-        ],
-        "responseLevels": {
-          "gap": "Treats the landscape as permanent, or reverses fast/slow (canyon fast; mountains unchanging).",
-          "full": "Classifies events as quick vs slow by whether the change could be observed happening, gives two of each, and cites evidence (strata, worn rock, video) for the slow ones; transfers to a new event.",
-          "partial": "Sorts one or two events correctly but by how dramatic they are rather than by whether the change could be watched; cannot give evidence."
-        },
-        "diagnosticPrompt": "A river carves a deep canyon, and a volcano erupts. One of these changes the land quickly and one very slowly. Which is which — and how do you know?",
-        "whatMakesItDiscriminate": "A child who thinks 'dramatic = fast' or holds a static-Earth view answers by drama or says the canyon was cut quickly. A child reasoning correctly sorts events by whether the change could be observed happening, and can name evidence for the slow ones. The reason tier separates a genuine fast/slow criterion from a guess."
-      },
-      "sources": [
-        {
-          "claim": "2-ESS1-1 brings together evidence that Earth changes operate at contrasting rates. Earthquakes or eruptions can illustrate abrupt events, and erosion slower change; no numerical timescale assessment is required.",
-          "source": "NGSS 2-ESS1-1 (Next Generation Science Standards), fetched verbatim",
-          "url": "https://www.nextgenscience.org/pe/2-ess1-1-earths-place-universe",
-          "verified": true,
-          "id": "citation_b3519c2f7de62d8e6f97bcfd"
-        },
-        {
-          "claim": "ESS1.C distinguishes events that unfold abruptly from changes too slow to follow during a brief observation. This supports comparing records across time without making a specific time-lapse activity an assessed requirement.",
-          "source": "NGSS DCI ESS1.C, on the 2-ESS1-1 page (A Framework for K-12 Science Education)",
-          "url": "https://www.nextgenscience.org/pe/2-ess1-1-earths-place-universe",
-          "verified": true,
-          "id": "citation_ca002a6631c6781345fe166d"
-        },
-        {
-          "claim": "A common student intuition is that landscapes are static/permanent or that all geological change is slow; making slow change visible (before/after, time-lapse) is a documented teaching need.",
-          "source": "General Earth-science education literature (misconceptions of geologic change)",
-          "verified": false,
-          "id": "citation_9eb01455391b29e048fd0280"
         }
       ],
       "confidence": "high",
@@ -276459,7 +275866,7 @@
             "revealedBy": "Adds apostrophes to plain plurals or to possessive its, treating every final s as needing one. Evidence basis: DfE (2013), National curriculum in England: English Appendix 2, vocabulary, grammar and punctuation, Year 2. This is an authored observable performance check against the source-backed requirement, not a documented learner-misconception claim.",
             "nextMove": "Test each word with the two checks (write it in full? belongs to?) and cross out apostrophes that pass neither; practise its/his/hers together as possessives without apostrophes.",
             "distractor": null,
-            "reteachPrerequisiteId": "mt_Z3G_97fnha",
+            "reteachPrerequisiteId": null,
             "id": "diagnostic_de48bff97b5d4edfa4276c3ec16abbba"
           },
           {
@@ -281057,7 +280464,7 @@
             "revealedBy": "Places the apostrophe after an added s on an irregular plural, or before the s for a regular plural owner. Evidence basis: DfE (2013), National curriculum in England: English Appendix 2, vocabulary, grammar and punctuation, Year 4. This is an authored observable reasoning/performance check against the source-backed requirement, not a documented learner-misconception claim.",
             "nextMove": "Use the routine: write the owner word in full (children, birds), then add the apostrophe, then add s only if the owner word does not end in s.",
             "distractor": null,
-            "reteachPrerequisiteId": "mt_Z3G_97fnha",
+            "reteachPrerequisiteId": "mt_mKAZTqItRG",
             "id": "diagnostic_e45749bd54674822821a336c67c3076c"
           }
         ],
@@ -310969,154 +310376,6 @@
     {
       "schemaVersion": 2,
       "namespace": "v1",
-      "topicId": "mt_Z3G_97fnha",
-      "pedagogy": {
-        "summary": "Use the possessive apostrophe with singular nouns to show that something belongs to one person, animal or thing: write the owner word in full, then add 's (the girl's book, the dog's bone, Megan's coat). Distinguish this from the plain plural -s, which takes no apostrophe (the dogs ran).",
-        "bestPractices": [
-          "Use the \"belonging to\" rephrasing (the bone belonging to the dog = the dog's bone) before writing.",
-          "Contrast possessive and plural sentences with pictures showing one owner versus several animals."
-        ],
-        "keyRepresentations": [
-          "\"Belonging to\" rephrasing card",
-          "Owner word + 's routine",
-          "One-owner versus many-animals picture pairs"
-        ],
-        "commonMisconceptions": []
-      },
-      "learn": {
-        "schemaVersion": 2,
-        "summary": "Use the possessive apostrophe with singular nouns to show that something belongs to one person, animal or thing: write the owner word in full, then add 's (the girl's book, the dog's bone, Megan's coat). Distinguish this from the plain plural -s, which takes no apostrophe (the dogs ran).",
-        "activities": [
-          {
-            "title": "Who owns it?",
-            "learnerActions": [
-              "Rephrase \"the tail belonging to the cat\" and \"the bike belonging to Sam\" as \"the cat's tail\" and \"Sam's bike\", writing the owner word first and then 's."
-            ],
-            "intendedInsight": "An apostrophe and s after the owner shows belonging.",
-            "feedback": [
-              "Check the apostrophe is straight after the owner word."
-            ],
-            "rationale": "The task is an authored application of the cited curriculum statement and teaching guidance. The exact example and its effectiveness have not been evaluated with learners.",
-            "id": "activity_99ecdbefda374e599620dd830ff2f5ab",
-            "sourceIds": [
-              "citation_87855c51195b457cab44748e9f0fdf40",
-              "citation_da32594c776844d2b6a06f54495a44ff",
-              "citation_43cc65fe0964455d80e840a1bb9ed352"
-            ]
-          },
-          {
-            "title": "Owner or more than one?",
-            "learnerActions": [
-              "Match sentences such as \"The dogs ran.\" and \"The dog's bowl is red.\" to pictures showing several dogs or one dog with a bowl, and explain why only one sentence has an apostrophe."
-            ],
-            "intendedInsight": "Plural -s means more than one; 's shows belonging.",
-            "feedback": [
-              "Ask \"What belongs to the dog?\" for each sentence."
-            ],
-            "rationale": "The task is an authored application of the cited curriculum statement and teaching guidance. The exact example and its effectiveness have not been evaluated with learners.",
-            "id": "activity_97a43d5aa41e488db0e7b702b22035b9",
-            "sourceIds": [
-              "citation_87855c51195b457cab44748e9f0fdf40",
-              "citation_da32594c776844d2b6a06f54495a44ff",
-              "citation_43cc65fe0964455d80e840a1bb9ed352"
-            ]
-          },
-          {
-            "title": "Dictated possession",
-            "learnerActions": [
-              "Write dictated sentences with singular possessives, such as \"The baby's hat fell off.\", and underline the owner word."
-            ],
-            "intendedInsight": "The apostrophe belongs to the owner word.",
-            "feedback": [
-              "Check spelling of the owner word is unchanged."
-            ],
-            "rationale": "The task is an authored application of the cited curriculum statement and teaching guidance. The exact example and its effectiveness have not been evaluated with learners.",
-            "id": "activity_e3f8978724234def8a7d8fc6b1ccba9d",
-            "sourceIds": [
-              "citation_87855c51195b457cab44748e9f0fdf40",
-              "citation_da32594c776844d2b6a06f54495a44ff",
-              "citation_43cc65fe0964455d80e840a1bb9ed352"
-            ]
-          }
-        ],
-        "constraints": [
-          "Possessive pronouns (its, his, hers) never take an apostrophe; it's means it is or it has.",
-          "Singular proper nouns ending in s take 's in the DfE example (Cyprus's); some styles accept James'; keep such names out of early assessment.",
-          "Exercise design: Begin with rephrasing and picture matching, fade to writing dictated possessives, then to using them in independent writing. Vary owners (common and proper nouns) and include plain plurals as non-examples. Transfer by proofreading the learner's own writing for possessives.",
-          "Keep separate worked, supported-practice and assessment stimuli. Remove scaffolds before increasing demands; record the support given and use fresh items before drawing a mastery conclusion. The progression is not a calibrated difficulty scale or a new age/mastery claim."
-        ],
-        "reviewNotes": [
-          "Authored by Claude from the fetched sources and the complete current topic, prerequisite and dependent context. Source verification applies to each stated citation claim, not every sentence in a source or the effectiveness of this exact activity.",
-          "No learner trial or independent content review has occurred. Proposed exercises, answer keys and diagnostic adaptations remain research-informed proposals for practitioner review."
-        ]
-      },
-      "assess": {
-        "method": "performance_task",
-        "diagnosticPrompt": "Dictate two new sentences: \"The horse's mane was long.\" and \"The horses galloped away.\" Ask the learner to write both and explain why only one has an apostrophe. Then ask them to write \"the lunchbox belonging to Ravi\" with an apostrophe.",
-        "correctAnswer": "\"The horse's mane was long.\" (one horse owns the mane: horse + 's). \"The horses galloped away.\" (plural, nothing belongs, so no apostrophe). \"Ravi's lunchbox.\"",
-        "whatMakesItDiscriminate": "The two sentences sound identical at the key word (horse's / horses), so the learner must decide from meaning whether something belongs; the rephrasing item checks the owner-first routine.",
-        "errorPatterns": [
-          {
-            "pattern": "The horse's galloped away.",
-            "kind": "performance",
-            "revealedBy": "Adds an apostrophe to plain plurals because the word ends in s. Evidence basis: DfE (2013), National curriculum in England: English Appendix 1, spelling, Year 2. This is an authored observable performance check against the source-backed requirement, not a documented learner-misconception claim.",
-            "nextMove": "Ask \"What belongs to the horses?\"; if nothing, there is no apostrophe. Match three more sentences to pictures.",
-            "distractor": null,
-            "reteachPrerequisiteId": "mt_18qkgxr_-T",
-            "id": "diagnostic_9ab9bcc28073455091d97ee8da1f7e80"
-          },
-          {
-            "pattern": "Ravis lunchbox / Ravi lunchbox's.",
-            "kind": "performance",
-            "revealedBy": "Omits the apostrophe or places it on the owned item. Evidence basis: DfE (2013), National curriculum in England: English Appendix 1, spelling, Year 2. This is an authored observable performance check against the source-backed requirement, not a documented learner-misconception claim.",
-            "nextMove": "Use the \"belonging to\" card: find the owner, write it in full, then add 's straight after it.",
-            "distractor": null,
-            "reteachPrerequisiteId": "mt_yBJyCfhtem",
-            "id": "diagnostic_12454bbb918049fab9383a42ae209eef"
-          }
-        ],
-        "probeDeeper": [
-          "How can \"horse's\" and \"horses\" sound the same but mean different things?",
-          "Why does \"its\" not need an apostrophe?"
-        ],
-        "responseLevels": {
-          "gap": "Omits possessive apostrophes or adds them to plurals.",
-          "partial": "Uses 's for possession with prompts but still adds apostrophes to some plurals.",
-          "full": "Writes singular possessives correctly in new sentences and explains why plurals do not take apostrophes."
-        },
-        "poeTask": null
-      },
-      "sources": [
-        {
-          "claim": "Year 2 spelling covers y-to-i before -es/-ed/-er/-est but not -ing (skiing and taxiing noted), dropping final e before vowel suffixes (exception being), doubling after a single short vowel (x never doubled), consonant suffixes added straight on (exceptions argument and multi-syllable y-words), contractions, singular possessive apostrophes, and homophones.",
-          "source": "DfE (2013), National curriculum in England: English Appendix 1, spelling, Year 2",
-          "url": "https://assets.publishing.service.gov.uk/media/5a7ccc06ed915d63cc65ce61/English_Appendix_1_-_Spelling.pdf",
-          "verified": true,
-          "id": "citation_87855c51195b457cab44748e9f0fdf40"
-        },
-        {
-          "claim": "Year 2 content introduces subordination (when, if, that, because) and co-ordination (or, and, but), expanded noun phrases, sentence function (statement, question, exclamation, command), consistent present/past tense, the progressive, commas in lists, apostrophes for omission and singular possession, -er/-est and -ly.",
-          "source": "DfE (2013), National curriculum in England: English Appendix 2, vocabulary, grammar and punctuation, Year 2",
-          "url": "https://assets.publishing.service.gov.uk/media/5a7d913aed915d3fb959486f/English_Appendix_2_-_Vocabulary_grammar_and_punctuation.pdf",
-          "verified": true,
-          "id": "citation_da32594c776844d2b6a06f54495a44ff"
-        },
-        {
-          "claim": "Punctuation includes word spaces, capital letters, apostrophes, paragraph breaks and bullet points as well as marks; apostrophes have two different uses (missing letters and possessives); words are normally separated by word spaces.",
-          "source": "DfE (2013), Glossary for the programmes of study for English (non-statutory), entries for punctuation, apostrophe, possessive and word",
-          "url": "https://assets.publishing.service.gov.uk/media/5a7c8e4ded915d48c24108e2/English_Glossary.pdf",
-          "verified": true,
-          "id": "citation_43cc65fe0964455d80e840a1bb9ed352"
-        }
-      ],
-      "confidence": "medium",
-      "authorship": {
-        "attribution": "Claude; English teaching-research gap fill, 18 November 2026. No independent review or empirical activity validation claimed."
-      }
-    },
-    {
-      "schemaVersion": 2,
-      "namespace": "v1",
       "topicId": "mt_IntmJBg4VQ",
       "pedagogy": {
         "summary": "Spell contracted forms with the apostrophe where letters are missing (can't = cannot, didn't = did not, I'll = I will, it's = it is or it has), and expand them back to the full form. Learners know that it's is never possessive and that some contractions change form (won't = will not).",
@@ -311515,7 +310774,7 @@
             "revealedBy": "Uses the singular owner form when the meaning is plural, or misspells the plural before adding the apostrophe. Evidence basis: DfE (2013), National curriculum in England: English Appendix 1, spelling, Years 3 and 4. This is an authored observable performance check against the source-backed requirement, not a documented learner-misconception claim.",
             "nextMove": "Ask \"one library or many?\"; write libraries first, then add the apostrophe; check with a drawing.",
             "distractor": null,
-            "reteachPrerequisiteId": "mt_Z3G_97fnha",
+            "reteachPrerequisiteId": "mt_mKAZTqItRG",
             "id": "diagnostic_f776fc6303c6417283533ba8fc2cbc6a"
           }
         ],

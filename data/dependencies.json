@@ -1,7 +1,7 @@
 {
   "version": "v1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 3802,
+  "edgeCount": 3796,
   "dependencies": [
     {
       "topicId": "mt__00ZSLnB7p",
@@ -3573,8 +3573,8 @@
     {
       "topicId": "mt_9V8Z386RDx",
       "prerequisiteId": "mt_zlSoIKPyId",
-      "strength": "hard",
-      "reason": "'Changing a familiar story' builds on 'Retelling Stories with Structure'"
+      "strength": "soft",
+      "reason": "Structured retelling supports adapting stories, but young learners (ages 5-7) can orally change a familiar story event or character before mastering formal beginning-middle-end retelling."
     },
     {
       "topicId": "mt_9VZem2vUqk",
@@ -5273,12 +5273,6 @@
       "reason": "Distinguishing plural -s from possessive 's requires prior knowledge of how apostrophes mark possession"
     },
     {
-      "topicId": "mt_bn5ggh84qD",
-      "prerequisiteId": "mt_Z3G_97fnha",
-      "strength": "hard",
-      "reason": "Builds on singular possessive apostrophe to contrast with plural -s"
-    },
-    {
       "topicId": "mt_BnabTHkNIp",
       "prerequisiteId": "mt_dpM1l5IOk6",
       "strength": "hard",
@@ -6029,7 +6023,7 @@
     },
     {
       "topicId": "mt_cpDpjJaE5u",
-      "prerequisiteId": "mt_ZJu8s-Q1xa",
+      "prerequisiteId": "mt_adpdEaKEBC",
       "strength": "soft",
       "reason": "Knowing fast vs slow Earth changes is helpful context, but designing hazard mitigations does not require comparing Earth-process rates"
     },
@@ -8522,7 +8516,7 @@
     },
     {
       "topicId": "mt_GheLsWvrJ4",
-      "prerequisiteId": "mt_ZJu8s-Q1xa",
+      "prerequisiteId": "mt_adpdEaKEBC",
       "strength": "hard",
       "reason": "Must understand fast vs slow Earth changes before analysing rock layer evidence"
     },
@@ -9158,7 +9152,7 @@
     },
     {
       "topicId": "mt_HdI1y5KsBl",
-      "prerequisiteId": "mt_Z3G_97fnha",
+      "prerequisiteId": "mt_mKAZTqItRG",
       "strength": "hard",
       "reason": "Plural possessive apostrophe builds on singular possessive apostrophe"
     },
@@ -9397,13 +9391,7 @@
       "reason": "Patterns in zeros when ×÷ by powers of 10 builds on fluent ×÷ by 10/100/1000"
     },
     {
-      "topicId": "mt_hniI4E-OCE",
-      "prerequisiteId": "mt_nvdpxAJTBG",
-      "strength": "hard",
-      "reason": "Odd/even requires counting by 2s (skip counting)"
-    },
-    {
-      "topicId": "mt_hniI4E-OCE",
+      "topicId": "mt_0u4KLbvBa1",
       "prerequisiteId": "mt_OvyoRo47K-",
       "strength": "soft",
       "reason": "Writing even numbers as sum of two equal addends uses addition concept"
@@ -9608,12 +9596,6 @@
     },
     {
       "topicId": "mt_hVpGOEz2kG",
-      "prerequisiteId": "mt_R4AY0LKxfl",
-      "strength": "soft",
-      "reason": "GB route: Year 6 introduces all four quadrants, which KS3 revisits and consolidates; soft because this node is GB-only"
-    },
-    {
-      "topicId": "mt_hVpGOEz2kG",
       "prerequisiteId": "mt_snlqRCiA1R",
       "strength": "soft",
       "reason": "US route: plotting and reading ordered pairs in the first quadrant (5.G.2) is the groundwork that four-quadrant plotting extends; soft because this node is US-only"
@@ -9621,8 +9603,8 @@
     {
       "topicId": "mt_hVpGOEz2kG",
       "prerequisiteId": "mt_uDJY0X0hgo",
-      "strength": "hard",
-      "reason": "Plotting coordinates in all four quadrants requires understanding positive and negative values on both axes"
+      "strength": "soft",
+      "reason": "Formal negative-number operations support four-quadrant work, but basic four-quadrant plotting begins at age 10 using negative axis labels."
     },
     {
       "topicId": "mt_Hw70LI5xza",
@@ -12582,7 +12564,7 @@
     },
     {
       "topicId": "mt_lxaM6iVpdr",
-      "prerequisiteId": "mt_R4AY0LKxfl",
+      "prerequisiteId": "mt_hVpGOEz2kG",
       "strength": "hard",
       "reason": "Transformations on coordinate plane require four-quadrant coordinates"
     },
@@ -12957,12 +12939,6 @@
       "prerequisiteId": "mt_QEr24lqzvH",
       "strength": "soft",
       "reason": "Basic punctuation knowledge supports apostrophe use"
-    },
-    {
-      "topicId": "mt_mKAZTqItRG",
-      "prerequisiteId": "mt_Z3G_97fnha",
-      "strength": "hard",
-      "reason": "Must understand possessive apostrophe to use it in writing"
     },
     {
       "topicId": "mt_Mk_Bup-vsr",
@@ -14349,12 +14325,6 @@
       "prerequisiteId": "mt_u5HkSxZECM",
       "strength": "soft",
       "reason": "Knowing the difference between discrete (counted) and continuous (measured) data supports explaining why histogram bars touch on a continuous scale"
-    },
-    {
-      "topicId": "mt_jBQS-CicNn",
-      "prerequisiteId": "mt_QysgF57dxh",
-      "strength": "hard",
-      "reason": "Coordinate system builds on understanding perpendicular lines"
     },
     {
       "topicId": "mt_oDU_8zMZjp",
@@ -16433,28 +16403,16 @@
       "reason": "Environmental change that causes local extinction and range shifts is the same process that drives full extinction"
     },
     {
-      "topicId": "mt_R4AY0LKxfl",
-      "prerequisiteId": "mt_i5_HnoFOYw",
-      "strength": "hard",
-      "reason": "Working across the full coordinate grid requires first-quadrant plotting as a foundation"
-    },
-    {
-      "topicId": "mt_R4AY0LKxfl",
+      "topicId": "mt_hVpGOEz2kG",
       "prerequisiteId": "mt_RVK655t391",
       "strength": "hard",
       "reason": "Negative coordinates require understanding of negative numbers"
     },
     {
-      "topicId": "mt_R4AY0LKxfl",
+      "topicId": "mt_hVpGOEz2kG",
       "prerequisiteId": "mt_SH7QgFl8-v",
       "strength": "soft",
       "reason": "Working with the full coordinate grid (all four quadrants) extends the transformation diagram to negative coordinates"
-    },
-    {
-      "topicId": "mt_R4AY0LKxfl",
-      "prerequisiteId": "mt_snlqRCiA1R",
-      "strength": "hard",
-      "reason": "Four-quadrant coordinates extend first-quadrant plotting"
     },
     {
       "topicId": "mt_r5rwyP8zRU",
@@ -19289,8 +19247,8 @@
     {
       "topicId": "mt_TqDq6jyOmL",
       "prerequisiteId": "mt_NaqEP8xDhZ",
-      "strength": "hard",
-      "reason": "10ths as 100ths supports using decimal notation for both"
+      "strength": "soft",
+      "reason": "Converting tenths to hundredths supports deeper decimal equivalence, but recognising basic decimal equivalents of tenths and hundredths begins at age 8."
     },
     {
       "topicId": "mt_VI5kdtf28e",
@@ -21729,19 +21687,13 @@
       "reason": "Confident spoken Standard English requires understanding spoken vs written language differences"
     },
     {
-      "topicId": "mt_Z3G_97fnha",
+      "topicId": "mt_mKAZTqItRG",
       "prerequisiteId": "mt_18qkgxr_-T",
       "strength": "hard",
       "reason": "Must understand plural -s before distinguishing possessive 's"
     },
     {
-      "topicId": "mt_Z3G_97fnha",
-      "prerequisiteId": "mt_IntmJBg4VQ",
-      "strength": "soft",
-      "reason": "Understanding apostrophe in contractions helps understand its use in possession"
-    },
-    {
-      "topicId": "mt_Z3G_97fnha",
+      "topicId": "mt_mKAZTqItRG",
       "prerequisiteId": "mt_yBJyCfhtem",
       "strength": "soft",
       "reason": "Understanding nouns supports identifying what can be possessive"
@@ -22028,13 +21980,13 @@
       "reason": "Identifying the repeating unit requires copying and continuing repeating patterns"
     },
     {
-      "topicId": "mt_ZJu8s-Q1xa",
+      "topicId": "mt_adpdEaKEBC",
       "prerequisiteId": "mt_m6UaSmrQVG",
-      "strength": "hard",
-      "reason": "Must understand erosion before comparing fast vs slow Earth events"
+      "strength": "soft",
+      "reason": "Understanding erosion in depth supports later Earth-change reasoning, but introducing quick vs slow Earth changes begins at age 6."
     },
     {
-      "topicId": "mt_ZJu8s-Q1xa",
+      "topicId": "mt_adpdEaKEBC",
       "prerequisiteId": "mt_R6YoRXkRxS",
       "strength": "soft",
       "reason": "Rock knowledge supports understanding geological events"
@@ -22451,7 +22403,8 @@
     {
       "topicId": "mt_z5iwdZyeDr",
       "prerequisiteId": "mt_-3udyo6VyB",
-      "strength": "hard"
+      "strength": "soft",
+      "reason": "Basic table-to-graph modelling at ages 11-13 requires coordinates and algebraic notation, not rearranging linear equations into y = mx + c or calculating rise/run gradients."
     },
     {
       "topicId": "mt_gNUE4B3vuk",
@@ -22736,6 +22689,16 @@
     {
       "topicId": "mt_Nj32xtOhno",
       "prerequisiteId": "mt_w4_romchr01",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_TDUpy57QVM",
+      "prerequisiteId": "mt_UGf6jICEhs",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_fk33IEGP-T",
+      "prerequisiteId": "mt_PiWZA8Z0ZJ",
       "strength": "hard"
     }
   ]

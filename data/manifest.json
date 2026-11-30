@@ -22,38 +22,38 @@
     "cbse-ctai-2026"
   ],
   "counts": {
-    "topics": 1814,
+    "topics": 1810,
     "topicsBySubject": {
       "Computing": 52,
-      "English": 328,
+      "English": 327,
       "Geography": 34,
       "History": 122,
       "Learning to Learn": 20,
       "Life Skills": 48,
-      "Mathematics": 516,
+      "Mathematics": 514,
       "Personal & Social Development": 121,
-      "Science": 561,
+      "Science": 560,
       "Art & Design": 4,
       "Performing Arts": 4,
       "Français": 4
     },
-    "dependencies": 3802,
+    "dependencies": 3796,
     "curricula": 21,
     "curriculumStandards": 8721,
-    "topicStandardLinks": 12404,
+    "topicStandardLinks": 12397,
     "clusters": 177,
-    "teachingResearch": 1794,
-    "archivedTeachingResearch": 123,
-    "curriculumAlignments": 5279
+    "teachingResearch": 1790,
+    "archivedTeachingResearch": 127,
+    "curriculumAlignments": 5273
   },
   "files": {
     "topics.json": {
-      "bytes": 2801070,
-      "sha256": "04883b61bb0cafc09f2f127b9b1e105db60821d195e5979465cdfdd503bd2dd1"
+      "bytes": 2799126,
+      "sha256": "b38396ec24606b69254782a986d6fab66b280efb2b937adb303416ecd07a438a"
     },
     "dependencies.json": {
-      "sha256": "ed06f2a4a58fc6b536fbc9ac0274cbaeb3da1532ee7f627f54d36c12575da52f",
-      "bytes": 826761
+      "sha256": "feadbe9b81af289b4928b4c9bcc0981ef33d0f01d85d4155bd6d86bf0bfd8771",
+      "bytes": 825848
     },
     "curriculum-standards.json": {
       "bytes": 2859477,
@@ -64,16 +64,16 @@
       "sha256": "4e112dd2fc3373666d9f33e7a0314798f282b67b650063ec5afeb69b7af5dbc3"
     },
     "teaching-research.json": {
-      "bytes": 30593727,
-      "sha256": "95c6ba1522ad3da111564b28cf1889337c8893901f17f0a3700dd8a94b01464c"
+      "bytes": 30524803,
+      "sha256": "40b10abd74e4bc5dd33b7fe1337a28bcb7f6db0517cd6cf2001dfa1d6d622d43"
     },
     "archived-teaching-research.json": {
-      "bytes": 2571236,
-      "sha256": "68249a78a27474cff217051530651bbe34a0f5a9c0bba617282e0e0bc1d300d0"
+      "bytes": 2646920,
+      "sha256": "08ca6b1951ba6e8f0edc6c3b199682028258b25329ec213a75ccb4f1a3888ea2"
     },
     "curriculum-alignments.json": {
-      "bytes": 1794839,
-      "sha256": "16dce04d1b0823d2feba15b0b9305b1548e9345cb2caba75e7398e1a0df5d00b"
+      "bytes": 1793299,
+      "sha256": "e99899b1ea79a676e49959f4cb842aa843878c75134c67033a87c2916d211d42"
     }
   },
   "excluded": [
@@ -83,12 +83,12 @@
   ],
   "teachingResearch": {
     "schemaVersion": 2,
-    "topicFileSha256": "04883b61bb0cafc09f2f127b9b1e105db60821d195e5979465cdfdd503bd2dd1",
+    "topicFileSha256": "b38396ec24606b69254782a986d6fab66b280efb2b937adb303416ecd07a438a",
     "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
     "digestContract": "authored-research-json-v1",
     "coverage": {
-      "topicCount": 1814,
-      "withResearch": 1794,
+      "topicCount": 1810,
+      "withResearch": 1790,
       "withoutResearch": 20,
       "bySubject": {
         "Computing": {
@@ -97,8 +97,8 @@
           "withoutResearch": 0
         },
         "English": {
-          "topics": 328,
-          "withResearch": 326,
+          "topics": 327,
+          "withResearch": 325,
           "withoutResearch": 2
         },
         "Geography": {
@@ -122,8 +122,8 @@
           "withoutResearch": 0
         },
         "Mathematics": {
-          "topics": 516,
-          "withResearch": 513,
+          "topics": 514,
+          "withResearch": 511,
           "withoutResearch": 3
         },
         "Personal & Social Development": {
@@ -132,8 +132,8 @@
           "withoutResearch": 0
         },
         "Science": {
-          "topics": 561,
-          "withResearch": 550,
+          "topics": 560,
+          "withResearch": 549,
           "withoutResearch": 11
         },
         "Art & Design": {
