@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "version": "v1",
-  "topicFileSha256": "b38396ec24606b69254782a986d6fab66b280efb2b937adb303416ecd07a438a",
+  "topicFileSha256": "f81676d305ecdaaff44e958747dc454c225debd431ecfd6a56c88ba0e12cf63e",
   "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
   "digestContract": "authored-research-json-v1",
   "recordCount": 1790,
@@ -183323,13 +183323,11 @@
       "namespace": "v1",
       "topicId": "mt_XG4RqUIXm8",
       "pedagogy": {
-        "summary": "- **Age:** 7–9 years\n\n- **Topic:** Pompeii & Vesuvius — a Roman city buried by the AD 79 eruption of Mount Vesuvius, preserved under volcanic ash, and rediscovered by archaeologists centuries later.\n\n- **Standards — UK (cross-curricular):** This is a bridge topic between **Geography** (KS2 volcanoes) and **History** (the Roman world / an aspect of history beyond 1066; Romans commonly taught at KS2). It uses a historical case to make eruption power and preservation concrete; it is not a KS2 science requirement.\n\n- **Standards — US (NGSS/social studies):** No science PE; connects informally to **2-ESS1-1** (some Earth events happen quickly) and to social-studies history-of-place. The science value is 'eruptions are powerful and change the landscape' made vivid through a real event. State-standard tier: DEFERRED.\n\n- **Operational details:** Prerequisites 'Power of Eruptions', 'What Is a Volcano', and (soft) 'Inside a Volcano'. Deliver the narrative — Vesuvius erupted, ash buried Pompeii, the ash PRESERVED the city (buildings, objects, even the shapes of people as voids later cast in plaster), and archaeologists uncovered it and learned about Roman daily life. The science-history hinge: rapid burial by ash both destroyed and preserved, which is why a 2,000-year-old town survives as a snapshot. Handle the human loss sensitively and age-appropriately.\n\n- **Checkpoint:** Tier A (concrete narrative + observation). Children engage strongly with the story and the plaster casts; the subtle idea is that destruction and preservation happened together. Success = retell that Vesuvius erupted and buried Pompeii in ash, explain that the ash preserved the city, and describe how archaeologists uncovered it and what it teaches us.",
+        "summary": "Teach the volcanology and hazards of Mount Vesuvius's explosive 79 CE eruption: how gas-rich magma in a stratovolcano builds pressure and blasts a towering eruption column of volcanic ash and pumice high into the sky, how heavy ash fall and fast-moving pyroclastic flows (superheated gas and ash) rapidly buried the surrounding landscape, and how these explosive hazards differ from slower effusive lava flows. Roman daily life and archaeological excavation of Pompeii are covered separately in History (mt_w4_pompeii1).",
         "bestPractices": [
-          "Tell it as a true story with a clear arc (ordinary Roman day → eruption → burial → rediscovery), which anchors the abstract 'eruptions are powerful' in a real place.",
-          "Make the preservation paradox explicit and age-appropriate: the same ash that buried the city also FROZE it in time, which is why we can see Roman streets, bread, and graffiti today.",
-          "Explain the plaster casts carefully and gently: ash hardened around people/animals; bodies decayed leaving voids; archaeologists poured plaster into the voids to recover their shapes — a powerful, sensitive image of real people.",
-          "Use eyewitness testimony (Pliny the Younger's letters describe the column of ash) to connect science with primary historical evidence.",
-          "Frame archaeology as evidence-based detective work: what everyday objects and buildings reveal about how Romans actually lived — links to History."
+          "Explicitly contrast explosive stratovolcano eruptions (ash plumes, tephra/pumice fall, fast-moving pyroclastic flows) with effusive shield-volcano lava flows.",
+          "Use Pliny the Younger's eyewitness observations of the pine-tree-shaped eruption column to connect historical observation with modern volcanology.",
+          "Keep the focus on physical volcanic processes and hazards; defer Roman social history and archaeological plaster casts to mt_w4_pompeii1."
         ],
         "keyRepresentations": [
           "Story-arc sequence: Roman Pompeii → Vesuvius erupts → city buried in ash → rediscovered and excavated",
@@ -183346,119 +183344,66 @@
         ]
       },
       "learn": {
-        "summary": "Learners aged 7–9 explore the story of Pompeii and Mount Vesuvius: an ordinary Roman city buried by the AD 79 eruption, preserved under volcanic ash, and later excavated by archaeologists. The central insight is the preservation paradox — the same rapid ash burial that destroyed the city also sealed and 'froze' it, which is why a 2,000-year-old town survives as a snapshot of Roman daily life. Activities centre on in-role dialogue (eyewitness and archaeologist), then/now image exploration, event sequencing, a hands-on burial-and-excavation model, and an optional 3D reconstruction. Key factual corrections to carry throughout: Pompeii was buried by ash, pumice and hot ash surges (not a lava flow), and the famous 'bodies' are plaster casts poured into hollows left where bodies decayed in the hardened ash — not petrified real bodies. Human loss is handled sensitively and non-graphically.",
+        "summary": "Learners examine Mount Vesuvius as a classic explosive stratovolcano: how trapped volcanic gases drive a towering ash-and-pumice eruption column, how falling ash and superheated pyroclastic flows rapidly bury nearby areas (rather than slow-moving liquid lava), and why explosive eruptions pose severe hazards to settlements near stratovolcanoes.",
         "activities": [
           {
-            "title": "Interview an eyewitness and an archaeologist",
+            "title": "Read the eruption column like a volcanologist",
             "feedback": [
-              "If a learner says the casts are real bodies turned to stone, respond gently: the bodies decayed away and left hollow, body-shaped spaces in the hardened ash; archaeologists later poured plaster into those hollows to recover the shapes.",
-              "If a learner says lava flowed over Pompeii, clarify that it was falling ash and pumice and hot ash-and-gas surges that buried the city, not a river of molten lava.",
-              "If a learner describes only destruction, prompt: what happened to the streets, bread and writing under all that ash? Draw out that the sealing ash is why so much survived.",
-              "Affirm good questions and vivid retelling; invite the learner to ask one more thing they are curious about."
+              "Prompt learners to distinguish volcanic ash (tiny sharp rock and glass fragments) from fireplace wood ash.",
+              "Confirm accurate links between gas pressure in thick magma and explosive eruption columns."
             ],
-            "rationale": "A human, historical topic is carried by felt experience and an evidence trail. An in-role eyewitness (grounded in Pliny's real letters) and an expert let a child ask open questions and hear persona-grounded answers, which can make the preservation paradox land through story rather than assertion. Characters should proactively offer vivid, age-appropriate detail and invite questions so a child who does not know what to ask is still carried through the arc. This is a proposed approach; the cited sources establish the facts and the existence of the primary source, not that dialogue outperforms other media.",
+            "rationale": "Connects Pliny the Younger's eyewitness description of the towering cloud to modern volcanology (Plinian eruption columns, ash plumes, and tephra fall).",
             "learnerActions": [
-              "Talk in role with Pliny the Younger, who watched Vesuvius erupt from across the bay, asking questions like 'What did you see?', 'What did it sound like?', 'Were you frightened?', 'What was the cloud shaped like?'",
-              "Switch to talking with an archaeologist excavating Pompeii and ask 'Why are there people-shaped holes in the ash?', 'How do you know how the Romans lived?', 'Why did so much survive?'",
-              "Say back, in your own words, what buried the city and why the archaeologist's answer means the casts are not real bodies"
+              "Read a short excerpt of Pliny the Younger's description of the tall, pine-tree-shaped cloud rising above Mount Vesuvius.",
+              "Label a cross-section diagram of an explosive eruption showing the magma chamber, vent, towering ash-and-pumice column, and downwind ash fall.",
+              "Explain why trapped gas in thick magma produces an explosive column instead of a gentle lava trickle."
             ],
-            "intendedInsight": "The eruption both destroyed Pompeii and preserved it: the ash that buried the city also sealed buildings, objects and the shapes of people, which is exactly why we can learn about Roman daily life today.",
+            "intendedInsight": "Explosive stratovolcanoes like Vesuvius blast gas, ash, and pumice kilometres into the sky, creating widespread ash fall downwind.",
             "id": "activity_6ad3aa1c7d477dba04756bfb",
             "sourceIds": [
               "citation_368e48396026d05fe2abbaff",
-              "citation_0240153e48a0131a42c67d5c",
-              "citation_9af89cc41c71d5a3ca61068f"
+              "citation_0240153e48a0131a42c67d5c"
             ]
           },
           {
-            "title": "Then-and-now Pompeii street",
+            "title": "Ash fall vs pyroclastic flows vs lava flows",
             "feedback": [
-              "When a learner taps an object, name what it reveals (e.g. a bakery shows Romans baked bread much as we do; graffiti shows people wrote on walls).",
-              "When a learner taps a cast, restate the void→plaster→shape process so they do not mistake it for a preserved body.",
-              "If a learner thinks the city was found recently or purely by accident, note it was gradually rediscovered and deliberately excavated by archaeologists over centuries."
+              "If a learner chooses 'lava flow' as the main cause of burial at Vesuvius, redirect them to the ash-and-pumice deposits and pyroclastic flows.",
+              "Praise explanations that contrast speed, temperature, and reach across the three hazard types."
             ],
-            "rationale": "A static, curated scene fits the 'here is what survived' half of the topic and supports exploration of the preserved city and the cast method. It is a complement to, not a replacement for, the eyewitness/questioning dimension; the tap-to-reveal panels make the Roman-life evidence concrete. Recognising or tapping an object alone does not elicit the learner's own explanation of the paradox, so pair it with a prompt to explain in their own words.",
+            "rationale": "Directly confronts the #1 misconception (that Pompeii was buried by slow liquid lava) by comparing the three main volcanic hazards side by side.",
             "learnerActions": [
-              "Use a then/now view of the same Pompeii street — the buried, unexcavated state versus the excavated ruins today — sliding or tapping to compare the two states (if any reconstruction image is offered, it is clearly labelled as an artist's reconstruction, not the surviving remains)",
-              "Tap preserved features — a bakery, a cart, graffiti on a wall — to reveal what each tells us about how Romans actually lived",
-              "Tap a plaster cast to see, gently, how it was made: void in the hardened ash → plaster poured in → recovered shape",
-              "Look up to see Vesuvius looming over the bay and connect the mountain to what happened"
+              "Compare three volcanic hazard cards: effusive lava flow (slow-moving molten rock), ash/pumice fall (heavy tephra raining from the plume), and pyroclastic flow (fast-moving avalanche of hot gas, ash, and rock).",
+              "Sort which hazards dominated Vesuvius's 79 CE eruption (ash/pumice fall and pyroclastic flows) and explain why pyroclastic flows are far harder to outrun than slow lava flows."
             ],
-            "intendedInsight": "A curated set of surviving everyday objects and buildings shows that a whole city was sealed in time, letting us read Roman daily life directly from what the ash preserved.",
+            "intendedInsight": "Mount Vesuvius buried the surrounding landscape under metres of volcanic ash, pumice, and fast-moving pyroclastic flows — not a slow-moving river of molten lava.",
             "id": "activity_724b9c4631f755ea971947f3",
             "sourceIds": [
-              "citation_368e48396026d05fe2abbaff",
-              "citation_9af89cc41c71d5a3ca61068f"
+              "citation_368e48396026d05fe2abbaff"
             ]
           },
           {
-            "title": "Sequence the story and sort the clues",
+            "title": "Sequence the stages of an explosive stratovolcano eruption",
             "feedback": [
-              "If the learner chooses 'lava', correct to ash, pumice and hot ash surges and ask them to say what is different about a lava flow.",
-              "If the sequence places rediscovery before burial, retell the arc: the city lived, was buried, then was found and dug up much later.",
-              "For a correct match, reinforce the reasoning ('because the ash sealed the bakery, we can see how bread was made')."
+              "Check that learners link column collapse directly to the formation of fast-moving pyroclastic flows.",
+              "Ask learners to state what hazard occurs at each stage (roof collapse from heavy ash, extreme heat/speed from pyroclastic flows)."
             ],
-            "rationale": "Ordering and matching consolidate factual recall and the key ash-vs-lava correction. This kind of task checks and reinforces the story and can confirm classification of finds, but it does not by itself carry the narrative or emotional weight, nor does it on its own elicit the learner's own explanation of the paradox; it may therefore be most useful as consolidation following the dialogue or image exploration and paired with an explain-in-your-own-words prompt. Efficacy of any ordering is untested.",
+            "rationale": "Builds causal understanding of how eruption stages unfold from pressure build-up to column collapse and pyroclastic surges.",
             "learnerActions": [
-              "Put the events in order: ordinary Roman Pompeii → Vesuvius erupts → city buried in ash → rediscovered → excavated by archaeologists",
-              "Answer: 'What buried Pompeii — lava or ash?' and explain the difference between a lava flow and falling/surging ash",
-              "Match preserved objects to what they tell us about Roman life (e.g. bakery → bread; cart → travel/trade; graffiti → writing)",
-              "After ordering/matching, explain in your own words how the eruption both destroyed and preserved the city"
+              "Arrange four eruption-stage cards in order: (1) gas-rich magma rises and pressure builds, (2) explosive blast sends an ash-and-pumice column skyward, (3) heavy ash and pumice rain down onto roofs and land, (4) parts of the column collapse into fast-moving pyroclastic flows down the volcano's slopes.",
+              "Explain how each stage creates a distinct hazard for nearby communities."
             ],
-            "intendedInsight": "Consolidate the correct sequence of events and the ash-not-lava distinction, and connect specific finds to specific conclusions about Roman daily life.",
+            "intendedInsight": "An explosive eruption unfolds in physical stages — rising pressure, towering ash plume, tephra fall, and column collapse into pyroclastic flows — each creating specific hazards.",
             "id": "activity_38bb4bb22b491e70651e781c",
             "sourceIds": [
-              "citation_368e48396026d05fe2abbaff"
-            ]
-          },
-          {
-            "title": "Bury it, then dig it up",
-            "feedback": [
-              "If a learner expects to find nothing intact, point out that the covering kept the lower layers protected.",
-              "Connect the activity back to the real event: this is why archaeologists found whole streets and objects at Pompeii.",
-              "Remind learners this is a model: real burial involved hot, dangerous ash and pumice and the loss of life, handled with care."
-            ],
-            "rationale": "A burial-and-excavation model can make burial-and-preservation visible and physical. The topic's main value is human and historical rather than a physical system to manipulate, so this is a modest complement to the narrative, not its core.",
-            "learnerActions": [
-              "Watch or model ash accumulating over a small city (e.g. with a toy/model town and a dry, pourable material, or an on-screen simulation) until the buildings are covered",
-              "Carefully 'excavate' layer by layer to reveal the preserved streets and objects underneath",
-              "Describe what you observe: the covering hid the model town and also kept what was underneath in place for you to find (at the real Pompeii, many roofs fell in under the weight of the pumice, but streets, walls and many objects were kept where they were)"
-            ],
-            "intendedInsight": "Rapid burial by ash physically seals and protects what lies beneath, so careful digging later can recover it — a concrete model of how destruction and preservation happened together.",
-            "id": "activity_d3b2210bdd4ace5774df0556",
-            "sourceIds": [
-              "citation_368e48396026d05fe2abbaff"
-            ]
-          },
-          {
-            "title": "Walk a reconstructed Pompeii street (optional immersion extension)",
-            "feedback": [
-              "Remind learners the reconstruction is an informed artist's version, not surviving remains; the real evidence is the excavated ruins and preserved objects.",
-              "Connect back: what survived in the ruins and casts is exactly why archaeologists can reconstruct the street at all.",
-              "If a learner treats the reconstruction as proof of a detail, ask what surviving object or building that idea is actually based on."
-            ],
-            "rationale": "A walkable 3D reconstruction can be immersive, but it is a costly build whose core insight — what survived and why — is already delivered by the dialogue and then/now image; it is retained as a distinct optional extension rather than core content. Efficacy is untested and it must not be mistaken for the surviving site.",
-            "learnerActions": [
-              "Explore a 3D reconstruction of a Pompeii street as it may have looked in Roman times — clearly labelled as an artist's reconstruction, not a photograph of the surviving remains",
-              "Then view the same street as excavated ruins to compare the once-living city with what actually survived",
-              "Describe one thing the reconstruction helped you picture about Roman daily life, and one thing you can only learn from the real surviving objects"
-            ],
-            "intendedInsight": "Seeing a street first as a living Roman place and then as ruins helps connect the human city to the evidence that survived; the reconstruction is an informed interpretation, while the ruins and preserved objects are the real evidence.",
-            "id": "activity_a5ca27e5472654561bc1fc7b",
-            "sourceIds": [
-              "citation_368e48396026d05fe2abbaff"
+              "citation_368e48396026d05fe2abbaff",
+              "citation_0240153e48a0131a42c67d5c"
             ]
           }
         ],
         "constraints": [
-          "Handle the human loss sensitively and age-appropriately (7–9 years): keep content non-graphic, acknowledge that many escaped but there was real loss, and avoid dwelling on distressing detail.",
-          "Correct two persistent misconceptions explicitly: Pompeii was buried by ash/pumice/hot ash surges, not a lava flow; and the famous 'bodies' are plaster casts poured into voids left by decayed bodies, not petrified real people.",
-          "Avoid implying volcanoes 'only destroy' — here the same eruption preserved an entire city; and avoid implying Pompeii was found purely by accident or only recently (it was gradually rediscovered and deliberately excavated over centuries).",
-          "Any artist's reconstruction of Pompeii (in a then/now image or a 3D scene) must be clearly labelled as a reconstruction and kept distinct from the excavated ruins and preserved objects, which are the actual surviving evidence.",
-          "Ordering/matching tasks and tap-to-reveal panels check and reinforce facts and can confirm classification, but do not, on their own, elicit the learner's own explanation of the destroy-and-preserve paradox; pair them with a prompt that asks the learner to explain it in their own words.",
-          "The burial/excavation activity is a model: it shows sealing and recovery but is not a safe or literal depiction of a real eruption; state this to learners.",
-          "This is a cross-curricular bridge topic (KS2 History: the Roman world; KS2 Geography: volcanoes) used to make eruption power and preservation vivid through a real event; it is not a KS2 science requirement, and it connects only informally to US NGSS 2-ESS1-1 (some Earth events happen quickly).",
-          "In-role characters should proactively offer detail and invite questions so a child who does not know what to ask is still guided through the arc; Pliny's account should stay grounded in his real letters."
+          "Keep this Science topic focused on the volcanology and hazards of Mount Vesuvius (explosive stratovolcano mechanics, ash plumes, ash fall, pyroclastic flows, and contrast with effusive lava flows); defer Roman daily life and archaeological excavation of Pompeii to History (mt_w4_pompeii1).",
+          "Describe eruption hazards scientifically and accurately without graphic depictions of human casualties."
         ],
         "reviewNotes": [
           "This is an agent semantic rewrite of a saved teaching-research row; sources were NOT re-fetched or re-verified. All four listed sources are marked verified:false in the original, so treat them as unconfirmed; the activities are research-informed proposals, not validated interventions.",
@@ -183475,48 +183420,47 @@
         "method": "two_tier",
         "poeTask": null,
         "probeDeeper": [
-          "If the bodies decayed away, how did we end up with body-shaped figures to look at?",
-          "How can burying a city in ash both destroy it and help us learn about it centuries later?",
-          "Was it flowing lava or ash that buried Pompeii? What's the difference?",
-          "What can archaeologists learn about Roman daily life from a city sealed so suddenly?"
+          "Why does a pyroclastic flow pose a much more immediate danger to nearby towns than a slow-moving lava flow?",
+          "What is volcanic ash actually made of, and why can thick ash fall collapse roofs?",
+          "How does thick, gas-rich magma in a stratovolcano behave differently from runny magma in a gentle effusive eruption?"
         ],
-        "correctAnswer": "Not quite — they aren't turned-to-stone bodies. When Vesuvius erupted, ash buried Pompeii and set hard around the people; the bodies later decayed away, leaving hollow body-shaped spaces in the ash. Archaeologists poured plaster into those hollows to make the shapes we see. The eruption both destroyed the city (killed people, buried it) and preserved it (the ash sealed buildings and everyday life for centuries until it was dug up).",
+        "correctAnswer": "(a) Thick, gas-rich magma builds high pressure inside the stratovolcano until it blasts upward, creating a towering column of volcanic ash, gas, and pumice; heavy ash and pumice rain down downwind, and when parts of the column collapse they race down the slopes as superheated, fast-moving pyroclastic flows. (b) The surrounding landscape was buried by metres of volcanic ash, pumice, and pyroclastic deposits — not slow liquid lava; compared with effusive lava flows (which move relatively slowly along valleys), explosive ash plumes and pyroclastic flows travel much faster and spread hazards over a much wider area.",
         "errorPatterns": [
           {
             "kind": "misconception",
-            "pattern": "The body shapes are the real people turned to stone",
-            "nextMove": "Explain the bodies decayed, leaving hollows in the hardened ash; plaster was poured in to form the casts.",
+            "pattern": "Believes slow-moving molten lava buried the area around Vesuvius instead of volcanic ash, pumice, and pyroclastic flows.",
+            "nextMove": "Contrast an effusive lava flow with an explosive Plinian eruption: show that thick, gas-rich magma shattered into ash and pumice and produced fast-moving pyroclastic flows.",
             "distractor": "They're the real bodies, turned to stone by the volcano.",
-            "revealedBy": "Says the casts are petrified or fossilised bodies.",
+            "revealedBy": "Describes red liquid lava flowing down and burying everything in 79 CE.",
             "reteachPrerequisiteId": null,
             "id": "diagnostic_7802c30684addacd5ab31e71"
           },
           {
             "kind": "misconception",
-            "pattern": "Molten lava flowed over and buried Pompeii",
-            "nextMove": "It was falling ash and hot ash-and-gas (pyroclastic) that buried Pompeii, not a lava flow.",
+            "pattern": "Confuses volcanic ash with soft wood ash from a fire, underestimating its weight and hazard.",
+            "nextMove": "Explain that volcanic ash is pulverised rock and volcanic glass — dense enough to collapse roofs and dangerous to breathe.",
             "distractor": "Molten lava flowed over the city and buried it.",
-            "revealedBy": "Says a lava flow covered the city.",
+            "revealedBy": "Says volcanic ash is light fluffy burnt soot that just blows away harmlessly.",
             "reteachPrerequisiteId": "mt_QtIAWOcoQT",
             "id": "diagnostic_c2355a0e18d7649bcfbab212"
           },
           {
             "kind": "misconception",
-            "pattern": "The eruption only destroyed — nothing good came of it (misses the preservation paradox)",
-            "nextMove": "The sealing ash is exactly why so much survived for archaeologists to study.",
+            "pattern": "Treats all volcanoes as erupting the same way, missing the distinction between explosive stratovolcanoes and effusive lava eruptions.",
+            "nextMove": "Compare runny low-gas lava eruptions with thick, gas-rich stratovolcano eruptions side by side.",
             "distractor": null,
-            "revealedBy": "Describes destruction only; can't see how it preserved evidence.",
-            "reteachPrerequisiteId": "mt_BLQ2_OXPod",
+            "revealedBy": "Cannot explain why Vesuvius produced towering ash plumes and pyroclastic flows whereas some other volcanoes mainly ooze lava.",
+            "reteachPrerequisiteId": null,
             "id": "diagnostic_3c3aadc899db47e35fd6a5a5"
           }
         ],
         "responseLevels": {
-          "gap": "Retells only 'a volcano buried Pompeii'; thinks the casts are real turned-to-stone bodies.",
-          "full": "Explains the casts were made by pouring plaster into body-shaped hollows left in the ash, and how the eruption both destroyed and preserved the city (ash sealing daily life for archaeologists) — distinguishing ash burial from a lava flow.",
-          "partial": "Retells the story and knows the ash preserved things but believes the casts are the bodies, or can't articulate the destroy-and-preserve paradox."
+          "full": "Accurately explains how gas-rich magma in an explosive stratovolcano generates a towering ash-and-pumice plume, heavy ash fall, and fast-moving pyroclastic flows; explicitly corrects the molten-lava misconception; and clearly contrasts explosive stratovolcano hazards with gentler effusive lava flows.",
+          "partial": "Identifies that Vesuvius erupted explosively with ash and smoke rather than only lava, but omits pyroclastic flows or cannot clearly explain how explosive stratovolcano hazards differ from effusive lava flows.",
+          "gap": "Claims a slow molten lava flow buried the area, confuses volcanic ash with burnt wood ash, or retells only historical anecdotes without explaining volcanic eruption processes or hazards."
         },
-        "diagnosticPrompt": "In the Pompeii museum you can see human body shapes. A friend says, 'Those are the actual bodies of the people, turned to stone by the volcano.' Is that right? What are those shapes really, and how did the eruption both destroy AND preserve the city?",
-        "whatMakesItDiscriminate": "A child can retell 'Vesuvius buried Pompeii in ash' yet believe the casts are petrified bodies and miss the destroy-and-preserve paradox. Asking what the shapes really are AND how the eruption both destroyed and preserved forces the void→cast method and the double effect — separating retelling from understanding."
+        "diagnosticPrompt": "Mount Vesuvius is an explosive stratovolcano that erupted in 79 CE. (a) Explain how an explosive eruption produces a towering ash plume, heavy ash fall, and fast-moving pyroclastic flows. (b) Explain why a classmate who says 'a slow river of melted lava buried the area' is mistaken, and compare Vesuvius's explosive hazards with a gentler effusive lava flow.",
+        "whatMakesItDiscriminate": "Separates learners who understand the actual volcanic mechanisms of an explosive stratovolcano (gas-driven ash plume, ash/pumice fall, fast-moving pyroclastic flows vs effusive lava) from learners who hold the default 'slow molten lava buried everything' misconception or only retell historical stories without volcanic mechanisms."
       },
       "sources": [
         {
