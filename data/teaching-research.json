@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
   "version": "v1",
-  "topicFileSha256": "b174b8b12a4f14b459aa0d42ccf3495d8f7f21a55efc9812011f53553d0f596c",
+  "topicFileSha256": "04883b61bb0cafc09f2f127b9b1e105db60821d195e5979465cdfdd503bd2dd1",
   "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
   "digestContract": "authored-research-json-v1",
   "recordCount": 1794,
   "coverage": {
-    "topicCount": 1810,
+    "topicCount": 1814,
     "withResearch": 1794,
-    "withoutResearch": 16,
+    "withoutResearch": 20,
     "bySubject": {
       "Computing": {
         "topics": 52,
@@ -26,9 +26,9 @@
         "withoutResearch": 0
       },
       "History": {
-        "topics": 118,
+        "topics": 122,
         "withResearch": 118,
-        "withoutResearch": 0
+        "withoutResearch": 4
       },
       "Learning to Learn": {
         "topics": 20,
@@ -87,7 +87,11 @@
       "mt_w3_namforce",
       "mt_w3_pangaea1",
       "mt_w3_setiferm",
-      "mt_w3_workdone"
+      "mt_w3_workdone",
+      "mt_w4_egvocab2",
+      "mt_w4_histvoc1",
+      "mt_w4_pompeii1",
+      "mt_w4_romchr01"
     ]
   },
   "notes": [
@@ -239495,7 +239499,7 @@
       },
       "learn": {
         "schemaVersion": 2,
-        "summary": "Teach the ancient Egypt word set in meaningful clusters (rulers and government, burial and belief, writing, river and farming, evidence) and require children to use the words in their own accounts, not only to match definitions. Return to the same words across the Egypt unit so meaning deepens with each encounter.",
+        "summary": "Teach the introductory ancient Egypt word set (pharaoh, pyramid, tomb, mummy, hieroglyphs, papyrus, Nile, sphinx, archaeologist) in simple visual clusters (rulers and people, monuments and burial, writing, and place) and have children use the words in their own short spoken or written museum labels rather than only reciting definitions. Revisit these nine starter words across early Egypt topics so meaning builds naturally before introducing technical terms.",
         "activities": [
           {
             "id": "activity_a2fe790323f24259a338f663f4212823",
@@ -239537,17 +239541,17 @@
           },
           {
             "id": "activity_661c183032244b169f66c9fa7d6cb25a",
-            "title": "How do we know?",
+            "title": "Picture-to-word storytelling in Ancient Egypt",
             "learnerActions": [
-              "Read a short paragraph about the Tutankhamun excavation and underline 'archaeologist' and 'artefact', then rewrite one sentence about a different object using both words.",
-              "Explain the difference between an archaeologist and an artefact."
+              "Choose four picture cards (the Nile river, a pyramid, a pharaoh, and hieroglyphs) and use each word accurately in a short spoken or written caption.",
+              "Explain in your own words what each term means and how it connects to life in Ancient Egypt."
             ],
-            "intendedInsight": "'Archaeologist' names the person who studies the past through remains; 'artefact' names an object people made.",
+            "intendedInsight": "Core Ancient Egypt words name the people, places, and objects (pharaoh, pyramid, Nile, mummy, hieroglyphs) needed to describe everyday life and royal monuments.",
             "feedback": [
-              "If the child says an archaeologist is an object, model the 'person/thing' question.",
-              "Ask for an example artefact from the class collection."
+              "If the child confuses 'pyramid' with 'mummy' or 'pharaoh', point back to the picture and anchor who lived, what was built, and how bodies were preserved.",
+              "Confirm accurate use of all basic terms in context."
             ],
-            "rationale": "An authored application of the cited historical content and teaching guidance. The exact task and its effectiveness have not been evaluated with learners.",
+            "rationale": "Keeps the basic vocabulary topic focused on core concrete words (pharaoh, pyramid, Nile, mummy, hieroglyphs) while deferring developing archaeological terms to mt_w4_egvocab2.",
             "sourceIds": [
               "citation_89010f9a9d45453ea8ef4a16ecd2af42",
               "citation_73e552d3c2d742dea0e64f58f4005533"
@@ -239570,38 +239574,37 @@
       },
       "assess": {
         "method": "use_in_context",
-        "diagnosticPrompt": "Show {{name}} three new museum pictures with blank labels: a tall, thin, four-sided stone pillar with a pointed top covered in carved signs; a seated stone figure with a roll of writing material on its lap; and a drawing of a gardener lifting water from a river channel into a garden plot with a long pole, bucket and counterweight. Ask them to write or say a museum label for each picture, using the correct Egyptian word and one more Egypt word in each label.",
-        "correctAnswer": "Labels use the words accurately, for example: 'An obelisk: a tall, pointed stone pillar carved with hieroglyphs.' 'A scribe: a trained writer who kept records on papyrus for officials.' 'A shaduf: a pole with a bucket and a counterweight used to lift Nile water into channels, gardens or small plots.' (Accept irrigation wording only for raising water into channels or small plots; the big grain fields were watered by the yearly flood through basin irrigation.)",
-        "whatMakesItDiscriminate": "The pictures are new and the labels require each key word plus a second related word in a correct relationship, so matching a memorised definition is not enough.",
+        "diagnosticPrompt": "Show {{name}} three museum pictures with blank labels: (1) a giant stone statue with a lion's body and a human head standing in front of triangular stone monuments; (2) a sheet made from river reeds covered in ancient Egyptian picture signs; and (3) a person carefully brushing sand away from a doorway carved into rock near a wide river. Ask {{name}} to say or write a short museum label for each picture using the right Ancient Egypt word (sphinx, papyrus or hieroglyphs, archaeologist) and at least one other Egypt word from our starter set (pharaoh, pyramid, tomb, mummy, Nile) in each label.",
+        "correctAnswer": "1) A stone monument with a lion's body and a human head is a sphinx, often built near a pyramid or tomb for a pharaoh. 2) A flat sheet made from river reeds with carved or painted picture signs on it is papyrus covered in hieroglyphs. 3) A person carefully brushing sand off an ancient burial chamber beside the Nile is an archaeologist studying a tomb (where a mummy might be found). Each label uses the target word accurately and connects it to at least one other basic Ancient Egypt word.",
+        "whatMakesItDiscriminate": "Requiring children to author short museum labels for unfamiliar pictures using two connected starter words distinguishes genuine functional understanding of the nine basic terms from rote definition matching, while avoiding later technical vocabulary.",
         "errorPatterns": [
           {
             "id": "diagnostic_935cde63cd74416e8f17eb71ae293f89",
-            "pattern": "That pillar is a pyramid because it is pointy.",
+            "pattern": "Confusing the person ('archaeologist') with the ancient place or remains ('tomb', 'mummy', 'pyramid')",
             "kind": "performance",
-            "revealedBy": "Uses a familiar word (pyramid, sphinx) for an unfamiliar monument. Evidence basis: Australian Museum, Tombs in ancient Egypt.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Place pyramid and obelisk pictures side by side and compare shape and purpose (tomb versus monument).",
+            "revealedBy": "Child labels the person brushing sand as a 'mummy finder' without using 'archaeologist', or says an archaeologist is an ancient Egyptian ruler or an old thing found in a tomb.",
+            "nextMove": "Model a clear contrast between the person ('an archaeologist is a person who studies the past by digging up and examining clues') and the place or remains ('a tomb is the burial place; a mummy is a preserved body'), then ask the child to make one sentence using both 'archaeologist' and 'tomb'.",
             "distractor": null,
             "reteachPrerequisiteId": null
           },
           {
             "id": "diagnostic_ddc0cd29c2d04e77a0b5b7e7558eb2fb",
-            "pattern": "The scribe is writing on paper.",
+            "pattern": "Swapping monument or writing terms — calling a sphinx a pyramid, or confusing 'hieroglyphs' (the writing signs) with 'papyrus' (the reed writing material)",
             "kind": "performance",
-            "revealedBy": "Uses an everyday word where a precise Egyptian term is needed and cannot supply 'papyrus' or 'hieroglyphs'. Evidence basis: Australian Museum, Glossary of ancient Egyptian terms.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Prompt with the word cluster for writing and ask the child to replace the everyday word with the Egyptian word.",
+            "revealedBy": "Child writes 'a picture of hieroglyphs' when asked what the sheet is made of, or calls the lion-bodied statue a pyramid.",
+            "nextMove": "Place pictures of a pyramid and a sphinx side by side to compare their shapes, and show a sheet of papyrus next to close-up hieroglyphs so the child distinguishes the writing surface ('papyrus') from the picture signs ('hieroglyphs').",
             "distractor": null,
             "reteachPrerequisiteId": null
           }
         ],
         "probeDeeper": [
-          "Why did the gardener need the shaduf instead of waiting for the yearly flood?",
-          "Who would have read the signs on the obelisk?",
-          "Which other Egypt words could you add to the scribe's label?"
+          "Can you explain the difference between hieroglyphs and papyrus in your own words?",
+          "Why did ancient Egyptians build a pyramid or tomb for a pharaoh, and how does an archaeologist find out about them today?"
         ],
         "responseLevels": {
-          "gap": "Cannot name the objects or uses everyday words only.",
-          "partial": "Names one or two objects correctly but labels lack an accurate second word or confuse meanings.",
-          "full": "Writes accurate labels for all three using the key term and a second related term correctly."
+          "full": "Accurately identifies and uses sphinx, hieroglyphs, papyrus, and archaeologist in context, and naturally pairs each with a relevant starter term (pyramid, pharaoh, tomb, mummy, or Nile) with clear meaning.",
+          "gap": "Cannot recall or apply most of the nine basic terms to the pictures, or confuses unrelated categories (for example calling the archaeologist a pharaoh or calling the sphinx a mummy).",
+          "partial": "Recognises several basic words (such as pyramid, mummy, or pharaoh) from pictures, but hesitates on archaeologist, sphinx, or mixes up hieroglyphs with papyrus without being able to connect two words accurately in a sentence."
         },
         "poeTask": null
       },
@@ -245382,7 +245385,7 @@
       },
       "learn": {
         "schemaVersion": 2,
-        "summary": "Teach that Roman crowds watched gladiators, who were mostly enslaved people, prisoners of war or condemned criminals (with some free volunteers), fight in arenas such as the Colosseum in Rome (inaugurated 80 CE), and that the town of Pompeii was buried by the eruption of Vesuvius in 79 CE, preserving buildings, objects and writing that show everyday Roman life.",
+        "summary": "Teach that Roman crowds watched gladiators—mostly enslaved people, prisoners of war, or condemned criminals, along with some free volunteers—fight in large amphitheatres such as the Colosseum in Rome (inaugurated in AD 80), where rulers staged spectacles for public entertainment and prestige.",
         "activities": [
           {
             "id": "activity_9a40add14881417aba95a23d6861ad00",
@@ -245419,16 +245422,17 @@
           },
           {
             "id": "activity_4edb72d7ef7c471da51e793b4b2cceb7",
-            "title": "A town under ash",
+            "title": "A day at the Colosseum: spectator vs gladiator",
             "learnerActions": [
-              "Hear that Mount Vesuvius erupted in 79 CE and buried the town of Pompeii under ash and pumice, and that digging began in 1748. Watch a simple demonstration: sprinkle flour over toy houses in a tray to show ash covering a town. Then look at photos of Pompeii's streets and a bakery with ovens, and fill in an evidence table explaining what each find shows about daily life."
+              "Compare where senators, ordinary citizens, and enslaved people sat inside the Colosseum.",
+              "Explain why emperors funded free games ('bread and circuses') and describe what daily training and risk looked like for a gladiator."
             ],
-            "intendedInsight": "Because Vesuvius buried Pompeii in 79 CE, archaeologists since 1748 have uncovered a town that shows how ordinary Romans lived.",
+            "intendedInsight": "The Colosseum was both a feat of Roman engineering and a political stage where seating reflected Roman social rank and games won public support for emperors.",
             "feedback": [
-              "If the child says lava flowed over everything, explain that Pompeii was mainly buried by falling ash and pumice and hot volcanic flows.",
-              "Note that some survivors and later diggers removed things, so not everything was left in place."
+              "Check that the learner distinguishes who held power (emperors and senators) from gladiators (often enslaved people or prisoners of war).",
+              "Praise explanations linking the Colosseum's architecture (entrances, arches, seating tiers) to how crowds were managed."
             ],
-            "rationale": "An authored application of the cited historical content and teaching guidance. The exact task and its effectiveness have not been evaluated with learners.",
+            "rationale": "Keeps the lesson focused on Roman public entertainment, social hierarchy, and gladiator life without pulling in Pompeii (now covered in mt_w4_pompeii1).",
             "sourceIds": [
               "citation_5ecd29b9781742faade392add377f69c"
             ]
@@ -245449,47 +245453,47 @@
       },
       "assess": {
         "method": "two_tier",
-        "diagnosticPrompt": "Show {{name}} a photo of a painted notice found on a wall in Pompeii advertising a show of gladiator pairs at the town's amphitheatre. Ask: what were gladiators and who usually became one, where did big shows take place in Rome itself, why can we still read a notice like this today, and what else might archaeologists learn about Roman life in Pompeii?",
-        "correctAnswer": "Gladiators were trained fighters who fought in arenas for public entertainment; most were enslaved people, prisoners of war or condemned criminals, though some free men volunteered. In Rome the biggest shows were held in the Colosseum. The notice survived because Pompeii was buried by ash from Mount Vesuvius in 79 CE and later excavated, so walls, writing and objects were preserved. Archaeologists learn about homes, shops, food, writing, entertainment and religion from Pompeii.",
-        "whatMakesItDiscriminate": "The wall notice is a new piece of evidence that links both halves of the topic; the child must explain who gladiators were, connect preservation to the eruption and infer wider value, rather than retell either activity.",
+        "diagnosticPrompt": "Show {{name}} a picture of the Colosseum in Rome and an illustration of gladiators in an arena. Ask: what was this building used for, who usually became a gladiator, and why did Roman leaders put on big shows like these?",
+        "correctAnswer": "The Colosseum was a giant Roman arena (amphitheatre) in Rome where thousands of people watched public spectacles like gladiator fights; gladiators were trained fighters who were mostly enslaved people, prisoners of war, or criminals (plus some free volunteers), and Roman rulers funded the games to entertain the public and show their power.",
+        "whatMakesItDiscriminate": "Separates children who recognize gladiators only as storybook heroes or soldiers from those who understand the social reality (mostly enslaved people or prisoners trained to fight) and the public role of giant arenas like the Colosseum.",
         "errorPatterns": [
           {
             "id": "diagnostic_a58a4c4f19ad4622a10f3ab2f7cbf36e",
-            "pattern": "Gladiators were famous sportsmen who chose to fight for fun.",
+            "pattern": "Confuses gladiators with Roman soldiers",
             "kind": "performance",
-            "revealedBy": "Describes gladiators as volunteers or celebrities without mention of enslavement or compulsion. Evidence basis: Encyclopaedia Romana (University of Chicago, penelope.uchicago.edu), Gladiators.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Revisit the life cards and ask which people had a choice; acknowledge some fame but focus on who decided.",
+            "revealedBy": "Says gladiators were the Roman army fighting to conquer new lands.",
+            "nextMove": "Contrast legionaries (soldiers marching and guarding borders) with gladiators (trained arena fighters performing before crowds inside cities).",
             "distractor": null,
             "reteachPrerequisiteId": null
           },
           {
             "id": "diagnostic_45f33c9d102f41bd8526b733da76e7e1",
-            "pattern": "Pompeii was destroyed so nothing is left.",
+            "pattern": "Assumes all gladiators were free volunteers chasing fame",
             "kind": "performance",
-            "revealedBy": "Says the eruption wiped everything out and cannot explain why the notice survived. Evidence basis: Parco Archeologico di Pompei, Pompeii after the eruption.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Repeat the flour-tray demonstration and uncover the toy houses; explain that burial preserved them.",
+            "revealedBy": "Claims people simply signed up to fight in the Colosseum like modern sports stars.",
+            "nextMove": "Explain that while a few free people volunteered, most gladiators were enslaved people, prisoners of war, or condemned criminals who had no choice.",
             "distractor": null,
             "reteachPrerequisiteId": "mt_S9SKah-yi_"
           },
           {
             "id": "diagnostic_d638ec6d3aae4919800ba1a902a4f845",
-            "pattern": "Lava poured over Pompeii like a river.",
+            "pattern": "Thinks every gladiator fight ended in death",
             "kind": "performance",
-            "revealedBy": "Describes the burial only as flowing lava. Evidence basis: Parco Archeologico di Pompei, Pompeii after the eruption.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Show the before/after picture: falling ash and pumice, then hot flows, buried the town; link to how volcanoes erupt.",
+            "revealedBy": "Insists every single bout ended with the loser being killed on the spot.",
+            "nextMove": "Explain that gladiator fights were dangerous and could be fatal, but trained gladiators were expensive to house and train, so many bouts ended with surrender or a draw.",
             "distractor": null,
             "reteachPrerequisiteId": "mt_S9SKah-yi_"
           }
         ],
         "probeDeeper": [
-          "Why might rich Romans pay for gladiator shows?",
-          "What does a wall notice tell us that a statue cannot?",
-          "Why do you think archaeologists still dig at Pompeii today?"
+          "Were gladiators part of the Roman army, or something different?",
+          "Did gladiators choose to fight, or were most of them forced?",
+          "Why would an emperor spend so much money building a huge arena like the Colosseum?"
         ],
         "responseLevels": {
-          "gap": "Cannot explain gladiators or what happened to Pompeii.",
-          "partial": "Describes gladiators or Pompeii but not who gladiators usually were or why Pompeii preserves evidence.",
-          "full": "Explains who gladiators were, names the Colosseum, links preservation to the 79 CE eruption and infers what Pompeii reveals."
+          "full": "Explains that the Colosseum was a huge public arena in Rome, identifies gladiators as trained fighters who were mostly enslaved people, prisoners, or criminals (not regular soldiers), and notes that rulers staged shows to entertain crowds and display power.",
+          "gap": "Cannot describe what the Colosseum was used for or confuses gladiators with knights, emperors, or mythological heroes.",
+          "partial": "Knows gladiators fought in the Colosseum for Roman crowds, but assumes they were ordinary Roman soldiers or free athletes who all chose to fight."
         },
         "poeTask": null
       },
@@ -247381,7 +247385,7 @@
       },
       "learn": {
         "schemaVersion": 2,
-        "summary": "Teach three Roman legacies with accurate milestones: Roman law, from the Twelve Tables (traditionally 451-450 BCE) to Justinian's 6th-century codification that later shaped civil-law systems; Latin as the ancestor of the Romance languages and a large source of English vocabulary, much of it via French; and Christianity's spread, from persecution to toleration under Constantine and Licinius (313 CE) to official status under Theodosius I.",
+        "summary": "Teach two enduring Roman civic and linguistic legacies: Roman law, from the Twelve Tables (traditionally 451–450 BCE) to Justinian's 6th-century codification that shaped civil-law systems across Europe and beyond; and Latin as the ancestor of the Romance languages (French, Spanish, Italian, Portuguese, Romanian) and a major source of English vocabulary, much of it borrowed via French or scholarship.",
         "activities": [
           {
             "id": "activity_6665e1e1929c462eb398b4db7d959180",
@@ -247420,17 +247424,17 @@
           },
           {
             "id": "activity_c104500f049d4fd7bcd3bf809e61b54c",
-            "title": "Three steps for Christianity",
+            "title": "Roman legal ideas in modern life",
             "learnerActions": [
-              "Sort event cards onto a timeline: Christians in the empire sometimes persecuted; Constantine and Licinius allow Christians and others freedom of worship in 313 CE; Theodosius I requires the empire's peoples to follow the Christian faith.",
-              "Explain in one sentence the difference between 'allowed' and 'official'."
+              "Match three principles from Roman law (written public laws like the Twelve Tables, innocence until proven guilty, and the right to a trial) to everyday modern examples.",
+              "Trace three modern English or legal words (such as 'justice', 'veto', or 'evidence') back to their Latin roots and explain how Latin spread across Europe."
             ],
-            "intendedInsight": "Christianity became tolerated under Constantine and became the official religion later under Theodosius I.",
+            "intendedInsight": "Written Roman laws and the Latin language outlasted the Roman Empire itself, shaping modern legal systems and everyday vocabulary.",
             "feedback": [
-              "If a child says Constantine made it the official religion, ask which card shows 'freedom for Christians and others' and which shows 'everyone must follow'.",
-              "Keep discussion descriptive; no child is asked about their own faith."
+              "Prompt the learner to explain *why* writing laws down in public mattered (so rules were known and applied consistently, not invented on the spot).",
+              "Confirm accurate links between Latin roots and modern English/Romance words."
             ],
-            "rationale": "An authored application of the cited historical content and teaching guidance. The exact task and its effectiveness have not been evaluated with learners.",
+            "rationale": "Keeps the lesson focused on Roman law and Latin legacy without pulling in Christianity in the Roman Empire (now covered in mt_w4_romchr01).",
             "sourceIds": [
               "citation_afe4d212857f4ff1ac940572b63808c4",
               "citation_23a77358888a4859bf7c6877f0ba2853"
@@ -247452,37 +247456,38 @@
       },
       "assess": {
         "method": "two_tier",
-        "diagnosticPrompt": "Show {{name}} a short invented school-assembly script that says: 'Emperor Constantine made Christianity the official religion, Latin turned into English, and Roman laws were never written down, so they have no effect today.' Ask them to correct each claim and explain how one Roman idea still affects life today.",
-        "correctAnswer": "Constantine (with Licinius) allowed Christians and others to worship freely in 313 CE and became Christian; it became the official religion later under Theodosius I. Latin developed into the Romance languages (French, Spanish, Italian, Portuguese, Romanian); English is a Germanic language that borrowed many Latin words, often through French. Roman laws were written down, from the Twelve Tables (traditionally 451-450 BCE) to Justinian's 6th-century collection, which influenced later civil-law systems. One lasting effect: English words such as 'annual' come from Latin, or modern civil-law codes build on Roman law.",
-        "whatMakesItDiscriminate": "Each claim is a near-miss of the taught content; correction requires the toleration/official distinction, the Romance-versus-borrowing distinction and an influence-not-invention judgement.",
+        "diagnosticPrompt": "Show {{name}} a short invented school-assembly script that says: 'Roman laws were never written down so they left no trace today, and Latin directly turned into the English language.' Ask them to correct both claims and give two examples of how Roman law or Latin still shows up today.",
+        "correctAnswer": "Roman laws were written down (starting with the Twelve Tables and later collected into legal codes) and influenced modern legal systems across Europe and beyond; Latin did not turn directly into English—Latin evolved into the Romance languages (like French, Spanish, and Italian), while English is a Germanic language that borrowed hundreds of words from Latin (such as exit, video, annual, and education), often via French.",
+        "whatMakesItDiscriminate": "Distinguishes students who accurately separate Latin's direct descendants (Romance languages) from its vocabulary influence on English, and who recognize written Roman law as a lasting legal foundation rather than forgotten custom.",
         "errorPatterns": [
           {
             "id": "diagnostic_0ba47a6182dd4e7a825759489a9d9b7b",
-            "pattern": "Constantine made everyone become Christian.",
+            "pattern": "Thinks English evolved directly from Latin",
             "kind": "performance",
-            "revealedBy": "Leaves the Constantine claim unchanged or describes 313 CE as compulsory Christianity. Evidence basis: Fordham University, Internet History Sourcebooks: Galerius and Constantine, Edicts of Toleration (Edict of Milan).. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Re-sort the three religion cards and ask the child to underline 'freedom for Christians and others' in the 313 text.",
+            "revealedBy": "Says Latin turned into English, or groups English with French and Spanish as a Romance language.",
+            "nextMove": "Contrast the Romance languages (French, Spanish, Italian, Portuguese, Romanian) that grew directly from Latin with English, a Germanic language that borrowed large amounts of Latin vocabulary through French, the Church, and science.",
             "distractor": null,
             "reteachPrerequisiteId": "mt_vFYFvgrPgD"
           },
           {
             "id": "diagnostic_c348889bf4974626b8f25fc2c2e84ec3",
-            "pattern": "English comes from Latin, like French.",
+            "pattern": "Assumes Roman law disappeared when the Western Empire fell",
             "kind": "performance",
-            "revealedBy": "Classes English as a Romance language rather than a Germanic language with Latin borrowings. Evidence basis: Truman State University, Rebecca Harrison, Cogitatorium: Latin and English.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Compare a Latin word with its French and English forms and discuss borrowing versus descent using the root web.",
+            "revealedBy": "Says Roman laws stopped mattering once Rome fell because there were no Roman emperors left.",
+            "nextMove": "Explain that written Roman legal codes (such as Justinian's Corpus Juris Civilis) were preserved, studied in medieval universities, and became the basis for modern civil-law systems across Europe and beyond.",
             "distractor": null,
             "reteachPrerequisiteId": "mt_FDKd7I79JZ"
           }
         ],
         "probeDeeper": [
-          "Why might writing laws down protect ordinary people?",
-          "Why would a Latin word reach English through French?"
+          "Which modern languages actually evolved directly from Latin?",
+          "Why does English have so many Latin-based words if it is not a Romance language?",
+          "Why did writing laws down—like the Twelve Tables—make Roman law easier to pass on and copy later?"
         ],
         "responseLevels": {
-          "gap": "Accepts the script or corrects only one claim without explanation.",
-          "partial": "Corrects two claims but conflates toleration with official religion or descent with borrowing.",
-          "full": "Corrects all three claims with accurate distinctions and gives a specific lasting effect."
+          "full": "Corrects both claims accurately: notes that Roman laws were written down and shaped later legal systems, distinguishes Romance languages as Latin's direct descendants from English's borrowed Latin vocabulary, and gives concrete modern examples.",
+          "gap": "Accepts the script's false claims or cannot connect either Roman law or Latin to modern languages and legal systems.",
+          "partial": "Gives valid Latin-derived English words or recognizes that Roman law still matters, but treats English as a direct descendant of Latin or cannot explain how Roman law persisted."
         },
         "poeTask": null
       },
@@ -250193,7 +250198,7 @@
       },
       "learn": {
         "schemaVersion": 2,
-        "summary": "Teach historical-thinking terms through repeated use in real enquiries rather than as isolated definitions: dating terms (BCE/CE, BC/AD, century, decade, era, period, chronology) on timelines, and evidence terms (source, primary, secondary, artefact, evidence, interpretation, corroborate, bias, perspective) while working with actual sources.",
+        "summary": "Teach upper-primary historical analysis and chronology terms through repeated use in real enquiries rather than as isolated definitions: chronology and dating terms (chronology, BC/BCE, AD/CE, era, period), archaeological terms (archaeologist, excavation), and source-evaluation terms (primary source, secondary source, perspective, corroborate, interpretation, bias) while working with actual historical accounts.",
         "activities": [
           {
             "id": "activity_9e69d2372fff41de9ad356ea008f1ece",
@@ -250264,38 +250269,37 @@
       },
       "assess": {
         "method": "use_in_context",
-        "diagnosticPrompt": "Read a short authored example museum label (fictional, written for this task): 'This bronze helmet was made in about 500 BCE. It was found by archaeologists in 1960 CE. A museum curator wrote this label in 2015.' Ask the child to (1) say how many centuries before the Common Era the helmet was made, or explain BCE, and whether it is older than an object from 100 CE; (2) say which item is a primary source and which is a secondary source for the question 'What did helmets look like about 500 BCE?'; (3) use the words evidence and interpretation in one sentence each about the helmet and the label.",
-        "correctAnswer": "The helmet was made about five centuries before the Common Era began (in the 5th century BCE; BCE means Before Common Era, so this is the same as about 500 BC) and it is older than a 100 CE object. The helmet itself is a primary source; the curator's label is a secondary source. Example sentences: 'The helmet is evidence of what armour looked like.' 'The label is the curator's interpretation of who used it and when.' The answer key accepts 'about 2,500 years ago' as an approximation and does not require exact arithmetic across the BCE/CE boundary (which would subtract one because there is no year zero).",
-        "whatMakesItDiscriminate": "The fresh label requires reading BCE in context, applying primary/secondary to a stated question and using evidence/interpretation precisely, so memorised definitions alone are not enough.",
+        "diagnosticPrompt": "Read this short fictional museum label: 'This bronze helmet was made in about 500 BCE. It was uncovered during an excavation by archaeologists in 1960 CE. A museum curator wrote this label in 2015.' Ask the child to: (1) explain what BCE and CE mean and say whether 500 BCE is earlier or later than 100 CE; (2) identify which item is a primary source and which is a secondary source for the question 'What did helmets look like around 500 BCE?'; (3) use the words 'interpretation' and 'corroborate' (or 'perspective' and 'bias') accurately in sentences about the helmet and the museum label.",
+        "correctAnswer": "(1) BCE means Before the Common Era and CE means Common Era; 500 BCE is earlier (older) than 100 CE because BCE dates count backwards toward year 1. (2) The bronze helmet is a primary source from around 500 BCE, while the museum curator's 2015 label is a secondary source written much later. (3) Accurate sentences showing that the curator's label is an interpretation based on the helmet and other finds, and that historians corroborate it by checking other sources from the same era, or recognise perspective and bias in accounts.",
+        "whatMakesItDiscriminate": "Separates children who can merely recite dictionary definitions from those who can apply dating conventions (counting backwards in BCE), classify primary vs. secondary sources relative to a specific historical question, and deploy analytical terms like interpretation, corroborate, perspective and bias accurately in context.",
         "errorPatterns": [
           {
             "id": "diagnostic_67a3347853df4812a60fa80d56bd681c",
-            "pattern": "500 BCE is newer than 100 CE because 500 is a bigger number.",
+            "pattern": "Treats BCE dates as counting forwards like CE dates, thinking 500 BCE is later than 100 CE because 500 is a larger number",
             "kind": "performance",
-            "revealedBy": "Orders BCE and CE dates by the size of the number alone or places 500 BCE to the right of 100 CE on a line. Evidence basis: timeanddate.com, What do CE and BCE mean?. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Return to the BCE/CE number line, start at the meeting point and count outwards in both directions before comparing.",
+            "revealedBy": "Child says 500 BCE is newer or later than 100 CE because 500 is bigger than 100.",
+            "nextMove": "Draw a simple number-line timeline with 1 BCE and 1 CE at the centre and practise stepping backwards through BCE dates (100 BCE, 500 BCE, 1000 BCE) so the child sees larger BCE numbers are further in the past.",
             "distractor": null,
             "reteachPrerequisiteId": null
           },
           {
             "id": "diagnostic_a68e74b7fac14904ba0089218a19b176",
-            "pattern": "The label is primary because it is in the museum next to the helmet.",
+            "pattern": "Classifies primary vs. secondary sources by format rather than timing relative to the enquiry, or equates 'interpretation' and 'bias' with deliberate lying",
             "kind": "performance",
-            "revealedBy": "Classifies sources by where they are displayed or how old they look rather than by when and by whom they were made relative to the question. Evidence basis: Ofsted, Research review series: history (2021), sections on chronological knowledge, sources and evidence, interpretations and substantive concepts.. This is an authored observable performance/reasoning check, not a documented learner-misconception claim.",
-            "nextMove": "Ask 'Was the label made at the time of the helmet, or much later by someone studying it?' and fill the source label card together.",
+            "revealedBy": "Child calls the 2015 museum label a primary source because it is written at a museum, or defines interpretation or bias as someone making things up on purpose.",
+            "nextMove": "Contrast a contemporary letter from the period with a modern textbook to show that timing relative to the historical question defines primary vs. secondary sources, and model how two honest historians can form different interpretations from the same evidence.",
             "distractor": null,
             "reteachPrerequisiteId": "mt_WzOyJFKDIu"
           }
         ],
         "probeDeeper": [
-          "Could the curator's label ever be a primary source? For what question?",
-          "Why do some people prefer CE and BCE to AD and BC?",
-          "What would you need to corroborate the label's date?"
+          "If an archaeologist kept a diary during the 1960 CE dig, would that diary be a primary source or a secondary source for studying the 1960 excavation — and what about for studying 500 BCE?",
+          "What is the difference between a historian's interpretation and bias in a historical account?"
         ],
         "responseLevels": {
-          "gap": "Cannot read BCE/CE or uses source terms interchangeably.",
-          "partial": "Reads dates correctly or classifies sources, but uses evidence/interpretation loosely.",
-          "full": "Reads BCE/CE accurately, classifies sources relative to the question and uses evidence and interpretation precisely."
+          "full": "Correctly explains BCE/CE and orders 500 BCE before 100 CE, accurately distinguishes primary (helmet) from secondary (2015 label) for the 500 BCE question, and uses analytical terms such as interpretation, corroborate, perspective or bias naturally and accurately in context.",
+          "gap": "Cannot distinguish BCE from CE, labels any written text as a primary source regardless of when it was written, or cannot use terms like interpretation, corroborate, perspective or bias meaningfully in a sentence.",
+          "partial": "Gets one or two parts right — for example, identifies the helmet as a primary source or explains BCE/CE — but treats 'interpretation' as just guessing or 'bias' as lying, or confuses the direction of BCE dates."
         },
         "poeTask": null
       },

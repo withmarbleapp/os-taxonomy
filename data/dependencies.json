@@ -1,7 +1,7 @@
 {
   "version": "v1",
   "note": "`topicId` depends on `prerequisiteId` (the prerequisite). Directed edges of a DAG.",
-  "edgeCount": 3805,
+  "edgeCount": 3802,
   "dependencies": [
     {
       "topicId": "mt__00ZSLnB7p",
@@ -989,15 +989,9 @@
     },
     {
       "topicId": "mt_2GDBmKCJxs",
-      "prerequisiteId": "mt_VXcua6-txq",
+      "prerequisiteId": "mt_w4_histvoc1",
       "strength": "hard",
       "reason": "Recognising that different accounts exist requires 'source', 'perspective', and 'interpretation' vocabulary"
-    },
-    {
-      "topicId": "mt_2GDBmKCJxs",
-      "prerequisiteId": "mt_wvcFlwOrDl",
-      "strength": "soft",
-      "reason": "Recognising that accounts diverge in systematic ways — based on who is telling the story — is an application of the universal pattern-recognition habit"
     },
     {
       "topicId": "mt_2GDBmKCJxs",
@@ -2274,12 +2268,6 @@
       "prerequisiteId": "mt_sPV503BQnI",
       "strength": "hard",
       "reason": "'Testing and debugging programs' builds on 'My first visual program'"
-    },
-    {
-      "topicId": "mt_5UtPmgdoQ9",
-      "prerequisiteId": "mt_TDUpy57QVM",
-      "strength": "soft",
-      "reason": "'Learning from Mistakes' supports 'Testing and debugging programs'"
     },
     {
       "topicId": "mt_5XLhiqmocP",
@@ -3572,7 +3560,7 @@
     },
     {
       "topicId": "mt_9REmUc8r4D",
-      "prerequisiteId": "mt_VXcua6-txq",
+      "prerequisiteId": "mt_w4_histvoc1",
       "strength": "hard",
       "reason": "Understanding that everything we know comes from evidence requires 'evidence' and 'source' vocabulary"
     },
@@ -4974,7 +4962,7 @@
     },
     {
       "topicId": "mt_bEvMBUv4eG",
-      "prerequisiteId": "mt_szw1Ln490b",
+      "prerequisiteId": "mt_w4_egvocab2",
       "strength": "hard",
       "reason": "Describing Egyptian social hierarchy requires 'scribe', 'vizier', 'pharaoh', and related terms"
     },
@@ -5891,7 +5879,7 @@
     },
     {
       "topicId": "mt_cJ8CeyRKKs",
-      "prerequisiteId": "mt_szw1Ln490b",
+      "prerequisiteId": "mt_w4_egvocab2",
       "strength": "hard",
       "reason": "Describing mummification requires 'natron', 'canopic jar', 'sarcophagus', 'linen' vocabulary"
     },
@@ -9224,12 +9212,6 @@
     },
     {
       "topicId": "mt_Hft-0nxZvB",
-      "prerequisiteId": "mt_GKL5Usnd11",
-      "strength": "soft",
-      "reason": "'Inside a computer' supports 'Computer networks'"
-    },
-    {
-      "topicId": "mt_Hft-0nxZvB",
       "prerequisiteId": "mt_o0vTMl8vj5",
       "strength": "hard",
       "reason": "Describing data transmission between devices builds on knowing the components and peripherals of digital systems (from retired Sending data between devices)"
@@ -9947,12 +9929,6 @@
       "prerequisiteId": "mt_jHgRQ4hR0g",
       "strength": "soft",
       "reason": "Solving equations uses order-of-operations understanding"
-    },
-    {
-      "topicId": "mt_ic4dmtTZlw",
-      "prerequisiteId": "mt_EedcpioR0v",
-      "strength": "soft",
-      "reason": "'Recommendation Systems and Filter Bubbles' supports 'Apps store my data online'"
     },
     {
       "topicId": "mt_ic4dmtTZlw",
@@ -11610,7 +11586,7 @@
     },
     {
       "topicId": "mt_kgTN6yk4oE",
-      "prerequisiteId": "mt_szw1Ln490b",
+      "prerequisiteId": "mt_w4_egvocab2",
       "strength": "hard",
       "reason": "Explaining how the pyramids were built requires pyramid, obelisk, and engineering vocabulary"
     },
@@ -12468,7 +12444,7 @@
     },
     {
       "topicId": "mt_lSFwVU7V9g",
-      "prerequisiteId": "mt_szw1Ln490b",
+      "prerequisiteId": "mt_w4_egvocab2",
       "strength": "hard",
       "reason": "Explaining irrigation and the Nile delta requires 'delta', 'irrigation', 'shaduf' vocabulary"
     },
@@ -13482,7 +13458,7 @@
     },
     {
       "topicId": "mt_N1744276Zu",
-      "prerequisiteId": "mt_VP9yZJ1xeP",
+      "prerequisiteId": "mt_w4_pompeii1",
       "strength": "soft",
       "reason": "Pompeii is a key source of evidence discussed in this topic"
     },
@@ -15456,21 +15432,9 @@
     },
     {
       "topicId": "mt_pTz6u49fQt",
-      "prerequisiteId": "mt_C3eNLQJlgt",
-      "strength": "soft",
-      "reason": "Knowing Egypt's geography helps place its history, but placing Egyptian periods on a timeline does not require map interpretation"
-    },
-    {
-      "topicId": "mt_pTz6u49fQt",
       "prerequisiteId": "mt_E7avIa-tcE",
       "strength": "hard",
       "reason": "3000-year timeline builds on knowing pharaohs like Tutankhamun as anchors"
-    },
-    {
-      "topicId": "mt_pTz6u49fQt",
-      "prerequisiteId": "mt_mRU4H9-fgb",
-      "strength": "soft",
-      "reason": "Dated timelines with intervals support comparing the length of ancient Egypt with other periods (interval clause moved from C3eN)"
     },
     {
       "topicId": "mt_pu2mmK27UA",
@@ -19037,12 +19001,6 @@
     },
     {
       "topicId": "mt_uzk7qs4KxE",
-      "prerequisiteId": "mt_FDKd7I79JZ",
-      "strength": "soft",
-      "reason": "Christianity replaced the Greco-Roman gods"
-    },
-    {
-      "topicId": "mt_uzk7qs4KxE",
       "prerequisiteId": "mt_vFYFvgrPgD",
       "strength": "hard",
       "reason": "Law, Latin, Christianity are products of the Roman Empire"
@@ -19513,18 +19471,6 @@
       "prerequisiteId": "mt_6nqVnVdexe",
       "strength": "soft",
       "reason": "Gladiators and Pompeii extend Roman daily life and engineering topics"
-    },
-    {
-      "topicId": "mt_VP9yZJ1xeP",
-      "prerequisiteId": "mt_MlD0gwLSw9",
-      "strength": "soft",
-      "reason": "Colosseum and gladiators are part of imperial Roman culture"
-    },
-    {
-      "topicId": "mt_VP9yZJ1xeP",
-      "prerequisiteId": "mt_S9SKah-yi_",
-      "strength": "soft",
-      "reason": "Pompeii's destruction by Vesuvius connects to basic volcano knowledge from Volcanoes domain"
     },
     {
       "topicId": "mt_vpMDMbx4pc",
@@ -21460,7 +21406,7 @@
     },
     {
       "topicId": "mt_yNGrY9xJ8Y",
-      "prerequisiteId": "mt_szw1Ln490b",
+      "prerequisiteId": "mt_w4_egvocab2",
       "strength": "hard",
       "reason": "Using tomb paintings and artefacts as evidence requires 'artefact', 'tomb', 'archaeologist' vocabulary"
     },
@@ -22760,6 +22706,36 @@
     {
       "topicId": "mt_EQQWKz03P8",
       "prerequisiteId": "mt_fkcxpeYP85",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w4_egvocab2",
+      "prerequisiteId": "mt_szw1Ln490b",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_w4_pompeii1",
+      "prerequisiteId": "mt_6nqVnVdexe",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w4_pompeii1",
+      "prerequisiteId": "mt_S9SKah-yi_",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w4_romchr01",
+      "prerequisiteId": "mt_FDKd7I79JZ",
+      "strength": "soft"
+    },
+    {
+      "topicId": "mt_w4_romchr01",
+      "prerequisiteId": "mt_vFYFvgrPgD",
+      "strength": "hard"
+    },
+    {
+      "topicId": "mt_Nj32xtOhno",
+      "prerequisiteId": "mt_w4_romchr01",
       "strength": "hard"
     }
   ]
