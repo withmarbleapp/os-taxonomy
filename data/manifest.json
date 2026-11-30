@@ -22,12 +22,12 @@
     "cbse-ctai-2026"
   ],
   "counts": {
-    "topics": 1810,
+    "topics": 1814,
     "topicsBySubject": {
       "Computing": 52,
       "English": 328,
       "Geography": 34,
-      "History": 118,
+      "History": 122,
       "Learning to Learn": 20,
       "Life Skills": 48,
       "Mathematics": 516,
@@ -37,23 +37,23 @@
       "Performing Arts": 4,
       "Français": 4
     },
-    "dependencies": 3805,
+    "dependencies": 3802,
     "curricula": 21,
     "curriculumStandards": 8721,
     "topicStandardLinks": 12404,
     "clusters": 177,
     "teachingResearch": 1794,
     "archivedTeachingResearch": 123,
-    "curriculumAlignments": 5275
+    "curriculumAlignments": 5279
   },
   "files": {
     "topics.json": {
-      "bytes": 2788582,
-      "sha256": "b174b8b12a4f14b459aa0d42ccf3495d8f7f21a55efc9812011f53553d0f596c"
+      "bytes": 2801070,
+      "sha256": "04883b61bb0cafc09f2f127b9b1e105db60821d195e5979465cdfdd503bd2dd1"
     },
     "dependencies.json": {
-      "sha256": "7558a2288a24cacb0ffdf6d4ae2ba003cf61b1604525f5e64dc7845beea39c9d",
-      "bytes": 828065
+      "sha256": "ed06f2a4a58fc6b536fbc9ac0274cbaeb3da1532ee7f627f54d36c12575da52f",
+      "bytes": 826761
     },
     "curriculum-standards.json": {
       "bytes": 2859477,
@@ -64,16 +64,16 @@
       "sha256": "4e112dd2fc3373666d9f33e7a0314798f282b67b650063ec5afeb69b7af5dbc3"
     },
     "teaching-research.json": {
-      "bytes": 30594990,
-      "sha256": "553cb11bb025756802f4bc4bb776d1a7836f9c6ae57a1580379239d7b8b383e6"
+      "bytes": 30593727,
+      "sha256": "95c6ba1522ad3da111564b28cf1889337c8893901f17f0a3700dd8a94b01464c"
     },
     "archived-teaching-research.json": {
       "bytes": 2571236,
       "sha256": "68249a78a27474cff217051530651bbe34a0f5a9c0bba617282e0e0bc1d300d0"
     },
     "curriculum-alignments.json": {
-      "bytes": 1794165,
-      "sha256": "272f074e751fef1bd895d397228967505ba81471e19c8208b7071c77ce084433"
+      "bytes": 1794839,
+      "sha256": "16dce04d1b0823d2feba15b0b9305b1548e9345cb2caba75e7398e1a0df5d00b"
     }
   },
   "excluded": [
@@ -83,13 +83,13 @@
   ],
   "teachingResearch": {
     "schemaVersion": 2,
-    "topicFileSha256": "b174b8b12a4f14b459aa0d42ccf3495d8f7f21a55efc9812011f53553d0f596c",
+    "topicFileSha256": "04883b61bb0cafc09f2f127b9b1e105db60821d195e5979465cdfdd503bd2dd1",
     "canonicalSchemaSha256": "a8e05a32309e4579efe71c777d25106fecd2390fc2108139f54f6a94198b8f9f",
     "digestContract": "authored-research-json-v1",
     "coverage": {
-      "topicCount": 1810,
+      "topicCount": 1814,
       "withResearch": 1794,
-      "withoutResearch": 16,
+      "withoutResearch": 20,
       "bySubject": {
         "Computing": {
           "topics": 52,
@@ -107,9 +107,9 @@
           "withoutResearch": 0
         },
         "History": {
-          "topics": 118,
+          "topics": 122,
           "withResearch": 118,
-          "withoutResearch": 0
+          "withoutResearch": 4
         },
         "Learning to Learn": {
           "topics": 20,
@@ -168,7 +168,11 @@
         "mt_w3_namforce",
         "mt_w3_pangaea1",
         "mt_w3_setiferm",
-        "mt_w3_workdone"
+        "mt_w3_workdone",
+        "mt_w4_egvocab2",
+        "mt_w4_histvoc1",
+        "mt_w4_pompeii1",
+        "mt_w4_romchr01"
       ]
     }
   }
