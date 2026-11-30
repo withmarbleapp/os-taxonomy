@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -36,7 +37,7 @@ function check(rows, associations = contexts, read = name => load(`reports/${nam
     const protocol = report.protocols?.[row.protocolReference.slice('/protocols/'.length)];
     assert.ok(protocol && protocol.codes?.includes(row.code), 'Missing source-bound task protocol');
     assert.deepEqual([...protocol.contributorIds].sort(), [...row.contributingTopicIds].sort(), 'Task contributor mismatch');
-    for (const id of row.contributingTopicIds) assert.ok(associations.some(context => context.topicId === id && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 9 && context.ageRangeEnd === 10 && context.standards.includes(row.key)), 'Missing actual source association');
+    for (const id of row.contributingTopicIds) assert.ok(associations.some(context => context.topicId === resolveTopic(id) && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 9 && context.ageRangeEnd === 10 && context.standards.includes(row.key)), 'Missing actual source association');
     assert.ok(protocol.caseRefs?.length && protocol.actions?.length >= 4 && protocol.actions.every(value => typeof value === 'string' && value.trim()), 'Missing concrete task actions');
     const propertyRoles = {
       'ON-SCI-2022-G4-B1': ['human-restoration', 'species-depletion-prevention'],

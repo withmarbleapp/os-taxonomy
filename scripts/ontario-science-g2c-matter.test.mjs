@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -29,7 +30,7 @@ function qualify(s){
  for(const row of r){
   const [id,ids]=expected[row.code];assert.equal(row.sourceKey,key(row.code));assert.ok(available.has(row.sourceKey));assert.equal(row.disposition,'Full');assert.deepEqual(row.ageBand,[7,8]);assert.equal(row.protocolRef,file);assert.deepEqual(row.protocolIds,[id]);assert.deepEqual(row.contributions.map(x=>x.topicId),ids);
   const b=bs.get(row.sourceKey),proto=ps.get(id);assert.deepEqual(b.protocolIds,[id]);assert.deepEqual(b.requiredConditions,proto.conditions);assert.deepEqual(b.ageBand,[7,8]);assert.equal(b.grade,2);assert.deepEqual(proto.sourceCodes,[row.code]);
-  for(const c of row.contributions){assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);assert.equal(c.topicName,s.topics.find(t=>t.id===c.topicId)?.name);pairs.add(`${c.topicId}|${row.sourceKey}`);assert.ok(s.alignments.some(a=>a.topicId===c.topicId&&a.scope==='jurisdiction'&&a.country==='CA'&&a.region==='Ontario'&&a.ageRangeStart===7&&a.ageRangeEnd===8&&a.standards.includes(row.sourceKey)));}
+  for(const c of row.contributions){assert.equal(c.role,'component');assert.equal(c.wholeClaimAssessmentRetained,true);assert.ok(s.topics.find(t=>t.id===resolveTopic(c.topicId)));pairs.add(`${resolveTopic(c.topicId)}|${row.sourceKey}`);assert.ok(s.alignments.some(a=>a.topicId===resolveTopic(c.topicId)&&a.scope==='jurisdiction'&&a.country==='CA'&&a.region==='Ontario'&&a.ageRangeStart===7&&a.ageRangeEnd===8&&a.standards.includes(row.sourceKey)));}
  }
  assert.equal(pairs.size,20);
  const actual=new Set(s.alignments.flatMap(a=>a.standards.filter(k=>r.some(x=>x.sourceKey===k)).map(k=>`${a.topicId}|${k}`)));assert.deepEqual(actual,pairs);

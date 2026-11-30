@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -56,7 +57,7 @@ function check(pkgs = packages, associations = contexts, dependencies = edges) {
       assert.ok(protocol.actions?.length >= 4 && protocol.actions.every(value => typeof value === 'string' && value.trim()));
       const boundRoles = protocol.caseRefs.map(ref => report.preparedCases?.[ref]?.role);
       for (const role of requiredRoles[code]) assert.ok(boundRoles.includes(role), 'Missing required task role');
-      for (const id of row.contributingTopicIds) assert.ok(associations.some(context => context.topicId === id && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 6 && context.ageRangeEnd === 7 && context.standards.includes(row.key)), 'Missing actual Ontario source pair');
+      for (const id of row.contributingTopicIds) assert.ok(associations.some(context => context.topicId === resolveTopic(id) && context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 6 && context.ageRangeEnd === 7 && context.standards.includes(row.key)), 'Missing actual Ontario source pair');
       for (const ref of protocol.caseRefs) {
         const value = report.preparedCases[ref];
         assert.ok(value.givenFacts?.length >= 3 && value.givenFacts.every(fact => typeof fact === 'string' && fact.trim()), 'Missing explicit original case facts');

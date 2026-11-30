@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -33,7 +34,7 @@ function check(rows, associations, readReport = name => load(`reports/${name}`))
     assert.ok(protocol.codes.includes(row.code), 'Source protocol mismatch');
     assert.deepEqual([...protocol.contributorIds].sort(), [...row.contributingTopicIds].sort(), 'Task contributor mismatch');
     const actual = new Set(associations.filter(context => context.country === 'CA' && context.region === 'Ontario' && context.ageRangeStart === 10 && context.ageRangeEnd === 11 && context.standards.includes(`${slug}:${row.code}`)).map(context => context.topicId));
-    assert.deepEqual([...actual].sort(), [...row.contributingTopicIds].sort(), 'Actual context contributor mismatch');
+    assert.deepEqual([...actual].sort(), [...new Set(row.contributingTopicIds.map(resolveTopic))].sort(), 'Actual context contributor mismatch');
     for (const ref of protocol.caseRefs ?? []) {
       const target = report.preparedCases?.[ref];
       assert.ok(target && Object.keys(target).length, 'Missing actual case packet');

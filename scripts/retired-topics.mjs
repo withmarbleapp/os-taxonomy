@@ -9,6 +9,7 @@ const ledgerFiles = readdirSync(reportsDir)
 
 const mergeMap = new Map();
 const retiredSet = new Set();
+const splitMap = new Map();
 
 for (const file of ledgerFiles) {
   const doc = JSON.parse(readFileSync(join(reportsDir, file), 'utf8'));
@@ -17,6 +18,9 @@ for (const file of ledgerFiles) {
   }
   for (const id of doc.retired ?? []) {
     retiredSet.add(id);
+  }
+  for (const [key, to] of Object.entries(doc.splitTransfers ?? {})) {
+    splitMap.set(key, to);
   }
 }
 
@@ -28,6 +32,11 @@ export function resolveTopic(id) {
     cur = mergeMap.get(cur);
   }
   return cur;
+}
+
+export function resolveSplit(id, standardKey) {
+  const tid = resolveTopic(id);
+  return splitMap.get(`${tid}|${standardKey}`) ?? tid;
 }
 
 export function isRetiredTopic(id) {

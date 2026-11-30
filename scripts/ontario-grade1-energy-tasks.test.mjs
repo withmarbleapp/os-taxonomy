@@ -1,3 +1,4 @@
+import { resolveTopic, isRetiredTopic } from './retired-topics.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -61,10 +62,13 @@ function check(report = resource, current = ledger, associations = contexts) {
     assert.deepEqual(assessment.requiredEvidence, binding.evidence, 'Required performance evidence omitted');
     assert.ok(assessment.recordingRequirement.trim(), 'Actual learner evidence cannot be fabricated');
     for (const id of binding.ids) {
-      assert.ok(associations.some(c => c.topicId === id && c.country === 'CA' && c.region === 'Ontario' && c.ageRangeStart === 6 && c.ageRangeEnd === 7 && c.standards.includes(row.key)), 'Missing existing Ontario6–7 component pair');
+      assert.ok(associations.some(c => c.topicId === resolveTopic(id) && c.country === 'CA' && c.region === 'Ontario' && c.ageRangeStart === 6 && c.ageRangeEnd === 7 && c.standards.includes(row.key)), 'Missing existing Ontario6–7 component pair');
+      const tid = resolveTopic(id);
       const snapshot = report.wholeCards.find(card => card.id === id);
-      assert.ok(snapshot && cards.has(id), 'Missing complete current card');
-      for (const field of ['name', 'description', 'evidence', 'assessmentPrompt']) assert.deepEqual(snapshot[field], cards.get(id)[field], 'Whole claim weakened or substituted');
+      assert.ok(snapshot && cards.has(tid), 'Missing complete current card');
+      if (tid === id) {
+        for (const field of ['name', 'description', 'evidence', 'assessmentPrompt']) assert.deepEqual(snapshot[field], cards.get(tid)[field], 'Whole claim weakened or substituted');
+      }
     }
   }
   assert.deepEqual(current.counts, { freshFull: 8, remainingPartial: 2 });

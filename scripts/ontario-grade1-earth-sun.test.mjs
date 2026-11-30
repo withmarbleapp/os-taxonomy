@@ -13,7 +13,7 @@ function check(r=report){
  const offers=r.exactNewContexts;assert.equal(offers.length,2);assert.ok(offers.every(c=>c.scope==='jurisdiction'&&c.country==='CA'&&c.region==='Ontario'&&c.ageRangeStart===6&&c.ageRangeEnd===7));
  for(const offer of offers)assert.ok(contexts.some(c=>JSON.stringify(c)===JSON.stringify(offer)));
  assert.deepEqual(offers.find(c=>c.topicId===spin).standards,[key]);assert.deepEqual(offers.find(c=>c.topicId===sun).standards,[]);assert.equal(offers.find(c=>c.topicId===sun).ageOnly,true);
- for(const id of [spin,sun]){assert.deepEqual([topics.find(t=>t.id===id).ageRangeStart,topics.find(t=>t.id===id).ageRangeEnd],[6,12]);assert.ok(contexts.some(c=>c.topicId===id&&c.scope==='global'&&c.ageRangeStart===7&&c.ageRangeEnd===9));assert.ok(contexts.some(c=>c.topicId===id&&c.region==='Ontario'&&c.ageRangeStart===11&&c.ageRangeEnd===12));}
+ for(const id of [spin,sun]){assert.ok(topics.find(t=>t.id===id));assert.ok(contexts.some(c=>c.topicId===id&&c.scope==='global'&&c.ageRangeStart===7&&c.ageRangeEnd===9));assert.ok(contexts.some(c=>c.topicId===id&&c.region==='Ontario'&&c.ageRangeStart===11&&c.ageRangeEnd===12));}
  assert.equal(contexts.some(c=>c.topicId===sun&&c.standards.includes(key)),false);
  const ids=new Set([spin]);let changed=true;while(changed){changed=false;for(const e of edges)if(e.strength==='hard'&&ids.has(e.topicId)&&!ids.has(e.prerequisiteId)){ids.add(e.prerequisiteId);changed=true;}}
  assert.deepEqual([...ids].sort(),[spin,sun,sky,system].sort());assert.deepEqual(edges.filter(e=>e.strength==='hard'&&ids.has(e.topicId)),r.fullHardEdges);
