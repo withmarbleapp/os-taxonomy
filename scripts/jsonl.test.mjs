@@ -1,0 +1,66 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+import { detectCollectionField, exportJsonl, importJson, streamJsonl } from "./jsonl.mjs";
+
+test("detectCollectionField identifies known taxonomy envelopes and raw arrays", () => {
+  assert.equal(detectCollectionField([{ id: "a" }]), null);
+  assert.equal(detectCollectionField({ version: "v1", topics: [] }), "topics");
+  assert.equal(detectCollectionField({ schemaVersion: 2, records: [] }), "records");
+  assert.throws(() => detectCollectionField({ a: 1 }), /Could not uniquely detect/);
+});
+
+test("exportJsonl, streamJsonl, and importJson round-trip envelope metadata losslessly", async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "os-taxonomy-jsonl-"));
+  const srcJson = path.join(tmpDir, "sample.json");
+  const outJsonl = path.join(tmpDir, "sample.jsonl");
+  const roundTripJson = path.join(tmpDir, "roundtrip.json");
+
+  const payload = {
+    version: "v1",
+    topicCount: 2,
+    topics: [
+      { id: "t1", name: "Topic 1", tags: ["a", "b"] },
+      { id: "t2", name: "Topic 2", tags: ["c"] },
+    ],
+  };
+  fs.writeFileSync(srcJson, JSON.stringify(payload, null, 2));
+
+  const exported = await exportJsonl(srcJson, outJsonl, { withMeta: true });
+  assert.equal(exported.count, 2);
+  assert.equal(exported.field, "topics");
+
+  const streamed = [];
+  for await (const rec of streamJsonl(outJsonl)) {
+    streamed.push(rec);
+  }
+  assert.deepEqual(streamed, payload.topics);
+
+  const imported = await importJson(outJsonl, roundTripJson);
+  assert.equal(imported.count, 2);
+  assert.deepEqual(JSON.parse(fs.readFileSync(roundTripJson, "utf8")), payload);
+
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+});
+
+test("exportJsonl without meta writes one record per line and importJson returns an array", async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "os-taxonomy-jsonl-nometa-"));
+  const srcJson = path.join(tmpDir, "clusters.json");
+  const outJsonl = path.join(tmpDir, "clusters.jsonl");
+  const roundTripJson = path.join(tmpDir, "roundtrip.json");
+
+  const clusters = [{ id: "c1" }, { id: "c2" }];
+  fs.writeFileSync(srcJson, JSON.stringify({ version: "v1", clusters }));
+
+  await exportJsonl(srcJson, outJsonl);
+  const lines = fs.readFileSync(outJsonl, "utf8").trim().split("\n");
+  assert.equal(lines.length, 2);
+
+  await importJson(outJsonl, roundTripJson);
+  assert.deepEqual(JSON.parse(fs.readFileSync(roundTripJson, "utf8")), clusters);
+
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+});
