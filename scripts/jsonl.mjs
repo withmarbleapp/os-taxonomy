@@ -70,10 +70,15 @@ export async function exportJsonl(inputPath, outputPath, { field, withMeta = fal
       for (const [k, v] of Object.entries(raw)) {
         if (k !== collectionField) meta[k] = v;
       }
-      await writeLine(stream, JSON.stringify({ _meta: { field: collectionField, envelope: meta } }), () => streamError);
+      const line = `${JSON.stringify({ _meta: { field: collectionField, envelope: meta } })}\n`;
+      if (streamError) throw streamError;
+      if (!stream.write(line)) await waitForDrain(stream, () => streamError);
     }
     for (const record of records) {
-      await writeLine(stream, JSON.stringify(record), () => streamError);
+      if (streamError) throw streamError;
+      if (!stream.write(`${JSON.stringify(record)}\n`)) {
+        await waitForDrain(stream, () => streamError);
+      }
     }
   } catch (err) {
     stream.destroy();
@@ -95,23 +100,40 @@ export async function exportJsonl(inputPath, outputPath, { field, withMeta = fal
   return { count: records.length, field: collectionField };
 }
 
-function writeLine(stream, line, getError) {
+function waitForDrain(stream, getError) {
   return new Promise((resolve, reject) => {
     const existing = getError?.();
     if (existing) return reject(existing);
-    let settled = false;
-    const finish = (err) => {
-      if (settled) return;
-      settled = true;
+    const onDrain = () => {
+      stream.off("error", onError);
+      const err = getError?.();
       if (err) reject(err);
       else resolve();
     };
-    const ok = stream.write(`${line}\n`, (err) => finish(err ?? getError?.()));
-    if (!ok && !settled) {
-      stream.once("drain", () => finish(getError?.()));
-      stream.once("error", (err) => finish(err));
-    }
+    const onError = (err) => {
+      stream.off("drain", onDrain);
+      reject(err);
+    };
+    stream.once("drain", onDrain);
+    stream.once("error", onError);
   });
+}
+
+function isHeaderMetaRecord(parsed) {
+  return (
+    parsed !== null &&
+    typeof parsed === "object" &&
+    !Array.isArray(parsed) &&
+    "_meta" in parsed &&
+    Object.keys(parsed).length === 1 &&
+    parsed._meta !== null &&
+    typeof parsed._meta === "object" &&
+    !Array.isArray(parsed._meta) &&
+    typeof parsed._meta.field === "string" &&
+    parsed._meta.envelope !== null &&
+    typeof parsed._meta.envelope === "object" &&
+    !Array.isArray(parsed._meta.envelope)
+  );
 }
 
 /**
@@ -129,12 +151,7 @@ export async function* streamJsonl(jsonlPath, { includeMeta = false } = {}) {
       const trimmed = line.trim();
       if (!trimmed) continue;
       const parsed = JSON.parse(trimmed);
-      const isHeaderMeta =
-        isFirstLine &&
-        parsed &&
-        typeof parsed === "object" &&
-        "_meta" in parsed &&
-        Object.keys(parsed).length === 1;
+      const isHeaderMeta = isFirstLine && isHeaderMetaRecord(parsed);
       isFirstLine = false;
       if (isHeaderMeta && !includeMeta) {
         continue;
@@ -154,7 +171,7 @@ export async function importJson(jsonlPath, outputPath, { field } = {}) {
   let meta = null;
   const records = [];
   for await (const item of streamJsonl(jsonlPath, { includeMeta: true })) {
-    if (meta === null && records.length === 0 && item && typeof item === "object" && "_meta" in item && Object.keys(item).length === 1) {
+    if (meta === null && records.length === 0 && isHeaderMetaRecord(item)) {
       meta = item._meta;
       continue;
     }
