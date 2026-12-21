@@ -13,6 +13,7 @@
     "alignments:normalize": "node scripts/curriculum-alignments.mjs normalize",
     "alignments:project": "node scripts/curriculum-alignments.mjs project",
     "alignments:generate": "node scripts/generate-alignment-artifacts.mjs --write",
-    "alignments:generated-check": "node scripts/generate-alignment-artifacts.mjs"
+    "alignments:generated-check": "node scripts/generate-alignment-artifacts.mjs",
+    "jsonl:export": "node scripts/jsonl.mjs export-all"
   }
 }
