@@ -64,3 +64,37 @@ test("exportJsonl without meta writes one record per line and importJson returns
 
   fs.rmSync(tmpDir, { recursive: true, force: true });
 });
+
+test("streamJsonl keeps _meta-shaped records after the first line and supports early break", async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "os-taxonomy-jsonl-meta-"));
+  const jsonl = path.join(tmpDir, "data.jsonl");
+  fs.writeFileSync(
+    jsonl,
+    [
+      JSON.stringify({ _meta: { field: "topics", envelope: { version: "v1" } } }),
+      JSON.stringify({ id: "t1" }),
+      JSON.stringify({ _meta: "actual record" }),
+    ].join("\n") + "\n"
+  );
+
+  const all = [];
+  for await (const rec of streamJsonl(jsonl)) all.push(rec);
+  assert.deepEqual(all, [{ id: "t1" }, { _meta: "actual record" }]);
+
+  const first = [];
+  for await (const rec of streamJsonl(jsonl)) {
+    first.push(rec);
+    break;
+  }
+  assert.deepEqual(first, [{ id: "t1" }]);
+
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+});
+
+test("exportJsonl rejects cleanly when output path is a directory", async () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "os-taxonomy-jsonl-err-"));
+  const srcJson = path.join(tmpDir, "in.json");
+  fs.writeFileSync(srcJson, JSON.stringify([{ id: "1" }]));
+  await assert.rejects(() => exportJsonl(srcJson, tmpDir));
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+});

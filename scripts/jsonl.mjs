@@ -58,6 +58,11 @@ export async function exportJsonl(inputPath, outputPath, { field, withMeta = fal
 
   fs.mkdirSync(path.dirname(outputPath), { recursive: true });
   const stream = fs.createWriteStream(outputPath, { encoding: "utf8" });
+  let streamError = null;
+  const onError = (err) => {
+    streamError = err;
+  };
+  stream.on("error", onError);
 
   try {
     if (withMeta && collectionField !== null) {
@@ -65,25 +70,47 @@ export async function exportJsonl(inputPath, outputPath, { field, withMeta = fal
       for (const [k, v] of Object.entries(raw)) {
         if (k !== collectionField) meta[k] = v;
       }
-      await writeLine(stream, JSON.stringify({ _meta: { field: collectionField, envelope: meta } }));
+      await writeLine(stream, JSON.stringify({ _meta: { field: collectionField, envelope: meta } }), () => streamError);
     }
     for (const record of records) {
-      await writeLine(stream, JSON.stringify(record));
+      await writeLine(stream, JSON.stringify(record), () => streamError);
     }
+  } catch (err) {
+    stream.destroy();
+    throw streamError ?? err;
   } finally {
-    await new Promise((resolve, reject) => {
-      stream.end((err) => (err ? reject(err) : resolve()));
-    });
+    stream.off("error", onError);
   }
+
+  await new Promise((resolve, reject) => {
+    if (streamError) return reject(streamError);
+    stream.once("error", reject);
+    stream.end((err) => {
+      const failure = err ?? streamError;
+      if (failure) reject(failure);
+      else resolve();
+    });
+  });
 
   return { count: records.length, field: collectionField };
 }
 
-function writeLine(stream, line) {
+function writeLine(stream, line, getError) {
   return new Promise((resolve, reject) => {
-    const ok = stream.write(`${line}\n`, (err) => (err ? reject(err) : undefined));
-    if (ok) resolve();
-    else stream.once("drain", resolve);
+    const existing = getError?.();
+    if (existing) return reject(existing);
+    let settled = false;
+    const finish = (err) => {
+      if (settled) return;
+      settled = true;
+      if (err) reject(err);
+      else resolve();
+    };
+    const ok = stream.write(`${line}\n`, (err) => finish(err ?? getError?.()));
+    if (!ok && !settled) {
+      stream.once("drain", () => finish(getError?.()));
+      stream.once("error", (err) => finish(err));
+    }
   });
 }
 
@@ -91,18 +118,32 @@ function writeLine(stream, line) {
  * Stream records from a JSONL file line by line without loading the full file into memory.
  */
 export async function* streamJsonl(jsonlPath, { includeMeta = false } = {}) {
+  const fileStream = fs.createReadStream(jsonlPath, { encoding: "utf8" });
   const rl = readline.createInterface({
-    input: fs.createReadStream(jsonlPath, { encoding: "utf8" }),
+    input: fileStream,
     crlfDelay: Infinity,
   });
-  for await (const line of rl) {
-    const trimmed = line.trim();
-    if (!trimmed) continue;
-    const parsed = JSON.parse(trimmed);
-    if (!includeMeta && parsed && typeof parsed === "object" && "_meta" in parsed && Object.keys(parsed).length === 1) {
-      continue;
+  let isFirstLine = true;
+  try {
+    for await (const line of rl) {
+      const trimmed = line.trim();
+      if (!trimmed) continue;
+      const parsed = JSON.parse(trimmed);
+      const isHeaderMeta =
+        isFirstLine &&
+        parsed &&
+        typeof parsed === "object" &&
+        "_meta" in parsed &&
+        Object.keys(parsed).length === 1;
+      isFirstLine = false;
+      if (isHeaderMeta && !includeMeta) {
+        continue;
+      }
+      yield parsed;
     }
-    yield parsed;
+  } finally {
+    rl.close();
+    fileStream.destroy();
   }
 }
 
