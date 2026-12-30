@@ -12,7 +12,7 @@ const DEFAULT_TARGETS = [
 ];
 
 const EXTERNAL_SCHEME = /^[a-zA-Z][a-zA-Z0-9+.-]*:/;
-const OPTIONAL_TITLE_TAIL = /^(?:\s+(?:"[^"]*"|'[^']*'|\([^)]*\)))?\s*$/;
+const OPTIONAL_TITLE_TAIL = /^(?:\s+(?:"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\((?:\\.|[^()\\])*\)))?\s*$/;
 
 function stripFencedCodeBlocks(markdown) {
   const lines = markdown.split(/\r?\n/);

@@ -37,13 +37,15 @@ test('extractRelativeLinks keeps local targets and ignores external, anchor and 
   ]);
 });
 
-test('extractRelativeLinks supports balanced parentheses, multi-line labels and reference-style links', () => {
+test('extractRelativeLinks supports balanced parentheses, multi-line labels, escaped-quote titles and reference-style links', () => {
   const sample = [
     'Read [v2 guide](docs/guide(v2).md#section "Guide (v2)") and [ref][g].',
+    'Escaped titles: [dbl](docs/quoted.md "Say \\"hi\\"") and [sgl](docs/single.md \'It\\\'s ok\') and [par](docs/paren.md (a \\) b)).',
     'Wrapped [multi-line',
     'label](docs/wrapped.md) and [spaced ref][s] and [ext][e].',
     '',
     '[g]: docs/ref(1).md#top "Reference"',
+    '[q]: docs/ref-quoted.md "Say \\"hi\\""',
     '[s]: <docs/my (spaced) file.md>',
     '[e]: https://example.com/external',
     '[^1]: Footnote prose is not a link definition.',
@@ -52,8 +54,12 @@ test('extractRelativeLinks supports balanced parentheses, multi-line labels and 
 
   assert.deepEqual(extractRelativeLinks(sample), [
     'docs/guide(v2).md',
+    'docs/quoted.md',
+    'docs/single.md',
+    'docs/paren.md',
     'docs/wrapped.md',
     'docs/ref(1).md',
+    'docs/ref-quoted.md',
     'docs/my (spaced) file.md',
   ]);
 });
