@@ -12,6 +12,7 @@ const DEFAULT_TARGETS = [
 ];
 
 const EXTERNAL_SCHEME = /^[a-zA-Z][a-zA-Z0-9+.-]*:/;
+const OPTIONAL_TITLE_TAIL = /^(?:\s+(?:"[^"]*"|'[^']*'|\([^)]*\)))?\s*$/;
 
 function stripFencedCodeBlocks(markdown) {
   const lines = markdown.split(/\r?\n/);
@@ -48,17 +49,8 @@ function maskInlineCode(text) {
     .join('\n\n');
 }
 
-function parseLinkTarget(rawDestination) {
-  const trimmed = rawDestination.trim();
-  if (!trimmed) return null;
-  let destination;
-  if (trimmed.startsWith('<')) {
-    const closing = trimmed.indexOf('>');
-    if (closing === -1) return null;
-    destination = trimmed.slice(1, closing).trim();
-  } else {
-    destination = trimmed.split(/\s+/)[0];
-  }
+function normalizeLocalTarget(rawDestination) {
+  const destination = rawDestination.trim().replace(/\\([()\\])/g, '$1');
   if (!destination || destination.startsWith('#') || destination.startsWith('//') || EXTERNAL_SCHEME.test(destination)) {
     return null;
   }
@@ -71,15 +63,177 @@ function parseLinkTarget(rawDestination) {
   }
 }
 
-export function extractRelativeLinks(markdown) {
-  const cleaned = maskInlineCode(stripFencedCodeBlocks(markdown));
+function readAngleDestination(text, start) {
+  let i = start + 1;
+  while (i < text.length && text[i] !== '\n') {
+    if (text[i] === '\\' && i + 1 < text.length) {
+      i += 2;
+      continue;
+    }
+    if (text[i] === '>') {
+      return { destination: text.slice(start + 1, i), nextIndex: i + 1 };
+    }
+    i++;
+  }
+  return null;
+}
+
+function readInlineLinkDestination(text, start) {
+  let i = start;
+  while (i < text.length && (text[i] === ' ' || text[i] === '\t')) i++;
+  if (i >= text.length || text[i] === '\n') return null;
+
+  let destination;
+  if (text[i] === '<') {
+    const parsed = readAngleDestination(text, i);
+    if (!parsed) return null;
+    destination = parsed.destination;
+    i = parsed.nextIndex;
+  } else {
+    const destStart = i;
+    let parenDepth = 0;
+    while (i < text.length && text[i] !== '\n') {
+      const ch = text[i];
+      if (ch === '\\' && i + 1 < text.length) {
+        i += 2;
+        continue;
+      }
+      if (ch === '(') {
+        parenDepth++;
+        i++;
+        continue;
+      }
+      if (ch === ')') {
+        if (parenDepth === 0) break;
+        parenDepth--;
+        i++;
+        continue;
+      }
+      if ((ch === ' ' || ch === '\t') && parenDepth === 0) break;
+      i++;
+    }
+    if (parenDepth !== 0) return null;
+    destination = text.slice(destStart, i);
+  }
+
+  const tailStart = i;
+  // Advance past optional link title to the matching closing parenthesis.
+  let quote = null;
+  let titleParenDepth = 0;
+  while (i < text.length && text[i] !== '\n') {
+    const ch = text[i];
+    if (ch === '\\' && i + 1 < text.length) {
+      i += 2;
+      continue;
+    }
+    if (quote) {
+      if (ch === quote) quote = null;
+      i++;
+      continue;
+    }
+    if (ch === '"' || ch === "'") {
+      quote = ch;
+      i++;
+      continue;
+    }
+    if (ch === '(') {
+      titleParenDepth++;
+      i++;
+      continue;
+    }
+    if (ch === ')') {
+      if (titleParenDepth === 0) {
+        const tail = text.slice(tailStart, i);
+        if (!OPTIONAL_TITLE_TAIL.test(tail)) return null;
+        return { destination, nextIndex: i + 1 };
+      }
+      titleParenDepth--;
+    }
+    i++;
+  }
+  return null;
+}
+
+function hasMatchingOpenBracket(text, closeBracketIndex) {
+  const paragraphStart = text.lastIndexOf('\n\n', closeBracketIndex);
+  const floor = paragraphStart === -1 ? 0 : paragraphStart + 2;
+  let depth = 1;
+  for (let i = closeBracketIndex - 1; i >= floor; i--) {
+    if (text[i] === ']') depth++;
+    else if (text[i] === '[') {
+      depth--;
+      if (depth === 0) return true;
+    }
+  }
+  return false;
+}
+
+function extractInlineLinks(text) {
   const links = [];
-  const pattern = /!?\[[^\]]*\]\(([^)\n]+)\)/g;
-  for (const match of cleaned.matchAll(pattern)) {
-    const target = parseLinkTarget(match[1]);
+  let i = 0;
+  while (i < text.length) {
+    const marker = text.indexOf('](', i);
+    if (marker === -1) break;
+    if (hasMatchingOpenBracket(text, marker)) {
+      const parsed = readInlineLinkDestination(text, marker + 2);
+      if (parsed) {
+        const target = normalizeLocalTarget(parsed.destination);
+        if (target) links.push(target);
+        i = parsed.nextIndex;
+        continue;
+      }
+    }
+    i = marker + 2;
+  }
+  return links;
+}
+
+function parseReferenceDestinationLine(rest) {
+  const trimmed = rest.trim();
+  if (!trimmed) return null;
+  let destination;
+  let tail;
+  if (trimmed.startsWith('<')) {
+    const parsed = readAngleDestination(trimmed, 0);
+    if (!parsed) return null;
+    destination = parsed.destination;
+    tail = trimmed.slice(parsed.nextIndex);
+  } else {
+    const spaceIndex = trimmed.search(/\s/);
+    if (spaceIndex === -1) {
+      destination = trimmed;
+      tail = '';
+    } else {
+      destination = trimmed.slice(0, spaceIndex);
+      tail = trimmed.slice(spaceIndex);
+    }
+  }
+  if (!OPTIONAL_TITLE_TAIL.test(tail)) return null;
+  return normalizeLocalTarget(destination);
+}
+
+function extractReferenceLinks(text) {
+  const links = [];
+  const lines = text.split('\n');
+  for (let i = 0; i < lines.length; i++) {
+    const match = lines[i].match(/^\s{0,3}\[([^\]]+)\]:(.*)$/);
+    if (!match) continue;
+    const label = match[1].trim();
+    // Skip Markdown footnote definitions like [^1]: Note text.
+    if (!label || label.startsWith('^')) continue;
+    let rest = match[2].trim();
+    if (!rest && i + 1 < lines.length) {
+      rest = lines[i + 1].trim();
+    }
+    const target = parseReferenceDestinationLine(rest);
     if (target) links.push(target);
   }
   return links;
+}
+
+export function extractRelativeLinks(markdown) {
+  const cleaned = maskInlineCode(stripFencedCodeBlocks(markdown));
+  return [...extractInlineLinks(cleaned), ...extractReferenceLinks(cleaned)];
 }
 
 export function collectMarkdownFiles(rootDir, targets = DEFAULT_TARGETS) {
