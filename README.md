@@ -2,47 +2,7 @@
 
 An open, structured taxonomy of **what children learn** across the primary/elementary years — decomposed into fine-grained "micro-topics", wired into a prerequisite graph, and aligned to national curriculum standards. Produced by [Marble](https://withmarble.com).
 
-> **Version:** `v1` · **Topics:** 1,861 · **Prerequisite edges:** 4,003 · **Subjects:** 9
-
-## Interactive audio lessons and local app
-
-This repository also owns the [Marble player](player/README.md) and the
-[audio lesson authoring skill](.agents/skills/marble-voice-lesson/SKILL.md).
-The taxonomy stays in `data/` and `schema/`; the software has its own dependency
-lock and build inside `player/`.
-
-| Location | Responsibility |
-|---|---|
-| `player/apps/desktop` | Local Electron app and device permissions |
-| `player/apps/player` | Shared lesson UI, walkie-talkie, typed replies |
-| `player/apps/local-service` | Local APIs, provider calls and session logs |
-| `player/packages/lesson-contract`, `lesson-sdk` | Portable lesson format and scene bridge |
-| `player/packages/teaching-runtime` | Adaptive tutor orchestration |
-| `player/packages/voice`, `providers` | Local speech and inference connections |
-| `player/lessons` | Bundled example lessons: cube volume, the Moon in daytime, rainbows |
-| `.agents/skills/marble-voice-lesson` | Research, pedagogy and audio lesson authoring guidance |
-
-```sh
-npm run player:install          # install pinned player dependencies (Node 24+)
-npm run player:dev              # browser development at localhost:3235
-npm run player:start            # native Electron app, with system sandbox support
-npm run player:test
-npm run player:test:browser
-npm run skill:validate
-```
-
-Configure voice and a tutor connection using [player setup](player/README.md).
-The app is a developer preview; native Linux launch on the current development
-machine works after the documented AppArmor setup. Models are installed separately, not stored in Git.
-Local speech can be paired with local inference or an experimental CLI provider.
-See the README for platform and provider limitations.
-
-The skill references `player/` directly. It never maintains a second runtime.
-Its `scripts/create_experience.py` creates a content-only lesson package;
-`scripts/create_player.py` exports a standalone source starter when needed.
-Settings, credentials, learner logs, recordings, weights, dependencies and builds
-are not repository content. For contract changes, update the SDK, affected lesson
-examples and authoring guidance together in this repo.
+> **Version:** `v1` · **Topics:** 1,810 · **Prerequisite edges:** 3,796 · **Subjects:** 12
 
 ## See it
 
@@ -55,25 +15,28 @@ Every dot is a micro-topic, colored by subject; height is age; each thread is a 
 
 Most curriculum data is either a flat list of standards or locked inside a product. This dataset is a **connected graph of learning**:
 
-- **1,861 micro-topics** — a single, teachable idea (e.g. *"Building sentences"*, *"Apparent brightness of stars"*), each with a plain-language description, mastery **evidence** criteria, a type (conceptual / procedural / representational / language / meta), a subject + domain, and an approximate age range.
-- **4,003 prerequisite dependencies** — a directed acyclic graph: *"topic X depends on prerequisite Y"*, each edge tagged `hard`/`soft` and carrying a one-line **reason**.
-- **Curriculum alignment** — each micro-topic links to the standards it was distilled from (NGSS, Common Core, the UK National Curriculum, and more).
-- **Teaching research** — 1,049 records. Coverage is partial; 812 topics have no research in this release.
-- **Domain clusters** — 176 parent-friendly one-paragraph summaries per (subject, domain, age band).
+- **1,810 micro-topics**: a single, teachable idea (e.g. *"Building sentences"*, *"Apparent brightness of stars"*), each with a plain-language description, mastery **evidence** criteria, a type (conceptual / procedural / representational / language / meta), a subject + domain, and an approximate age range.
+- **3,796 prerequisite dependencies**: a directed acyclic graph: *"topic X depends on prerequisite Y"*, each edge tagged `hard`/`soft` and carrying a one-line **reason**.
+- **Curriculum alignment**: each micro-topic links to the standards it was distilled from (NGSS, Common Core, the UK National Curriculum, and more).
+- **Teaching research**: 1,790 records. Coverage is nearly complete; 20 topics have no research in this release.
+- **Domain clusters**: 177 parent-friendly one-paragraph summaries per (subject, domain, age band).
 
 ### Subjects
 
 | Subject | Topics |
 |---|---:|
+| Art & Design | 4 |
 | Computing | 52 |
-| English | 339 |
-| Geography | 22 |
-| History | 109 |
-| Learning to Learn | 18 |
-| Life Skills | 46 |
-| Mathematics | 581 |
-| Personal & Social Development | 118 |
-| Science | 576 |
+| English | 327 |
+| Français | 4 |
+| Geography | 34 |
+| History | 122 |
+| Learning to Learn | 20 |
+| Life Skills | 48 |
+| Mathematics | 514 |
+| Performing Arts | 4 |
+| Personal & Social Development | 121 |
+| Science | 560 |
 
 ## Files
 
@@ -90,7 +53,7 @@ All data lives in [`data/`](data/) as UTF-8 JSON. See [`schema/`](schema/) for J
 | [`data/manifest.json`](data/manifest.json) | Counts, per-subject breakdown, per-file checksums. |
 | [`data/curriculum-alignments.json`](data/curriculum-alignments.json) | Scoped framework, jurisdiction and global age contexts; source for flat compatibility fields. |
 
-The catalogue contains **19 sources / 8,313 standards/source-position records**. A separate [NCERT NCF-SE October 2024 edition proposal](reports/ncert-ncfse-preparatory-core-catalogue-2026-11-09.md) contributes 254 formal stage goals/competencies: 172 Preparatory records shared across Grades 3–5 and [82 Foundational records](reports/ncert-ncfse-foundational-catalogue-2026-11-09.md) preserving full ages 3–8 stage scope, without grade clones; the [Arts/PE extension](reports/ncert-ncfse-preparatory-arts-pe-catalogue-2026-11-09.md) preserves nested source-set applicability. The NCERT foundational source contributes 316 positions: 67 Maths, 34 English L2, 66 Physical/Motor, 34 Socio-emotional/Ethical, 30 Arts, 18 Learning Habits and 11 Cognitive positions intersecting Grades 1–2, plus 56 shared-stage positions from the [Arts syllabus explicit outcome column](reports/ncert-foundational-arts-syllabus-catalogue-2026-11-09.md) without an invented required grade. Shared grade cells and a repeated printed English requirement are preserved; source-position totals count neither distinct skills nor grade memberships. See the [NCERT catalogue report](reports/ncert-english-l2-catalogue-2026-11-09.md) and [remaining primary scope](reports/ncert-primary-catalogue-scope-2026-11-09.md). It includes 620 Australian Curriculum v9 content descriptions and 3,862 Ontario expectations from nine elementary documents. Ontario is exported as codes and official source links only; ingestion of source expectations is separate from authoring topic coverage. Ontario Grades 1–7 Mathematics have received focused taxonomy authoring passes. The [Grade 2 report](reports/ontario-grade2-mathematics-2026-10-23.md) distinguishes reused claims, extracted elementary claims and the concurrency gap; mappings do not certify learner mastery of every linked topic. The [Grade 3 report](reports/ontario-grade3-mathematics-2026-10-23.md) records reuse of 114 existing topics, the congruence extension and prerequisite repairs; no topics were added. The [Grade 4 report](reports/ontario-grade4-mathematics-2026-10-24.md) records reuse of 126 existing topics, two missing skills, two focused extractions and prerequisite repairs. The [Grade 5 report](reports/ontario-grade5-mathematics-2026-10-24.md) records reuse of 145 existing topics, one missing mathematical representation, one financial/civic concept and one focused extraction. The [Grade 6 report](reports/ontario-grade6-mathematics-2026-10-27.md) records reuse of 173 existing topics and five additions: two procedures, one focused extraction and two financial-content claims. The [Grade 7 report](reports/ontario-grade7-mathematics-2026-10-27.md) records reuse of 171 existing topics and two spatial additions; the square-root proposal was withdrawn.
+The catalogue contains **21 sources / 8,721 standards/source-position records**. A separate [NCERT NCF-SE October 2024 edition proposal](reports/ncert-ncfse-preparatory-core-catalogue-2026-11-09.md) contributes 254 formal stage goals/competencies: 172 Preparatory records shared across Grades 3–5 and [82 Foundational records](reports/ncert-ncfse-foundational-catalogue-2026-11-09.md) preserving full ages 3–8 stage scope, without grade clones; the [Arts/PE extension](reports/ncert-ncfse-preparatory-arts-pe-catalogue-2026-11-09.md) preserves nested source-set applicability. The NCERT foundational source contributes 316 positions: 67 Maths, 34 English L2, 66 Physical/Motor, 34 Socio-emotional/Ethical, 30 Arts, 18 Learning Habits and 11 Cognitive positions intersecting Grades 1–2, plus 56 shared-stage positions from the [Arts syllabus explicit outcome column](reports/ncert-foundational-arts-syllabus-catalogue-2026-11-09.md) without an invented required grade. Shared grade cells and a repeated printed English requirement are preserved; source-position totals count neither distinct skills nor grade memberships. See the [NCERT catalogue report](reports/ncert-english-l2-catalogue-2026-11-09.md) and [remaining primary scope](reports/ncert-primary-catalogue-scope-2026-11-09.md). It includes 620 Australian Curriculum v9 content descriptions and 3,862 Ontario expectations from nine elementary documents. Ontario is exported as codes and official source links only; ingestion of source expectations is separate from authoring topic coverage. Ontario Grades 1–7 Mathematics have received focused taxonomy authoring passes. The [Grade 2 report](reports/ontario-grade2-mathematics-2026-10-23.md) distinguishes reused claims, extracted elementary claims and the concurrency gap; mappings do not certify learner mastery of every linked topic. The [Grade 3 report](reports/ontario-grade3-mathematics-2026-10-23.md) records reuse of 114 existing topics, the congruence extension and prerequisite repairs; no topics were added. The [Grade 4 report](reports/ontario-grade4-mathematics-2026-10-24.md) records reuse of 126 existing topics, two missing skills, two focused extractions and prerequisite repairs. The [Grade 5 report](reports/ontario-grade5-mathematics-2026-10-24.md) records reuse of 145 existing topics, one missing mathematical representation, one financial/civic concept and one focused extraction. The [Grade 6 report](reports/ontario-grade6-mathematics-2026-10-27.md) records reuse of 173 existing topics and five additions: two procedures, one focused extraction and two financial-content claims. The [Grade 7 report](reports/ontario-grade7-mathematics-2026-10-27.md) records reuse of 171 existing topics and two spatial additions; the square-root proposal was withdrawn.
 
 The NCERT primary alignment stack has proposed review dispositions for [all 570 accepted source keys](reports/ncert-alignment-readiness-2026-11-10.json). The [final Preparatory TWAU slice](reports/ncert-twau-alignment-2026-11-10.md) reviews 32 records through reuse, completing source-position review after the Maths, language, observation, physical, learning-habit, socio-emotional and Arts slices. Formal stage requirements and suggestive positions remain distinct. Reviewed does not mean all Full, accepted, published or learner attainment: language/art-form bindings, contextual requirements and one unresolved physical musical-scale phrase remain explicit. The [first Foundational Maths report](reports/ncert-foundational-mathematics-alignment-2026-11-10.md) retains its initial historical dispositions; later source-fit protocols resolve most performance conditions without country, grade or difficulty clones. Default-branch reconciliation and downstream compatibility remain separate.
 
@@ -217,11 +180,11 @@ subject trees.
 ## Teaching research
 
 [`data/teaching-research.json`](data/teaching-research.json) adds **how a topic
-might be taught** to the graph of what children learn. It contains **1,097 active topic records**. `coverage.missingTopicIds` and per-subject counts
-make the **815 topics without research** explicit; absence is not a judgement
+might be taught** to the graph of what children learn. It contains **1,790 active topic records**. `coverage.missingTopicIds` and per-subject counts
+make the **20 topics without research** explicit; absence is not a judgement
 about whether a topic can be taught.
 
-[`archived-teaching-research.json`](data/archived-teaching-research.json) preserves five historical records excluded from active coverage after a topic merge and a change in learning scope. Each entry includes the original topic and research record, its archive reason, and related current topic IDs. The archive retains seven historical prerequisite-reference repair mappings with stable diagnostic IDs; active records need no runtime repair.
+[`archived-teaching-research.json`](data/archived-teaching-research.json) preserves 127 historical records excluded from active coverage after topic merges, retirements and changes in learning scope. Each entry includes the original topic and research record, its archive reason, and related current topic IDs. The archive retains seven historical prerequisite-reference repair mappings with stable diagnostic IDs; active records need no runtime repair.
 
 The active `teaching-research.json` file has `schemaVersion: 2` and taxonomy `version: "v1"`. Each `records[]`
 entry joins `topics.json` through `topicId` and contains:
@@ -297,7 +260,7 @@ Join teaching guidance to a topic:
 import research from './data/teaching-research.json' with { type: 'json' };
 
 const guidanceByTopic = new Map(research.records.map(r => [r.topicId, r]));
-const guidance = guidanceByTopic.get('mt_N8CpN1EJrP'); // undefined: English is not covered yet
+const guidance = guidanceByTopic.get('mt_N8CpN1EJrP'); // undefined if the topic is in coverage.missingTopicIds
 const activities = guidance?.learn.activities ?? [];
 ```
 
